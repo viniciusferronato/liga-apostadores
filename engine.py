@@ -1234,6 +1234,7 @@ bet("hopper", "Hopper", "Stranger Things", "Massacre", "Tempos", "Favorito vence
 bet("wednesday", "Wandinha", "Wandinha", "2º tempo aberto", "Gols", "Mais de 1,5 gols no 2º tempo quando o modelo espera 3 gols ou mais no jogo.", lambda g, r: S("sh_ou", line=1.5, over=True) if g["model"]["lh"] + g["model"]["la"] >= 3 else None)
 bet("enid", "Enid", "Wandinha", "2º tempo morno", "Gols", "Menos de 1,5 gols no 2º tempo quando o modelo espera menos de 2,3 gols.", lambda g, r: S("sh_ou", line=1.5, over=False) if g["model"]["lh"] + g["model"]["la"] < 2.3 else None)
 bet("dustin", "Dustin", "Stranger Things", "Favorito vence com gols dos dois", "Gols", "Favorito vence e ambas marcam, quando os dois times devem marcar (o mais fraco espera 1,1 gol ou mais) e o favorito tem 55% ou mais.", lambda g, r: S("res_btts", sel=fav(g), yes=True) if min(g["model"]["lh"], g["model"]["la"]) >= 1.1 and pf(g) >= .55 else None)
+BY = {b["id"]: b for b in B}  # recria o índice depois dos personagens adicionados após a linha 711
 
 # ---------- laboratório: avalia, aposenta, funde e cria personagens novos sozinho a cada rodada ----------
 NOMES_NOVOS = ["Professor X", "Nick Fury", "Mestre Splinter", "Optimus Prime", "Mufasa", "Rafiki", "Senhor Miyagi", "Mestre Shifu",

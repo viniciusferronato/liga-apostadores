@@ -982,6 +982,9 @@ def fill(now_iso):
     now = datetime.datetime.fromisoformat(now_iso)
     have = {p["id"] for p in st["picks"]}
     open_games = [g for g in st["games"].values() if datetime.datetime.fromisoformat(g["kickoff"]) > now]
+    for g in open_games:   # jogos que ainda não começaram usam sempre a versão mais nova do modelo (ritmo dos times atualizado)
+        try: g["model"] = model(g)
+        except Exception: pass
     open_games.sort(key=lambda g: g["kickoff"])
     for g in open_games:
         if sport_of(g) == "futebol": features(g)
@@ -1154,6 +1157,9 @@ def reprice(now_iso):
     st = load(); now = datetime.datetime.fromisoformat(now_iso); n = 0
     for g in st["games"].values():
         g["odds"] = odds_board(g)
+        if datetime.datetime.fromisoformat(g["kickoff"]) > now:
+            try: g["model"] = model(g)
+            except Exception: pass
     FUS = {f["id"] for f in st.get("fusions", [])}
     global BYALL
     BYALL = {x["id"]: x for x in [*B, *ACCAS, *st.get("fusions", [])]}

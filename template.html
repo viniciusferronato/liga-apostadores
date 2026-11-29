@@ -591,6 +591,8 @@ function drawVerdes(){
   const items=[...M.values()].map(x=>{const p=x.ps.reduce((a,q)=>(q.prob??0)>(a.prob??0)?q:a), e=Math.max(...x.ps.map(q=>q.hedge||0)), n=Math.max(...x.ps.map(q=>q.hn||0));
     const quem=[...new Set(x.ps.map(q=>nome[q.bettor]||q.bettor))], pct=Math.min(3,Math.max(.5,Math.round(25*e/(p.odd-1))/100));
     return {p,key:(p.game||p.id)+"|"+p.market+"|"+p.sel,odd:p.odd,e,n,quem,pct,min:p.odd/(1+e/100)}}).sort((a,b)=>b.e-a.e);
+  {const byG=new Map();items.forEach(i=>{const a=byG.get(i.p.game)||[];a.push(i);byG.set(i.p.game,a)});
+   byG.forEach(a=>{const s=a.reduce((x,i)=>x+i.pct,0);if(s>3)a.forEach(i=>i.pct=Math.round(i.pct*3/s*100)/100)})} // apostas do mesmo jogo são correlacionadas: no máximo 3% da banca por jogo
   window._insAll=new Map(items.map(i=>[i.key,i]));
   const dk=i=>new Date(i.p.kickoff).toLocaleDateString("sv-SE",{timeZone:"Europe/Dublin"}), dias=[...new Set(items.map(dk))].sort(), sel=$("#idia");
   const prev=sel.value;sel.innerHTML=dias.map(d=>`<option value="${d}">${new Date(d+"T12:00:00").toLocaleDateString("pt-BR",{weekday:"short",day:"2-digit",month:"2-digit"})}</option>`).join("")+(dias.length>1?'<option value="*">todos</option>':"");

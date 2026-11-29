@@ -85,10 +85,21 @@ def model(g):
     lh, la = fit(w, L["gols"])
     gap = abs(w[0] - w[2])
     fav = "home" if w[0] >= w[2] else "away"
+    esc0, cart0 = L["esc"] + 1.6 * gap, L["cart"] + 0.9 * (1 - gap) - 0.5
+    esc, cart = esc0, cart0
+    try:   # ritmo próprio dos dois times (últimos 30 jogos). Testado em 2.000 jogos de 5 ligas: cartões melhoram ~4% no erro; escanteios ~1%, por isso pesos 0,8 e 0,5
+        fh, fa = _team_form(g["league"], g["home_name"]), _team_form(g["league"], g["away_name"])
+        if fh and fa and "cf30" in fh and "cf30" in fa:
+            esc_t = (fh["cf30"] + fh["ca30"] + fa["cf30"] + fa["ca30"]) / 2
+            car_t = (fh["ko30"] + fh["kp30"] + fa["ko30"] + fa["kp30"]) / 2
+            esc = esc0 + 0.5 * (esc_t - L["esc"]); cart = cart0 + 0.8 * (car_t - L["cart"])
+            esc, cart = min(max(esc, 6.0), 15.0), min(max(cart, 2.0), 8.0)
+    except Exception:
+        esc, cart = esc0, cart0
     return {"lh": lh, "la": la, "w": w, "fav": fav, "dog": "away" if fav == "home" else "home",
             "pfav": max(w[0], w[2]), "pdog": min(w[0], w[2]), "gap": gap,
-            "esc": round(L["esc"] + 1.6 * gap, 2), "esc_share": round(0.5 + 0.32 * (w[0] - w[2]), 3),
-            "cart": round(L["cart"] + 0.9 * (1 - gap) - 0.5, 2)}
+            "esc": round(esc, 2), "esc_share": round(0.5 + 0.32 * (w[0] - w[2]), 3),
+            "cart": round(cart, 2), "esc0": round(esc0, 2), "cart0": round(cart0, 2)}
 
 # ---------- distribuições ----------
 _DIST = {}
@@ -205,6 +216,10 @@ CALIB = json.load(open(os.path.join(HERE, "calib.json"))) if os.path.exists(os.p
 PROP_MARGIN = 0.93   # casas cobram ~7% em mercados de escanteio, cartão e afins
 HT_SEM_CALIB = {"ht_ou", "ht_1x2", "htft", "fh_more", "sh_more"}
 
+def _pover(mean, line):
+    """P(total > linha) numa Poisson com a média dada."""
+    k = int(math.floor(line)); return 1 - sum(pois(i, mean) for i in range(k + 1))
+
 def calib_prob(g, spec):
     """Probabilidade calibrada (frequência real por liga e força do favorito), ou None se o mercado não tem tabela."""
     if not CALIB: return None
@@ -237,7 +252,13 @@ def calib_prob(g, spec):
     if key not in tab or not any(tab[key]): return None
     pf = g["model"]["pfav"]
     b = 0 if pf < .40 else 1 if pf < .50 else 2 if pf < .60 else 3 if pf < .70 else 4 if pf < .80 else 5
-    p = min(0.98, max(0.02, tab[key][b]))
+    p = tab[key][b]
+    m = g["model"]
+    if t in ("corners_ou", "cards_ou"):
+        fam, base = ("esc", "esc0") if t == "corners_ou" else ("cart", "cart0")
+        if base in m and abs(m[fam] - m[base]) > 1e-9:
+            p += _pover(m[fam], spec["line"]) - _pover(m[base], spec["line"])
+    p = min(0.98, max(0.02, p))
     return 1 - p if inv else p
 
 # chutes: frequência real 2021–2026 (hist_matches), por liga: média de chutes, no alvo e P(over) nas linhas
@@ -266,7 +287,17 @@ def special_prob(g, spec):
     return None
 
 _PRICE = {}
+TOPO_INI, TOPO_INCL = 0.75, 0.35   # medido em 33 mil apostas apuradas: acima de 80% o modelo acerta 3 a 7 pontos menos do que promete
 def price(g, spec):
+    p, o = _price0(g, spec)
+    if p > TOPO_INI:
+        p2 = round(p - TOPO_INCL * (p - TOPO_INI), 4)
+        if not real_odd(g, spec) and 1 / p - 1 > 0:
+            o = round(min(99, max(1.01, 1 + (o - 1) * (1 / p2 - 1) / (1 / p - 1))), 2)   # odd fictícia acompanha a probabilidade corrigida
+        p = p2
+    return p, o
+
+def _price0(g, spec):
     key = (g["id"], json.dumps(spec, sort_keys=True), bool(g.get("real")))
     if key in _PRICE: return _PRICE[key]
     if spec["t"] == "ml":
@@ -782,7 +813,10 @@ def _team_form(league, name):
         t = best if _d.SequenceMatcher(None, n, best.lower()).ratio() >= 0.6 else None
     if not t: return None
     v = cand[t]
-    return {"ppg5": v[0], "gf5": v[1], "ga5": v[2], "sot5": v[3], "cf5": v[4], "ca5": v[5], "k5": v[6], "ultimo": v[7]}
+    out = {"ppg5": v[0], "gf5": v[1], "ga5": v[2], "sot5": v[3], "cf5": v[4], "ca5": v[5], "k5": v[6], "ultimo": v[7]}
+    if len(v) >= 14 and v[13] and v[13] >= 20:   # ritmo dos últimos 30 jogos (escanteios e cartões a favor/contra)
+        out.update({"cf30": v[9], "ca30": v[10], "ko30": v[11], "kp30": v[12], "n30": v[13]})
+    return out
 
 def features(g):
     h, a = _team_form(g["league"], g["home_name"]), _team_form(g["league"], g["away_name"])
@@ -1526,7 +1560,9 @@ def hist_seg(bid, league, odd, _H={}):
                 if stk: _H[(b_, lg, bd)] = ((lu - 0.03 * BASE * 60) / (stk + BASE * 60), n, (lu / stk) / (SDU[bd] / math.sqrt(max(1, n))))
     return _H.get((bid, league, band_of(odd)))
 
+VERDE_ODD_MIN = 1.30   # abaixo disso um erro apaga 4+ acertos e o modelo é otimista demais (ver TOPO_INI)
 def verde(bid, league, odd):
+    if odd < VERDE_ODD_MIN: return False
     h = hist_seg(bid, league, odd)
     return bool(h and h[0] >= 0.03 and h[1] >= 40 and h[2] >= 1.0 and bid not in SEM_PRECO and bid not in CONTROLES)
 

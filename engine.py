@@ -1421,6 +1421,8 @@ REV_NOTA = -5.0       # ou nota justa abaixo disso, com amostra
 REV_MIN = 60          # só revisa com pelo menos tantas apostas já apuradas
 REV_POR_RODADA = 3
 REV_MAX_ATIVAS = 30
+REV_ROI_MIN = 0.01    # a regra revisada precisa ter dado pelo menos +1% por aposta no passado (e lucro no último terço), senão o personagem segue como está
+REV_RUINS = {"rev_oikawa_v2": -17.0, "rev_zoro_v3": -1.0, "rev_misaki_v2": -9.5, "rev_burro_v2": -1.8}   # aceitas antes da regra nova, com teste negativo no passado
 _FAIXAS = "abcde"; _LIM = {"a": (1.0, 1.5), "b": (1.5, 2.0), "c": (2.0, 3.0), "d": (3.0, 5.0), "e": (5.0, 999.0)}
 
 def _sc(sub):
@@ -1469,7 +1471,9 @@ def diagnostico(st, bid, ja):
         if not fl: return None
         # teste no último terço (fora da amostra usada para escolher)
         ho = ps[int(len(ps) * 0.67):]; hs = [p for p in ho if _passa(p, fl, pgames)]
-        if len(hs) < 5 or sum(_unit(p) for p in hs) / len(hs) < sum(_unit(p) for p in ho) / len(ho): return None
+        if len(hs) < 8 or sum(_unit(p) for p in hs) / len(hs) < sum(_unit(p) for p in ho) / len(ho): return None
+        # melhorar não basta: a regra nova tem que dar lucro de verdade, no passado todo e também no último terço (que não foi usado para escolher)
+        if len(cur) < 25 or sum(_unit(p) for p in cur) / len(cur) < REV_ROI_MIN or sum(_unit(p) for p in hs) / len(hs) < 0: return None
         key = json.dumps(fl, sort_keys=True)
         if key in ja: return None
         return fl, why, len(cur), round(sum(_unit(p) for p in cur) / len(cur) * 100, 1)
@@ -1485,6 +1489,9 @@ def revisao_entry(pai, v, fl, why):
 def revisoes(st, F, dia):
     """Quem está em crise (banca abaixo de R$ 600 ou nota justa ruim) estuda onde erra, aprende com os melhores e nasce de novo, melhorado. A versão antiga segue jogando."""
     log = []; feitos = 0
+    for f in F:   # limpeza única: revisões aceitas com teste negativo saem (as apostas abertas delas terminam normalmente)
+        if f["id"] in REV_RUINS and ativo_lab(f):
+            f["aposentado"] = dia; log.append(f"revisão cancelada: {f['nome']} (a regra teria dado {REV_RUINS[f['id']]:+.1f}% por aposta no passado; revisão só vale com lucro)")
     if len([f for f in F if f.get("tipo") == "revisao" and ativo_lab(f)]) >= REV_MAX_ATIVAS: return log
     cands = []
     for b in B:

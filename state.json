@@ -128978,7 +128978,7 @@
      [
       [
        "1",
-       2.4
+       2.45
       ],
       [
        "X",
@@ -128986,11 +128986,11 @@
       ],
       [
        "2",
-       2.95
+       2.85
       ],
       [
        "+2.5",
-       1.69
+       1.714
       ],
       [
        "-2.5",
@@ -128998,11 +128998,11 @@
       ],
       [
        "Casa -0.5",
-       2.3
+       2.35
       ],
       [
        "Fora +0.5",
-       1.556
+       1.526
       ]
      ]
     ],
@@ -129011,7 +129011,7 @@
      [
       [
        "1",
-       2.4
+       2.45
       ],
       [
        "X",
@@ -129019,7 +129019,7 @@
       ],
       [
        "2",
-       2.95
+       2.85
       ]
      ]
     ],
@@ -129053,7 +129053,7 @@
       ],
       [
        "+2.5",
-       1.69
+       1.71
       ],
       [
        "-2.5",
@@ -129095,11 +129095,11 @@
       ],
       [
        "Fav. -0.5",
-       2.3
+       2.35
       ],
       [
        "Az. +0.5",
-       1.56
+       1.53
       ],
       [
        "Az. +1",
@@ -129205,15 +129205,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 2.4,
+    "odd_casa": 2.45,
     "odd_empate": 3.45,
-    "odd_fora": 2.95,
+    "odd_fora": 2.85,
     "linha_gols": 2.5,
-    "odd_over": 1.69,
+    "odd_over": 1.714,
     "odd_under": 2.15,
     "handicap_casa": -0.5,
-    "odd_hcp_casa": 2.3,
-    "odd_hcp_fora": 1.556,
+    "odd_hcp_casa": 2.35,
+    "odd_hcp_fora": 1.526,
     "abre_casa": 2.25,
     "abre_fora": 2.95,
     "espn_id": "401879221"
@@ -136271,6 +136271,293 @@
      ]
     ]
    ]
+  },
+  "espn-401888551": {
+   "w": {
+    "away": 39.5,
+    "draw": 26.3,
+    "home": 34.2
+   },
+   "id": "espn-401888551",
+   "away": "LUQ",
+   "home": "DEP",
+   "league": "paraguai",
+   "espn_id": "401888551",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "away_ppg": 1.35,
+   "home_ppg": 1.35,
+   "away_name": "Sportivo Luqueño",
+   "away_rank": 10,
+   "home_name": "Deportivo Recoleta",
+   "home_rank": 10,
+   "day": "2026-12-02",
+   "model": {
+    "lh": 1.2,
+    "la": 1.3,
+    "w": [
+     0.342,
+     0.263,
+     0.395
+    ],
+    "fav": "away",
+    "dog": "home",
+    "pfav": 0.395,
+    "pdog": 0.342,
+    "gap": 0.05299999999999999,
+    "esc": 9.58,
+    "esc_share": 0.483,
+    "cart": 5.85,
+    "esc0": 9.58,
+    "cart0": 5.85
+   },
+   "status": "scheduled",
+   "odds": [
+    [
+     "DraftKings (odd real)",
+     [
+      [
+       "1",
+       2.65
+      ],
+      [
+       "X",
+       3.45
+      ],
+      [
+       "2",
+       2.3
+      ],
+      [
+       "+2.5",
+       1.571
+      ],
+      [
+       "-2.5",
+       2.15
+      ],
+      [
+       "Casa +0.5",
+       1.541
+      ],
+      [
+       "Fora -0.5",
+       2.2
+      ]
+     ]
+    ],
+    [
+     "Resultado",
+     [
+      [
+       "1",
+       2.65
+      ],
+      [
+       "X",
+       3.45
+      ],
+      [
+       "2",
+       2.3
+      ]
+     ]
+    ],
+    [
+     "Dupla chance",
+     [
+      [
+       "1X",
+       1.6
+      ],
+      [
+       "X2",
+       1.49
+      ],
+      [
+       "Empate anula fav.",
+       1.82
+      ]
+     ]
+    ],
+    [
+     "Gols",
+     [
+      [
+       "+1.5",
+       1.4
+      ],
+      [
+       "-1.5",
+       3.14
+      ],
+      [
+       "+2.5",
+       1.57
+      ],
+      [
+       "-2.5",
+       2.15
+      ],
+      [
+       "+3.5",
+       4.28
+      ],
+      [
+       "-3.5",
+       1.28
+      ]
+     ]
+    ],
+    [
+     "Ambas marcam",
+     [
+      [
+       "Sim",
+       1.85
+      ],
+      [
+       "Não",
+       2.01
+      ]
+     ]
+    ],
+    [
+     "Handicap",
+     [
+      [
+       "Fav. -1.5",
+       5.45
+      ],
+      [
+       "Fav. -1",
+       4.29
+      ],
+      [
+       "Fav. -0.5",
+       2.2
+      ],
+      [
+       "Az. +0.5",
+       1.54
+      ],
+      [
+       "Az. +1",
+       1.29
+      ],
+      [
+       "Az. +1.5",
+       1.24
+      ]
+     ]
+    ],
+    [
+     "Gols do mandante",
+     [
+      [
+       "+0.5",
+       1.4
+      ],
+      [
+       "+1.5",
+       2.96
+      ],
+      [
+       "+2.5",
+       7.86
+      ]
+     ]
+    ],
+    [
+     "Gols do visitante",
+     [
+      [
+       "+0.5",
+       1.35
+      ],
+      [
+       "+1.5",
+       2.69
+      ],
+      [
+       "+2.5",
+       7.62
+      ]
+     ]
+    ],
+    [
+     "Escanteios",
+     [
+      [
+       "+8.5",
+       1.58
+      ],
+      [
+       "-8.5",
+       2.49
+      ],
+      [
+       "+9.5",
+       1.94
+      ],
+      [
+       "-9.5",
+       1.92
+      ],
+      [
+       "+10.5",
+       2.53
+      ],
+      [
+       "-10.5",
+       1.57
+      ],
+      [
+       "+11.5",
+       3.33
+      ],
+      [
+       "-11.5",
+       1.37
+      ]
+     ]
+    ],
+    [
+     "Cartões",
+     [
+      [
+       "+3.5",
+       1.62
+      ],
+      [
+       "-3.5",
+       2.39
+      ],
+      [
+       "+4.5",
+       2.24
+      ],
+      [
+       "-4.5",
+       1.7
+      ]
+     ]
+    ]
+   ],
+   "real": {
+    "odd_casa": 2.65,
+    "odd_empate": 3.45,
+    "odd_fora": 2.3,
+    "linha_gols": 2.5,
+    "odd_over": 1.571,
+    "odd_under": 2.15,
+    "handicap_casa": 0.5,
+    "odd_hcp_casa": 1.541,
+    "odd_hcp_fora": 2.2,
+    "abre_casa": 2.3,
+    "abre_fora": 2.7,
+    "espn_id": "401888551"
+   },
+   "feat": null
   }
  },
  "picks": [
@@ -1144568,7 +1144855,7 @@
    "market": "Resultado",
    "sel": "Coventry City vence",
    "prob": 0.4024,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.4,
    "stake": 13.86,
    "estudo": true,
@@ -1144636,7 +1144923,7 @@
    "market": "Resultado",
    "sel": "Ipswich Town vence",
    "prob": 0.3316,
-   "odd": 2.95,
+   "odd": 2.85,
    "odd_inicial": 2.95,
    "stake": 29.74,
    "estudo": true,
@@ -1144704,7 +1144991,7 @@
    "market": "Resultado",
    "sel": "Ipswich Town vence",
    "prob": 0.3316,
-   "odd": 2.95,
+   "odd": 2.85,
    "odd_inicial": 2.95,
    "stake": 24.71,
    "estudo": true,
@@ -1144954,7 +1145241,7 @@
    "market": "Resultado",
    "sel": "Coventry City vence",
    "prob": 0.4024,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.4,
    "stake": 12.08,
    "estudo": true,
@@ -1145022,7 +1145309,7 @@
    "market": "Resultado",
    "sel": "Coventry City vence",
    "prob": 0.4024,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.4,
    "stake": 12.97,
    "estudo": true,
@@ -1145090,7 +1145377,7 @@
    "market": "Resultado",
    "sel": "Ipswich Town vence",
    "prob": 0.3316,
-   "odd": 2.95,
+   "odd": 2.85,
    "odd_inicial": 2.95,
    "stake": 16.78,
    "estudo": true,
@@ -1145158,7 +1145445,7 @@
    "market": "Resultado",
    "sel": "Ipswich Town vence",
    "prob": 0.3316,
-   "odd": 2.95,
+   "odd": 2.85,
    "odd_inicial": 2.95,
    "stake": 23.89,
    "estudo": true,
@@ -1145668,7 +1145955,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4689,
-   "odd": 1.69,
+   "odd": 1.71,
    "odd_inicial": 1.71,
    "stake": 16.41,
    "estudo": true,
@@ -1146617,7 +1146904,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4689,
-   "odd": 1.69,
+   "odd": 1.71,
    "odd_inicial": 1.71,
    "stake": 20.6,
    "estudo": true,
@@ -1147365,7 +1147652,7 @@
    "market": "Handicap asiático",
    "sel": "Ipswich Town +0.5",
    "prob": 0.5976,
-   "odd": 1.56,
+   "odd": 1.53,
    "odd_inicial": 1.57,
    "stake": 16.91,
    "estudo": true,
@@ -1150679,7 +1150966,7 @@
    "market": "Resultado",
    "sel": "Coventry City vence",
    "prob": 0.4024,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.4,
    "stake": 10,
    "estudo": true,
@@ -1150747,7 +1151034,7 @@
    "market": "Resultado",
    "sel": "Coventry City vence",
    "prob": 0.4024,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.4,
    "stake": 87.01,
    "estudo": true,
@@ -1151160,7 +1151447,7 @@
    "market": "Handicap asiático",
    "sel": "Coventry City -0.5",
    "prob": 0.4024,
-   "odd": 2.3,
+   "odd": 2.35,
    "odd_inicial": 2.25,
    "stake": 13.42,
    "estudo": true,
@@ -1151441,7 +1151728,7 @@
    "market": "Resultado",
    "sel": "Coventry City vence",
    "prob": 0.4024,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.4,
    "stake": 14.23,
    "estudo": true,
@@ -1153003,7 +1153290,7 @@
    "market": "Vencedor",
    "sel": "Ipswich Town vence",
    "prob": 0.326,
-   "odd": 2.95,
+   "odd": 2.85,
    "odd_inicial": 2.95,
    "stake": 11.36,
    "estudo": true,
@@ -1153169,7 +1153456,7 @@
    "market": "Vencedor",
    "sel": "Ipswich Town vence",
    "prob": 0.326,
-   "odd": 2.95,
+   "odd": 2.85,
    "odd_inicial": 2.95,
    "stake": 12.87,
    "estudo": true,
@@ -1153731,7 +1154018,7 @@
    "market": "Resultado",
    "sel": "Ipswich Town vence",
    "prob": 0.3316,
-   "odd": 2.95,
+   "odd": 2.85,
    "odd_inicial": 2.95,
    "stake": 19.68,
    "estudo": true,
@@ -1201887,7 +1202174,8 @@
    "z": 2.04,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_valor_17|espn-401879219",
@@ -1201909,7 +1202197,2588 @@
    "z": 2.04,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "goku|espn-401888551",
+   "bettor": "goku",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.389,
+   "odd": 2.3,
+   "odd_inicial": 2.3,
+   "stake": 13.86,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "naruto|espn-401888551",
+   "bettor": "naruto",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "Deportivo Recoleta vence",
+   "prob": 0.3414,
+   "odd": 2.65,
+   "odd_inicial": 2.65,
+   "stake": 29.74,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "sasuke|espn-401888551",
+   "bettor": "sasuke",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "Deportivo Recoleta vence",
+   "prob": 0.3414,
+   "odd": 2.65,
+   "odd_inicial": 2.65,
+   "stake": 24.71,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "shikamaru|espn-401888551",
+   "bettor": "shikamaru",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "draw"
+   },
+   "market": "Resultado",
+   "sel": "Empate",
+   "prob": 0.2696,
+   "odd": 3.45,
+   "odd_inicial": 3.45,
+   "stake": 13.97,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "hinata|espn-401888551",
+   "bettor": "hinata",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "draw"
+   },
+   "market": "Resultado",
+   "sel": "Empate",
+   "prob": 0.2696,
+   "odd": 3.45,
+   "odd_inicial": 3.45,
+   "stake": 14.23,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "rocky|espn-401888551",
+   "bettor": "rocky",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "Deportivo Recoleta vence",
+   "prob": 0.3414,
+   "odd": 2.65,
+   "odd_inicial": 2.65,
+   "stake": 12.08,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "indiana|espn-401888551",
+   "bettor": "indiana",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.389,
+   "odd": 2.3,
+   "odd_inicial": 2.3,
+   "stake": 16.78,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "hansolo|espn-401888551",
+   "bettor": "hansolo",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.389,
+   "odd": 2.3,
+   "odd_inicial": 2.3,
+   "stake": 20.74,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "lisa|espn-401888551",
+   "bettor": "lisa",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "away"
+   },
+   "market": "Dupla chance",
+   "sel": "Sportivo Luqueño ou empate",
+   "prob": 0.6586,
+   "odd": 1.49,
+   "odd_inicial": 1.49,
+   "stake": 15.23,
+   "estudo": true,
+   "z": -1.74,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "bart|espn-401888551",
+   "bettor": "bart",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "home"
+   },
+   "market": "Dupla chance",
+   "sel": "Deportivo Recoleta ou empate",
+   "prob": 0.611,
+   "odd": 1.6,
+   "odd_inicial": 1.6,
+   "stake": 18.34,
+   "estudo": true,
+   "z": 1.36,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "marge|espn-401888551",
+   "bettor": "marge",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "home"
+   },
+   "market": "Dupla chance",
+   "sel": "Deportivo Recoleta ou empate",
+   "prob": 0.611,
+   "odd": 1.6,
+   "odd_inicial": 1.6,
+   "stake": 19.23,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "maggie|espn-401888551",
+   "bettor": "maggie",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "home"
+   },
+   "market": "Dupla chance",
+   "sel": "Deportivo Recoleta ou empate",
+   "prob": 0.611,
+   "odd": 1.6,
+   "odd_inicial": 1.6,
+   "stake": 13.46,
+   "estudo": true,
+   "z": 0.97,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "burro|espn-401888551",
+   "bettor": "burro",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "home"
+   },
+   "market": "Dupla chance",
+   "sel": "Deportivo Recoleta ou empate",
+   "prob": 0.611,
+   "odd": 1.6,
+   "odd_inicial": 1.6,
+   "stake": 15.23,
+   "estudo": true,
+   "z": 0.97,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "yoda|espn-401888551",
+   "bettor": "yoda",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dnb",
+    "sel": "away"
+   },
+   "market": "Empate anula",
+   "sel": "Sportivo Luqueño",
+   "prob": 0.5326,
+   "odd": 1.82,
+   "odd_inicial": 1.82,
+   "stake": 15.01,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "obiwan|espn-401888551",
+   "bettor": "obiwan",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dnb",
+    "sel": "away"
+   },
+   "market": "Empate anula",
+   "sel": "Sportivo Luqueño",
+   "prob": 0.5326,
+   "odd": 1.82,
+   "odd_inicial": 1.82,
+   "stake": 20.28,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "luffy|espn-401888551",
+   "bettor": "luffy",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.5",
+   "prob": 0.4562,
+   "odd": 1.57,
+   "odd_inicial": 1.57,
+   "stake": 16.41,
+   "estudo": true,
+   "z": 1.11,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "zoro|espn-401888551",
+   "bettor": "zoro",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.5438,
+   "odd": 2.15,
+   "odd_inicial": 2.15,
+   "stake": 11.62,
+   "estudo": true,
+   "z": -1.47,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "tanjiro|espn-401888551",
+   "bettor": "tanjiro",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 1.5",
+   "prob": 0.6967,
+   "odd": 1.4,
+   "odd_inicial": 1.4,
+   "stake": 23.56,
+   "estudo": true,
+   "z": 1.47,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "giyu|espn-401888551",
+   "bettor": "giyu",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 1.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 1.5",
+   "prob": 0.3033,
+   "odd": 3.14,
+   "odd_inicial": 3.14,
+   "stake": 6.07,
+   "estudo": true,
+   "z": -1.47,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "inosuke|espn-401888551",
+   "bettor": "inosuke",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 4.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 4.5",
+   "prob": 0.0987,
+   "odd": 9.49,
+   "odd_inicial": 9.49,
+   "stake": 65.47,
+   "estudo": true,
+   "z": 0.38,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "nezuko|espn-401888551",
+   "bettor": "nezuko",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 3.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 3.5",
+   "prob": 0.7689,
+   "odd": 1.28,
+   "odd_inicial": 1.28,
+   "stake": 14.3,
+   "estudo": true,
+   "z": -1.45,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "muzan|espn-401888551",
+   "bettor": "muzan",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 4.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 4.5",
+   "prob": 0.8483,
+   "odd": 1.16,
+   "odd_inicial": 1.16,
+   "stake": 15.55,
+   "estudo": true,
+   "z": -0.16,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "nami|espn-401888551",
+   "bettor": "nami",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.5438,
+   "odd": 2.15,
+   "odd_inicial": 2.15,
+   "stake": 27.65,
+   "estudo": true,
+   "z": -1.47,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "robin|espn-401888551",
+   "bettor": "robin",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 1.5",
+   "prob": 0.6967,
+   "odd": 1.4,
+   "odd_inicial": 1.4,
+   "stake": 23.79,
+   "estudo": true,
+   "z": 1.47,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "franky|espn-401888551",
+   "bettor": "franky",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 3.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 3.5",
+   "prob": 0.7689,
+   "odd": 1.28,
+   "odd_inicial": 1.28,
+   "stake": 13.63,
+   "estudo": true,
+   "z": -1.45,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "bulma|espn-401888551",
+   "bettor": "bulma",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.25,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.25",
+   "prob": 0.5233,
+   "odd": 1.86,
+   "odd_inicial": 1.86,
+   "stake": 26.35,
+   "estudo": true,
+   "z": 0.89,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "brook|espn-401888551",
+   "bettor": "brook",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.75,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.75",
+   "prob": 0.3911,
+   "odd": 2.46,
+   "odd_inicial": 2.46,
+   "stake": 30.35,
+   "estudo": true,
+   "z": 1.68,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "chopper|espn-401888551",
+   "bettor": "chopper",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.75,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.75",
+   "prob": 0.6089,
+   "odd": 1.6,
+   "odd_inicial": 1.6,
+   "stake": 8.86,
+   "estudo": true,
+   "z": -0.57,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "elsa|espn-401888551",
+   "bettor": "elsa",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.5438,
+   "odd": 2.15,
+   "odd_inicial": 2.15,
+   "stake": 14.8,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "sanji|espn-401888551",
+   "bettor": "sanji",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": true
+   },
+   "market": "Ambas marcam",
+   "sel": "Sim",
+   "prob": 0.5218,
+   "odd": 1.85,
+   "odd_inicial": 1.85,
+   "stake": 21.38,
+   "estudo": true,
+   "z": 1.5,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "usopp|espn-401888551",
+   "bettor": "usopp",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": false
+   },
+   "market": "Ambas marcam",
+   "sel": "Não",
+   "prob": 0.4782,
+   "odd": 2.01,
+   "odd_inicial": 2.01,
+   "stake": 10.81,
+   "estudo": true,
+   "z": -1.37,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "lawliet|espn-401888551",
+   "bettor": "lawliet",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": true
+   },
+   "market": "Ambas marcam",
+   "sel": "Sim",
+   "prob": 0.5218,
+   "odd": 1.85,
+   "odd_inicial": 1.85,
+   "stake": 20.17,
+   "estudo": true,
+   "z": 1.5,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "misa|espn-401888551",
+   "bettor": "misa",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": true
+   },
+   "market": "Ambas marcam",
+   "sel": "Sim",
+   "prob": 0.5218,
+   "odd": 1.85,
+   "odd_inicial": 1.85,
+   "stake": 22.03,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "light|espn-401888551",
+   "bettor": "light",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cs",
+    "score": [
+     1,
+     1
+    ]
+   },
+   "market": "Placar exato",
+   "sel": "1 x 1",
+   "prob": 0.1281,
+   "odd": 7.4,
+   "odd_inicial": 7.4,
+   "stake": 6.17,
+   "estudo": true,
+   "z": -1.0,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "near|espn-401888551",
+   "bettor": "near",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cs",
+    "score": [
+     0,
+     1
+    ]
+   },
+   "market": "Placar exato",
+   "sel": "0 x 1",
+   "prob": 0.1067,
+   "odd": 8.87,
+   "odd_inicial": 8.87,
+   "stake": 2.12,
+   "estudo": true,
+   "z": -1.0,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "mello|espn-401888551",
+   "bettor": "mello",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cs",
+    "score": [
+     1,
+     1
+    ]
+   },
+   "market": "Placar exato",
+   "sel": "1 x 1",
+   "prob": 0.1281,
+   "odd": 7.4,
+   "odd_inicial": 7.4,
+   "stake": 11.6,
+   "estudo": true,
+   "z": -1.0,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "rem|espn-401888551",
+   "bettor": "rem",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cs",
+    "score": [
+     1,
+     2
+    ]
+   },
+   "market": "Placar exato",
+   "sel": "1 x 2",
+   "prob": 0.0832,
+   "odd": 11.35,
+   "odd_inicial": 11.35,
+   "stake": 11.79,
+   "estudo": true,
+   "z": 0.63,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "bang|espn-401888551",
+   "bettor": "bang",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "away",
+    "line": -0.25
+   },
+   "market": "Handicap asiático",
+   "sel": "Sportivo Luqueño -0.25",
+   "prob": 0.4496,
+   "odd": 2.15,
+   "odd_inicial": 2.15,
+   "stake": 15.27,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "sonic|espn-401888551",
+   "bettor": "sonic",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "home",
+    "line": 0.25
+   },
+   "market": "Handicap asiático",
+   "sel": "Deportivo Recoleta +0.25",
+   "prob": 0.5504,
+   "odd": 1.77,
+   "odd_inicial": 1.77,
+   "stake": 21.11,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "garou|espn-401888551",
+   "bettor": "garou",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "home",
+    "line": 0.5
+   },
+   "market": "Handicap asiático",
+   "sel": "Deportivo Recoleta +0.5",
+   "prob": 0.611,
+   "odd": 1.54,
+   "odd_inicial": 1.54,
+   "stake": 16.91,
+   "estudo": true,
+   "z": 1.31,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "kakashi|espn-401888551",
+   "bettor": "kakashi",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "home",
+    "line": 1.0
+   },
+   "market": "Handicap asiático",
+   "sel": "Deportivo Recoleta +1.0",
+   "prob": 0.7682,
+   "odd": 1.29,
+   "odd_inicial": 1.29,
+   "stake": 19.06,
+   "estudo": true,
+   "z": 0.99,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "king|espn-401888551",
+   "bettor": "king",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "home",
+    "line": 1.5
+   },
+   "market": "Handicap asiático",
+   "sel": "Deportivo Recoleta +1.5",
+   "prob": 0.7991,
+   "odd": 1.24,
+   "odd_inicial": 1.24,
+   "stake": 19.53,
+   "estudo": true,
+   "z": -0.8,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "mario|espn-401888551",
+   "bettor": "mario",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Sportivo Luqueño: Mais de 1.5",
+   "prob": 0.3551,
+   "odd": 2.69,
+   "odd_inicial": 2.69,
+   "stake": 15.71,
+   "estudo": true,
+   "z": -1.2,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "luigi|espn-401888551",
+   "bettor": "luigi",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Sportivo Luqueño: Mais de 0.5",
+   "prob": 0.724,
+   "odd": 1.35,
+   "odd_inicial": 1.35,
+   "stake": 18.75,
+   "estudo": true,
+   "z": 0.06,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "pikachu|espn-401888551",
+   "bettor": "pikachu",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Deportivo Recoleta: Mais de 0.5",
+   "prob": 0.7005,
+   "odd": 1.4,
+   "odd_inicial": 1.4,
+   "stake": 25.19,
+   "estudo": true,
+   "z": 1.26,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "bowser|espn-401888551",
+   "bettor": "bowser",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 0.5,
+    "over": false
+   },
+   "market": "Gols do time",
+   "sel": "Deportivo Recoleta: Menos de 0.5",
+   "prob": 0.2995,
+   "odd": 3.18,
+   "odd_inicial": 3.18,
+   "stake": 5.77,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "yoshi|espn-401888551",
+   "bettor": "yoshi",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 1.5,
+    "over": false
+   },
+   "market": "Gols do time",
+   "sel": "Deportivo Recoleta: Menos de 1.5",
+   "prob": 0.6784,
+   "odd": 1.44,
+   "odd_inicial": 1.44,
+   "stake": 12.41,
+   "estudo": true,
+   "z": -1.56,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "toad|espn-401888551",
+   "bettor": "toad",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Deportivo Recoleta: Mais de 1.5",
+   "prob": 0.3216,
+   "odd": 2.96,
+   "odd_inicial": 2.96,
+   "stake": 23.58,
+   "estudo": true,
+   "z": -0.85,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "wario|espn-401888551",
+   "bettor": "wario",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Sportivo Luqueño: Mais de 0.5",
+   "prob": 0.724,
+   "odd": 1.35,
+   "odd_inicial": 1.35,
+   "stake": 19.95,
+   "estudo": true,
+   "z": 1.01,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "daisy|espn-401888551",
+   "bettor": "daisy",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Sportivo Luqueño: Mais de 1.5",
+   "prob": 0.3551,
+   "odd": 2.69,
+   "odd_inicial": 2.69,
+   "stake": 18.06,
+   "estudo": true,
+   "z": -0.85,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "alfred|espn-401888551",
+   "bettor": "alfred",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 0.5,
+    "over": false
+   },
+   "market": "Gols do time",
+   "sel": "Sportivo Luqueño: Menos de 0.5",
+   "prob": 0.276,
+   "odd": 3.44,
+   "odd_inicial": 3.44,
+   "stake": 17.14,
+   "estudo": true,
+   "z": -0.6,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "neo|espn-401888551",
+   "bettor": "neo",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ht_ou",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols no 1º tempo",
+   "sel": "Mais de 0.5",
+   "prob": 0.6753,
+   "odd": 1.45,
+   "odd_inicial": 1.45,
+   "stake": 20.51,
+   "estudo": true,
+   "z": 0.76,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "trinity|espn-401888551",
+   "bettor": "trinity",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ht_ou",
+    "line": 0.5,
+    "over": false
+   },
+   "market": "Gols no 1º tempo",
+   "sel": "Menos de 0.5",
+   "prob": 0.3247,
+   "odd": 2.96,
+   "odd_inicial": 2.96,
+   "stake": 9.3,
+   "estudo": true,
+   "z": -0.87,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "morpheus|espn-401888551",
+   "bettor": "morpheus",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ht_ou",
+    "line": 1.5,
+    "over": false
+   },
+   "market": "Gols no 1º tempo",
+   "sel": "Menos de 1.5",
+   "prob": 0.6899,
+   "odd": 1.42,
+   "odd_inicial": 1.42,
+   "stake": 15.87,
+   "estudo": true,
+   "z": -0.42,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "haku|espn-401888551",
+   "bettor": "haku",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ht_ou",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols no 1º tempo",
+   "sel": "Mais de 1.5",
+   "prob": 0.3101,
+   "odd": 3.09,
+   "odd_inicial": 3.09,
+   "stake": 14.79,
+   "estudo": true,
+   "z": 0.6,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "totoro|espn-401888551",
+   "bettor": "totoro",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ht_1x2",
+    "sel": "draw"
+   },
+   "market": "Resultado 1º tempo",
+   "sel": "Empate",
+   "prob": 0.4356,
+   "odd": 2.22,
+   "odd_inicial": 2.22,
+   "stake": 15.79,
+   "estudo": true,
+   "z": -0.57,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "smith|espn-401888551",
+   "bettor": "smith",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ht_1x2",
+    "sel": "away"
+   },
+   "market": "Resultado 1º tempo",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.2968,
+   "odd": 3.23,
+   "odd_inicial": 3.23,
+   "stake": 8.04,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "kiki|espn-401888551",
+   "bettor": "kiki",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "htft",
+    "ht": "draw",
+    "ft": "away"
+   },
+   "market": "Intervalo/Final",
+   "sel": "Empate / Sportivo Luqueño",
+   "prob": 0.1408,
+   "odd": 6.74,
+   "odd_inicial": 6.74,
+   "stake": 23.74,
+   "estudo": true,
+   "z": 0.48,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "ash|espn-401888551",
+   "bettor": "ash",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "sh_more"
+   },
+   "market": "Tempo com mais gols",
+   "sel": "2º tempo",
+   "prob": 0.4257,
+   "odd": 2.27,
+   "odd_inicial": 2.27,
+   "stake": 29.47,
+   "estudo": true,
+   "z": 0.32,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "chihiro|espn-401888551",
+   "bettor": "chihiro",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "fh_more"
+   },
+   "market": "Tempo com mais gols",
+   "sel": "1º tempo",
+   "prob": 0.3068,
+   "odd": 3.12,
+   "odd_inicial": 3.12,
+   "stake": 4.02,
+   "estudo": true,
+   "z": -0.68,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "gon|espn-401888551",
+   "bettor": "gon",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 9.5",
+   "prob": 0.4981,
+   "odd": 1.94,
+   "odd_inicial": 1.94,
+   "stake": 18.09,
+   "estudo": true,
+   "z": -1.08,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "kurapika|espn-401888551",
+   "bettor": "kurapika",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 8.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 8.5",
+   "prob": 0.6161,
+   "odd": 1.58,
+   "odd_inicial": 1.58,
+   "stake": 23.35,
+   "estudo": true,
+   "z": -0.65,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "leorio|espn-401888551",
+   "bettor": "leorio",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 10.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 10.5",
+   "prob": 0.3786,
+   "odd": 2.53,
+   "odd_inicial": 2.53,
+   "stake": 20.7,
+   "estudo": true,
+   "z": -0.48,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "hisoka|espn-401888551",
+   "bettor": "hisoka",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 11.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 11.5",
+   "prob": 0.285,
+   "odd": 3.33,
+   "odd_inicial": 3.33,
+   "stake": 21.51,
+   "estudo": true,
+   "z": 0.03,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "killua|espn-401888551",
+   "bettor": "killua",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 10.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 10.5",
+   "prob": 0.6214,
+   "odd": 1.57,
+   "odd_inicial": 1.57,
+   "stake": 11.63,
+   "estudo": true,
+   "z": 0.24,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "netero|espn-401888551",
+   "bettor": "netero",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 9.5",
+   "prob": 0.5019,
+   "odd": 1.92,
+   "odd_inicial": 1.92,
+   "stake": 10.77,
+   "estudo": true,
+   "z": 1.54,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "meruem|espn-401888551",
+   "bettor": "meruem",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 11.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 11.5",
+   "prob": 0.715,
+   "odd": 1.37,
+   "odd_inicial": 1.37,
+   "stake": 11.87,
+   "estudo": true,
+   "z": -0.3,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "alluka|espn-401888551",
+   "bettor": "alluka",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 9.5",
+   "prob": 0.5019,
+   "odd": 1.92,
+   "odd_inicial": 1.92,
+   "stake": 18.38,
+   "estudo": true,
+   "z": 0.75,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "mikasa|espn-401888551",
+   "bettor": "mikasa",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_1x2",
+    "sel": "away"
+   },
+   "market": "Mais escanteios",
+   "sel": "Sportivo Luqueño",
+   "prob": 0.4756,
+   "odd": 2.03,
+   "odd_inicial": 2.03,
+   "stake": 18.3,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "armin|espn-401888551",
+   "bettor": "armin",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_1x2",
+    "sel": "home"
+   },
+   "market": "Mais escanteios",
+   "sel": "Deportivo Recoleta",
+   "prob": 0.4287,
+   "odd": 2.24,
+   "odd_inicial": 2.24,
+   "stake": 5.37,
+   "estudo": true,
+   "z": -1.2,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "erwin|espn-401888551",
+   "bettor": "erwin",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_1x2",
+    "sel": "home"
+   },
+   "market": "Mais escanteios",
+   "sel": "Deportivo Recoleta",
+   "prob": 0.4287,
+   "odd": 2.24,
+   "odd_inicial": 2.24,
+   "stake": 14.1,
+   "estudo": true,
+   "z": -0.85,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "reiner|espn-401888551",
+   "bettor": "reiner",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_corners",
+    "sel": "away",
+    "line": 5.5,
+    "over": true
+   },
+   "market": "Escanteios do time",
+   "sel": "Sportivo Luqueño: Mais de 5.5",
+   "prob": 0.3777,
+   "odd": 2.53,
+   "odd_inicial": 2.53,
+   "stake": 34.29,
+   "estudo": true,
+   "z": 0.13,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "annie|espn-401888551",
+   "bettor": "annie",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_corners",
+    "sel": "home",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Escanteios do time",
+   "sel": "Deportivo Recoleta: Mais de 3.5",
+   "prob": 0.6476,
+   "odd": 1.51,
+   "odd_inicial": 1.51,
+   "stake": 15.49,
+   "estudo": true,
+   "z": -1.12,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "levi|espn-401888551",
+   "bettor": "levi",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 4.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 4.5",
+   "prob": 0.4286,
+   "odd": 2.24,
+   "odd_inicial": 2.24,
+   "stake": 15.93,
+   "estudo": true,
+   "z": -0.43,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "zeke|espn-401888551",
+   "bettor": "zeke",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 3.5",
+   "prob": 0.5992,
+   "odd": 1.62,
+   "odd_inicial": 1.62,
+   "stake": 21.39,
+   "estudo": true,
+   "z": 1.86,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "connie|espn-401888551",
+   "bettor": "connie",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 5.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 5.5",
+   "prob": 0.2849,
+   "odd": 3.33,
+   "odd_inicial": 3.33,
+   "stake": 10.38,
+   "estudo": true,
+   "z": -0.52,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "historia|espn-401888551",
+   "bettor": "historia",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": false
+   },
+   "market": "Cartões",
+   "sel": "Menos de 3.5",
+   "prob": 0.4008,
+   "odd": 2.39,
+   "odd_inicial": 2.39,
+   "stake": 9.47,
+   "estudo": true,
+   "z": -2.08,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "jean|espn-401888551",
+   "bettor": "jean",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 4.5,
+    "over": false
+   },
+   "market": "Cartões",
+   "sel": "Menos de 4.5",
+   "prob": 0.5714,
+   "odd": 1.7,
+   "odd_inicial": 1.7,
+   "stake": 14.73,
+   "estudo": true,
+   "z": 0.23,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "eren|espn-401888551",
+   "bettor": "eren",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 3.5",
+   "prob": 0.5992,
+   "odd": 1.62,
+   "odd_inicial": 1.62,
+   "stake": 19.87,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "tom|espn-401888551",
+   "bettor": "tom",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "oe",
+    "odd": true
+   },
+   "market": "Gols par/ímpar",
+   "sel": "Ímpar",
+   "prob": 0.4937,
+   "odd": 1.95,
+   "odd_inicial": 1.95,
+   "stake": 12.41,
+   "estudo": true,
+   "z": -0.09,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "jerry|espn-401888551",
+   "bettor": "jerry",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "oe",
+    "odd": false
+   },
+   "market": "Gols par/ímpar",
+   "sel": "Par",
+   "prob": 0.5063,
+   "odd": 1.91,
+   "odd_inicial": 1.91,
+   "stake": 19.99,
+   "estudo": true,
+   "z": -0.1,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "scooby|espn-401888551",
+   "bettor": "scooby",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Deportivo Recoleta: Mais de 0.5",
+   "prob": 0.7005,
+   "odd": 1.4,
+   "odd_inicial": 1.4,
+   "stake": 15.37,
+   "estudo": true,
+   "z": 0.42,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "salsicha|espn-401888551",
+   "bettor": "salsicha",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": false
+   },
+   "market": "Ambas marcam",
+   "sel": "Não",
+   "prob": 0.4782,
+   "odd": 2.01,
+   "odd_inicial": 2.01,
+   "stake": 9.92,
+   "estudo": true,
+   "z": -0.68,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "fred|espn-401888551",
+   "bettor": "fred",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "htft",
+    "ht": "away",
+    "ft": "away"
+   },
+   "market": "Intervalo/Final",
+   "sel": "Sportivo Luqueño / Sportivo Luqueño",
+   "prob": 0.2274,
+   "odd": 4.19,
+   "odd_inicial": 4.19,
+   "stake": 5.39,
+   "estudo": true,
+   "z": -1.2,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "velma|espn-401888551",
+   "bettor": "velma",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "home"
+   },
+   "market": "Dupla chance",
+   "sel": "Deportivo Recoleta ou empate",
+   "prob": 0.611,
+   "odd": 1.6,
+   "odd_inicial": 1.6,
+   "stake": 10.93,
+   "estudo": true,
+   "z": 0.34,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "homer|espn-401888551",
+   "bettor": "homer",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "Deportivo Recoleta vence",
+   "prob": 0.3414,
+   "odd": 2.65,
+   "odd_inicial": 2.65,
+   "stake": 20.0,
+   "estudo": false,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "patrick|espn-401888551",
+   "bettor": "patrick",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 4.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 4.5",
+   "prob": 0.4286,
+   "odd": 2.24,
+   "odd_inicial": 2.24,
+   "stake": 0.0,
+   "estudo": false,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "patinhas|espn-401888551",
+   "bettor": "patinhas",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.389,
+   "odd": 2.3,
+   "odd_inicial": 2.3,
+   "stake": 10,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "donald|espn-401888551",
+   "bettor": "donald",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.389,
+   "odd": 2.3,
+   "odd_inicial": 2.3,
+   "stake": 0.0,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "pateta|espn-401888551",
+   "bettor": "pateta",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 1.5",
+   "prob": 0.6967,
+   "odd": 1.4,
+   "odd_inicial": 1.4,
+   "stake": 20.0,
+   "estudo": true,
+   "z": 1.47,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "mickey|espn-401888551",
+   "bettor": "mickey",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "away"
+   },
+   "market": "Dupla chance",
+   "sel": "Sportivo Luqueño ou empate",
+   "prob": 0.6586,
+   "odd": 1.49,
+   "odd_inicial": 1.49,
+   "stake": 10,
+   "estudo": true,
+   "z": -1.74,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "bobesponja|espn-401888551",
+   "bettor": "bobesponja",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": true
+   },
+   "market": "Ambas marcam",
+   "sel": "Sim",
+   "prob": 0.5218,
+   "odd": 1.85,
+   "odd_inicial": 1.85,
+   "stake": 50,
+   "estudo": true,
+   "z": 1.5,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "kurama|espn-401888551",
+   "bettor": "kurama",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.389,
+   "odd": 2.3,
+   "odd_inicial": 2.3,
+   "stake": 18.31,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "jiraiya|espn-401879221",
+   "bettor": "jiraiya",
+   "game": "espn-401879221",
+   "day": "2026-12-01",
+   "kickoff": "2026-12-01T20:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "Coventry City vence",
+   "prob": 0.4024,
+   "odd": 2.45,
+   "odd_inicial": 2.45,
+   "stake": 17.64,
+   "estudo": true,
+   "z": -0.72,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "jiraiya|espn-401888551",
+   "bettor": "jiraiya",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "Deportivo Recoleta vence",
+   "prob": 0.3414,
+   "odd": 2.65,
+   "odd_inicial": 2.65,
+   "stake": 17.64,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "dumbledore|espn-401888551",
+   "bettor": "dumbledore",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.5438,
+   "odd": 2.15,
+   "odd_inicial": 2.15,
+   "stake": 16.25,
+   "estudo": true,
+   "z": -1.2,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "kevin|espn-401888551",
+   "bettor": "kevin",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "dnb",
+    "sel": "home"
+   },
+   "market": "Empate anula",
+   "sel": "Deportivo Recoleta",
+   "prob": 0.4674,
+   "odd": 2.07,
+   "odd_inicial": 2.07,
+   "stake": 20.25,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "endou|espn-401888551",
+   "bettor": "endou",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.5438,
+   "odd": 2.15,
+   "odd_inicial": 2.15,
+   "stake": 21.12,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "ishizaki|espn-401888551",
+   "bettor": "ishizaki",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "draw"
+   },
+   "market": "Resultado",
+   "sel": "Empate",
+   "prob": 0.2696,
+   "odd": 3.45,
+   "odd_inicial": 3.45,
+   "stake": 14.06,
+   "estudo": true,
+   "z": -1.47,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "kaneda|espn-401888551",
+   "bettor": "kaneda",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "goal_before",
+    "min": 30,
+    "yes": true
+   },
+   "market": "Minuto do 1º gol",
+   "sel": "Gol até os 30 min",
+   "prob": 0.5354,
+   "odd": 1.82,
+   "odd_inicial": 1.82,
+   "stake": 9.82,
+   "estudo": true,
+   "z": -0.72,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "deku|espn-401888551",
+   "bettor": "deku",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "sot_ou",
+    "line": 8.5,
+    "over": true
+   },
+   "market": "Chutes no alvo",
+   "sel": "Mais de 8.5",
+   "prob": 0.5167,
+   "odd": 1.87,
+   "odd_inicial": 1.87,
+   "stake": 41.24,
+   "estudo": true,
+   "z": 0.73,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "ekko|espn-401888551",
+   "bettor": "ekko",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "team_corners",
+    "sel": "home",
+    "line": 5.5,
+    "over": false
+   },
+   "market": "Escanteios do time",
+   "sel": "Deportivo Recoleta: Menos de 5.5",
+   "prob": 0.6811,
+   "odd": 1.44,
+   "odd_inicial": 1.44,
+   "stake": 21.48,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "fus_smith_tsukishima|espn-401888551|a",
+   "bettor": "fus_smith_tsukishima",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ht_1x2",
+    "sel": "away"
+   },
+   "market": "Resultado 1º tempo",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.2968,
+   "odd": 3.23,
+   "odd_inicial": 3.23,
+   "stake": 11.36,
+   "estudo": true,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "fus_smith_tsukishima|espn-401888551|b",
+   "bettor": "fus_smith_tsukishima",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "away"
+   },
+   "market": "Vencedor",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.395,
+   "odd": 2.3,
+   "odd_inicial": 2.3,
+   "stake": 11.36,
+   "estudo": true,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "fus_deku_tsukishima|espn-401888551|a",
+   "bettor": "fus_deku_tsukishima",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "sot_ou",
+    "line": 8.5,
+    "over": true
+   },
+   "market": "Chutes no alvo",
+   "sel": "Mais de 8.5",
+   "prob": 0.5167,
+   "odd": 1.87,
+   "odd_inicial": 1.87,
+   "stake": 12.87,
+   "estudo": true,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "fus_deku_tsukishima|espn-401888551|b",
+   "bettor": "fus_deku_tsukishima",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "away"
+   },
+   "market": "Vencedor",
+   "sel": "Sportivo Luqueño vence",
+   "prob": 0.395,
+   "odd": 2.3,
+   "odd_inicial": 2.3,
+   "stake": 12.87,
+   "estudo": true,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_sasuke_v2|espn-401888551",
+   "bettor": "rev_sasuke_v2",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "Deportivo Recoleta vence",
+   "prob": 0.3414,
+   "odd": 2.65,
+   "odd_inicial": 2.65,
+   "stake": 19.68,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_armin_v2|espn-401888551",
+   "bettor": "rev_armin_v2",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_1x2",
+    "sel": "home"
+   },
+   "market": "Mais escanteios",
+   "sel": "Deportivo Recoleta",
+   "prob": 0.4287,
+   "odd": 2.24,
+   "odd_inicial": 2.24,
+   "stake": 19.55,
+   "estudo": true,
+   "z": -1.2,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_elsa_v2|espn-401888551",
+   "bettor": "rev_elsa_v2",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.5438,
+   "odd": 2.15,
+   "odd_inicial": 2.15,
+   "stake": 14.72,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_kurapika_v2|espn-401888551",
+   "bettor": "rev_kurapika_v2",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 8.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 8.5",
+   "prob": 0.6161,
+   "odd": 1.58,
+   "odd_inicial": 1.58,
+   "stake": 21.65,
+   "estudo": true,
+   "z": -0.52,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_leorio_v2|espn-401888551",
+   "bettor": "rev_leorio_v2",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 10.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 10.5",
+   "prob": 0.3786,
+   "odd": 2.53,
+   "odd_inicial": 2.53,
+   "stake": 23.57,
+   "estudo": true,
+   "z": -0.72,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_alluka_v2|espn-401888551",
+   "bettor": "rev_alluka_v2",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 9.5",
+   "prob": 0.5019,
+   "odd": 1.92,
+   "odd_inicial": 1.92,
+   "stake": 18.83,
+   "estudo": true,
+   "z": 1.01,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_zeke_v3|espn-401888551",
+   "bettor": "rev_zeke_v3",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 3.5",
+   "prob": 0.5992,
+   "odd": 1.62,
+   "odd_inicial": 1.62,
+   "stake": 23.24,
+   "estudo": true,
+   "z": 1.31,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_netero_v2|espn-401888551",
+   "bettor": "rev_netero_v2",
+   "game": "espn-401888551",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T22:00:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 9.5",
+   "prob": 0.5019,
+   "odd": 1.92,
+   "odd_inicial": 1.92,
+   "stake": 20.0,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null
   }
  ],
  "days": [

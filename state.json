@@ -134246,7 +134246,7 @@
       ],
       [
        "Casa -0.5",
-       2.1
+       2.05
       ],
       [
        "Fora +0.5",
@@ -134343,7 +134343,7 @@
       ],
       [
        "Fav. -0.5",
-       2.1
+       2.05
       ],
       [
        "Az. +0.5",
@@ -134460,7 +134460,7 @@
     "odd_over": 1.667,
     "odd_under": 2.2,
     "handicap_casa": -0.5,
-    "odd_hcp_casa": 2.1,
+    "odd_hcp_casa": 2.05,
     "odd_hcp_fora": 1.667,
     "abre_casa": 2.4,
     "abre_fora": 2.7,
@@ -134537,7 +134537,7 @@
       ],
       [
        "Fora +0.5",
-       1.833
+       1.8
       ]
      ]
     ],
@@ -134634,7 +134634,7 @@
       ],
       [
        "Az. +0.5",
-       1.83
+       1.8
       ],
       [
        "Az. +1",
@@ -134748,7 +134748,7 @@
     "odd_under": 2.15,
     "handicap_casa": -0.5,
     "odd_hcp_casa": 1.87,
-    "odd_hcp_fora": 1.833,
+    "odd_hcp_fora": 1.8,
     "abre_casa": 1.952,
     "abre_fora": 3.55,
     "espn_id": "401878751"
@@ -1169624,7 +1169624,7 @@
    "market": "Handicap asiático",
    "sel": "Everton +0.5",
    "prob": 0.5104,
-   "odd": 1.83,
+   "odd": 1.8,
    "odd_inicial": 1.83,
    "stake": 16.91,
    "estudo": true,
@@ -1190927,7 +1190927,7 @@
    "market": "Handicap asiático",
    "sel": "AFC Bournemouth -0.5",
    "prob": 0.4415,
-   "odd": 2.1,
+   "odd": 2.05,
    "odd_inicial": 2.1,
    "stake": 13.42,
    "estudo": true,
@@ -1195712,7 +1195712,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401882698|a",
@@ -1195752,7 +1195753,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401879219|a",
@@ -1195792,7 +1195794,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401879220|a",
@@ -1195832,7 +1195835,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401879218|a",
@@ -1195872,7 +1195876,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401879222|a",
@@ -1195912,7 +1195917,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401878325|a",
@@ -1195952,7 +1195958,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401878322|a",
@@ -1195992,7 +1195999,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401878326|a",
@@ -1196032,7 +1196040,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401878323|a",
@@ -1196072,7 +1196081,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401878324|a",
@@ -1196112,7 +1196122,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401878321|a",
@@ -1196152,7 +1196163,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401879217|a",
@@ -1196192,7 +1196204,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401879223|a",
@@ -1196232,7 +1196245,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401878751|a",
@@ -1196272,7 +1196286,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401878750|a",
@@ -1196312,7 +1196327,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_smith_tsukishima|espn-401882700|a",
@@ -1196352,7 +1196368,8 @@
    "stake": 11.36,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401879218|a",
@@ -1196372,7 +1196389,8 @@
    "stake": 12.16,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401879218|b",
@@ -1196392,7 +1196410,8 @@
    "stake": 12.16,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401879222|a",
@@ -1196412,7 +1196431,8 @@
    "stake": 12.16,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401879222|b",
@@ -1196432,7 +1196452,8 @@
    "stake": 12.16,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401878324|a",
@@ -1196452,7 +1196473,8 @@
    "stake": 12.16,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401878324|b",
@@ -1196472,7 +1196494,8 @@
    "stake": 12.16,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401882698|a",
@@ -1196514,7 +1196537,8 @@
    "stake": 10.99,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401879222|a",
@@ -1196556,7 +1196580,8 @@
    "stake": 10.99,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401878322|a",
@@ -1196598,7 +1196623,8 @@
    "stake": 10.99,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401878326|a",
@@ -1196640,7 +1196666,8 @@
    "stake": 10.99,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401882700|a",
@@ -1196682,7 +1196709,8 @@
    "stake": 10.99,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401879222|a",
@@ -1196724,7 +1196752,8 @@
    "stake": 10.5,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401878322|a",
@@ -1196766,7 +1196795,8 @@
    "stake": 10.5,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401878326|a",
@@ -1196808,7 +1196838,8 @@
    "stake": 10.5,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_sasha|espn-401878322|a",
@@ -1196933,7 +1196964,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401879220|a",
@@ -1196974,7 +1197006,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401879218|a",
@@ -1197015,7 +1197048,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401879222|a",
@@ -1197056,7 +1197090,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878325|a",
@@ -1197097,7 +1197132,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878322|a",
@@ -1197138,7 +1197174,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878326|a",
@@ -1197179,7 +1197216,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878323|a",
@@ -1197220,7 +1197258,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878324|a",
@@ -1197261,7 +1197300,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878321|a",
@@ -1197302,7 +1197342,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401879217|a",
@@ -1197343,7 +1197384,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401879223|a",
@@ -1197384,7 +1197426,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878751|a",
@@ -1197425,7 +1197468,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878750|a",
@@ -1197466,7 +1197510,8 @@
    "stake": 12.87,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_sasha|espn-401879219|a",
@@ -1197634,7 +1197679,8 @@
    "stake": 9.41,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "jack|2026-12-02",
@@ -1198907,7 +1198953,8 @@
    "estudo": true,
    "z": 1.15,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401879222",
@@ -1198928,7 +1198975,8 @@
    "estudo": true,
    "z": 1.15,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401878322",
@@ -1198949,7 +1198997,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v2|espn-401879219",
@@ -1198970,7 +1199019,8 @@
    "estudo": true,
    "z": 1.15,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v2|espn-401879218",
@@ -1198991,7 +1199041,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v2|espn-401879222",
@@ -1199012,7 +1199063,8 @@
    "estudo": true,
    "z": 1.15,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v2|espn-401878322",
@@ -1199033,7 +1199085,8 @@
    "estudo": true,
    "z": -0.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v2|espn-401878326",
@@ -1199054,7 +1199107,8 @@
    "estudo": true,
    "z": -0.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v2|espn-401878324",
@@ -1199075,7 +1199129,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v2|espn-401936046",
@@ -1199096,7 +1199151,8 @@
    "estudo": true,
    "z": -0.6,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v2|espn-401878325",
@@ -1199117,7 +1199173,8 @@
    "estudo": true,
    "z": 1.36,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v2|espn-401878323",
@@ -1199138,7 +1199195,8 @@
    "estudo": true,
    "z": 1.86,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v2|espn-401878321",
@@ -1199159,7 +1199217,8 @@
    "estudo": true,
    "z": 1.86,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v2|espn-401879217",
@@ -1199180,7 +1199239,8 @@
    "estudo": true,
    "z": 0.54,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v2|espn-401879223",
@@ -1199201,7 +1199261,8 @@
    "estudo": true,
    "z": -1.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v2|espn-401878751",
@@ -1199222,7 +1199283,8 @@
    "estudo": true,
    "z": -1.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401879219",
@@ -1199243,7 +1199305,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401878322",
@@ -1199264,7 +1199327,8 @@
    "estudo": true,
    "z": -0.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401878326",
@@ -1199285,7 +1199349,8 @@
    "estudo": true,
    "z": -0.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_chihiro_v2|espn-401882698",
@@ -1199749,7 +1199814,8 @@
    "estudo": true,
    "z": -1.2,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_elsa_v2|espn-401878323",
@@ -1199771,7 +1199837,8 @@
    "estudo": true,
    "z": -1.2,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_elsa_v2|espn-401879223",
@@ -1199793,7 +1199860,8 @@
    "estudo": true,
    "z": -0.85,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_indiana_v2|espn-401879220",
@@ -1199814,7 +1199882,8 @@
    "estudo": true,
    "z": -0.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_indiana_v2|espn-401878750",
@@ -1199835,7 +1199904,8 @@
    "estudo": true,
    "z": -0.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_annie_v2|espn-401882698",
@@ -1200625,7 +1200695,8 @@
    "estudo": true,
    "z": -1.63,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_gohan_v2|espn-401879222",
@@ -1200646,7 +1200717,8 @@
    "estudo": true,
    "z": -1.63,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_gohan_v2|espn-401878324",
@@ -1200667,7 +1200739,8 @@
    "estudo": true,
    "z": -0.11,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jesse_v3|espn-401879219",
@@ -1200688,7 +1200761,8 @@
    "estudo": true,
    "z": 2.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jesse_v3|espn-401879222",
@@ -1200709,7 +1200783,8 @@
    "estudo": true,
    "z": 2.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jesse_v3|espn-401878322",
@@ -1200730,7 +1200805,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jesse_v3|espn-401882700",
@@ -1200751,7 +1200827,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_zeke_v3|espn-401936046",
@@ -1201146,7 +1201223,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_eleven_v2|espn-401882698",
@@ -1201278,7 +1201356,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401878322",
@@ -1201300,7 +1201379,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401878326",
@@ -1201322,7 +1201402,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_giyu_v2|espn-401879219",
@@ -1201387,7 +1201468,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hansolo_v2|espn-401878750",
@@ -1201408,7 +1201490,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_netero_v2|espn-401879221",
@@ -1201783,6 +1201866,50 @@
    "z": null,
    "grade": null,
    "pts": null
+  },
+  {
+   "id": "cons_5_1_segura_17|espn-401879219",
+   "bettor": "cons_5_1_segura_17",
+   "game": "espn-401879219",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Sunderland vence",
+   "prob": 0.0953,
+   "odd": 9.5,
+   "odd_inicial": 9.5,
+   "stake": 35.27,
+   "estudo": true,
+   "z": 2.04,
+   "grade": null,
+   "pts": null,
+   "apoio": 1
+  },
+  {
+   "id": "cons_5_1_valor_17|espn-401879219",
+   "bettor": "cons_5_1_valor_17",
+   "game": "espn-401879219",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Sunderland vence",
+   "prob": 0.0953,
+   "odd": 9.5,
+   "odd_inicial": 9.5,
+   "stake": 30.94,
+   "estudo": true,
+   "z": 2.04,
+   "grade": null,
+   "pts": null,
+   "apoio": 1
   }
  ],
  "days": [

@@ -1,13 +1,19 @@
 name: Teste TheRundown
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      k:
+        description: chave de teste
+        required: true
 jobs:
   teste:
     runs-on: ubuntu-latest
     steps:
       - name: Esportes disponíveis e custo em data points
         env:
-          K: ${{ secrets.RUNDOWN_KEY }}
+          K: ${{ github.event.inputs.k }}
         run: |
+          echo "::add-mask::$K"
           echo "== /sports =="
           curl -s -D /tmp/h1 -o /tmp/sports.json "https://therundown.io/api/v2/sports?key=$K"
           head -1 /tmp/h1; grep -i '^x-' /tmp/h1 | grep -vi key || true

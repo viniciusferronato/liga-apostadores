@@ -297,9 +297,21 @@ def price(g, spec):
         p = p2
     return p, o
 
+def _opp(spec):
+    s = dict(spec)
+    if s["t"] == "ou": s["over"] = not s["over"]
+    else: s["sel"] = "away" if s["sel"] == "home" else "home"; s["line"] = -s["line"]
+    return s
+
 def _price0(g, spec):
     key = (g["id"], json.dumps(spec, sort_keys=True), bool(g.get("real")))
     if key in _PRICE: return _PRICE[key]
+    if sport_of(g) != "futebol" and spec["t"] in ("ou", "ah"):   # NBA/NHL/NFL: só existe com odd real da casa (TheRundown); chance = a do mercado sem a margem
+        ro, ro2 = real_odd(g, spec), real_odd(g, _opp(spec))
+        if ro and ro2:
+            a, b = 1 / float(ro), 1 / float(ro2); res = (round(a / (a + b), 4), round(float(ro), 2))
+        else: res = (0.5, 1.9)
+        _PRICE[key] = res; return res
     if spec["t"] == "ml":
         ro = real_odd(g, spec); p = g["model"]["w"][0 if spec["sel"] == "home" else 2]
         res = (round(p, 4), round(float(ro), 2) if ro else round(min(99, max(1.01, 1 + (1 / p - 1) * MARGIN)), 2)); _PRICE[key] = res; return res
@@ -336,9 +348,9 @@ def label(g, spec):
         "1x2": lambda: ("Resultado", "Empate" if spec.get("sel") == "draw" else f"{n(spec.get('sel'))} vence"),
         "dc": lambda: ("Dupla chance", f"{n(spec.get('sel'))} ou empate"),
         "dnb": lambda: ("Empate anula", n(spec.get("sel"))),
-        "ou": lambda: ("Total de gols", f"{o} {spec.get('line')}"),
+        "ou": lambda: ("Total de pontos" if sport_of(g) != "futebol" else "Total de gols", f"{o} {spec.get('line')}"),
         "btts": lambda: ("Ambas marcam", "Sim" if spec.get("yes") else "Não"),
-        "ah": lambda: ("Handicap asiático", f"{n(spec.get('sel'))} {sgn(spec.get('line', 0))}"),
+        "ah": lambda: ("Handicap" if sport_of(g) != "futebol" else "Handicap asiático", f"{n(spec.get('sel'))} {sgn(spec.get('line', 0))}"),
         "cs": lambda: ("Placar exato", f"{spec['score'][0]} x {spec['score'][1]}" if "score" in spec else ""),
         "team_ou": lambda: ("Gols do time", f"{n(spec.get('sel'))}: {o} {spec.get('line')}"),
         "ht_ou": lambda: ("Gols no 1º tempo", f"{o} {spec.get('line')}"),
@@ -714,6 +726,30 @@ bet("todoroki", "Todoroki", "My Hero Academia", "Pontaria fria", MC, "Menos de 7
 # ---------- outros esportes (vencedor do jogo; odd = probabilidade Sportradar + margem, ou DraftKings quando houver) ----------
 NBA_, NHL_, NFL_ = "NBA", "NHL", "NFL"
 ml = lambda sel: S("ml", sel=sel)
+def _rr(g): return g.get("real") or {}
+def _tot(g):
+    r = _rr(g); return r.get("linha_gols") if r.get("odd_over") and r.get("odd_under") else None
+def _spread(g, fav_side):
+    """Handicap da casa de apostas: fav_side=True devolve o favorito do mercado (linha negativa); False o azarão (linha positiva)."""
+    r = _rr(g)
+    if r.get("handicap_casa") is None or not r.get("odd_hcp_casa"): return None
+    hl = float(r["handicap_casa"]); home_fav = hl < 0
+    if hl == 0: return None
+    sel = ("home" if home_fav else "away") if fav_side else ("away" if home_fav else "home")
+    return S("ah", sel=sel, line=(hl if sel == "home" else -hl))
+def _over(g, o): L = _tot(g); return S("ou", line=L, over=o) if L is not None else None
+bet("kise", "Kise Ryota", "Kuroko no Basket", "Over NBA", "NBA · total de pontos", "Sempre o mais (over) da linha principal de pontos da casa.", lambda g, r: _over(g, True), sport="nba")
+bet("midorima", "Midorima", "Kuroko no Basket", "Under NBA", "NBA · total de pontos", "Sempre o menos (under) da linha principal de pontos da casa.", lambda g, r: _over(g, False), sport="nba")
+bet("murasakibara", "Murasakibara", "Kuroko no Basket", "Favorito cobre o handicap NBA", "NBA · handicap", "O favorito da casa de apostas, dando o handicap.", lambda g, r: _spread(g, True), sport="nba")
+bet("kagami", "Kagami Taiga", "Kuroko no Basket", "Azarão cobre o handicap NBA", "NBA · handicap", "O azarão da casa de apostas, recebendo o handicap.", lambda g, r: _spread(g, False), sport="nba")
+bet("bokuto", "Bokuto", "Haikyuu", "Over NHL", "NHL · total de gols", "Sempre o mais (over) da linha de gols da casa.", lambda g, r: _over(g, True), sport="nhl")
+bet("akaashi", "Akaashi", "Haikyuu", "Under NHL", "NHL · total de gols", "Sempre o menos (under) da linha de gols da casa.", lambda g, r: _over(g, False), sport="nhl")
+bet("daichi", "Daichi", "Haikyuu", "Azarão com handicap NHL", "NHL · handicap", "O azarão recebendo 1,5 gol (puck line).", lambda g, r: _spread(g, False), sport="nhl")
+bet("tanaka", "Ryunosuke Tanaka", "Haikyuu", "Favorito dá handicap NHL", "NHL · handicap", "O favorito dando 1,5 gol: só paga se vencer por 2 ou mais.", lambda g, r: _spread(g, True), sport="nhl")
+bet("monta", "Monta", "Eyeshield 21", "Over NFL", "NFL · total de pontos", "Sempre o mais (over) da linha de pontos da casa.", lambda g, r: _over(g, True), sport="nfl")
+bet("mizumachi", "Mizumachi", "Eyeshield 21", "Under NFL", "NFL · total de pontos", "Sempre o menos (under) da linha de pontos da casa.", lambda g, r: _over(g, False), sport="nfl")
+bet("musashi", "Musashi", "Eyeshield 21", "Favorito cobre o handicap NFL", "NFL · handicap", "O favorito dando os pontos do handicap.", lambda g, r: _spread(g, True), sport="nfl")
+bet("taki", "Taki", "Eyeshield 21", "Azarão cobre o handicap NFL", "NFL · handicap", "O azarão recebendo os pontos do handicap.", lambda g, r: _spread(g, False), sport="nfl")
 bet("sakuragi", "Sakuragi", "Slam Dunk", "Azarão NBA abaixo de 30%", NBA_, "Azarão com menos de 30% de chance. No estudo de 8 mil jogos perdeu 17%: fica para provar se o estudo estava certo.", lambda g, r: ml(dog(g)) if pd_(g) < .30 else None, sport="nba")
 bet("akagi", "Akagi", "Slam Dunk", "Favorito NBA 75%+", NBA_, "Vencedor do jogo quando o favorito tem 75% ou mais.", lambda g, r: ml(fav(g)) if pf(g) >= .75 else None, sport="nba")
 bet("rukawa", "Rukawa", "Slam Dunk", "Favorito NBA 55–75%", NBA_, "Favorito médio, entre 55% e 75%: odd entre 1,3 e 1,8.", lambda g, r: ml(fav(g)) if .55 <= pf(g) < .75 else None, sport="nba")
@@ -866,7 +902,13 @@ def add_games(path):
 def odds_board(g):
     f, d = fav(g), dog(g)
     if sport_of(g) != "futebol":
-        return [["Vencedor", [[g["home_name"], price(g, S("ml", sel="home"))[1]], [g["away_name"], price(g, S("ml", sel="away"))[1]]]]]
+        out = [["Vencedor", [[g["home_name"], price(g, S("ml", sel="home"))[1]], [g["away_name"], price(g, S("ml", sel="away"))[1]]]]]
+        r = g.get("real") or {}
+        if r.get("odd_over") and r.get("linha_gols") is not None:
+            out.append([f"Total de pontos (linha {r['linha_gols']:g})", [[f"+{r['linha_gols']:g}", float(r["odd_over"])], [f"-{r['linha_gols']:g}", float(r["odd_under"])]]])
+        if r.get("odd_hcp_casa") and r.get("handicap_casa") is not None:
+            hl = float(r["handicap_casa"]); out.append(["Handicap", [[f"{g['home_name']} {hl:+g}", float(r["odd_hcp_casa"])], [f"{g['away_name']} {-hl:+g}", float(r["odd_hcp_fora"])]]])
+        return out
     rows = [("Resultado", [("1", S("1x2", sel="home")), ("X", S("1x2", sel="draw")), ("2", S("1x2", sel="away"))]),
             ("Dupla chance", [("1X", S("dc", sel="home")), ("X2", S("dc", sel="away")), ("Empate anula fav.", S("dnb", sel=f))]),
             ("Gols", [(f"{'+' if o else '-'}{l}", S("ou", line=l, over=o)) for l in (1.5, 2.5, 3.5) for o in (True, False)]),
@@ -920,6 +962,35 @@ def attach_odds(path):
                 if ro:
                     p["odd"] = round(float(ro), 2); p["fonte"] = "DraftKings"; repriced += 1
     save(st); print(n, "jogos com odds reais;", repriced, "palpites repreçados")
+
+RD_ESPORTE = {"nba", "nhl", "nfl", "epl", "ligue_1", "bundesliga", "la_liga", "serie_a", "champions_league", "europa_league", "mls", "liga_mx"}
+def _toks(s): return {w for w in _norm(s).split() if len(w) >= 4}
+
+def attach_rundown(path):
+    """Junta as odds da TheRundown (cache rundown.json, 1 busca por dia) aos jogos em aberto. Só completa o que a DraftKings do Supabase não trouxe."""
+    if not os.path.exists(path): print("sem rundown.json"); return
+    ev = json.load(open(path)).get("eventos", [])
+    if not ev: return
+    st = load(); now = datetime.datetime.now(datetime.timezone.utc); n = 0
+    for g in st["games"].values():
+        if g["league"] not in RD_ESPORTE or g.get("status") == "final": continue
+        k = datetime.datetime.fromisoformat(g["kickoff"])
+        if k <= now: continue
+        best = None
+        for e in ev:
+            ek = datetime.datetime.fromisoformat(e["kickoff"].replace("Z", "+00:00"))
+            if abs((ek - k).total_seconds()) > 1800: continue
+            sc = (len(_toks(g["home_name"]) & _toks(e["casa"])) > 0) + (len(_toks(g["away_name"]) & _toks(e["fora"])) > 0)
+            if sc == 2 and (best is None): best = e
+        if not best: continue
+        r = g.setdefault("real", {}); e = best
+        def put(k2, v):
+            if v is not None and r.get(k2) is None: r[k2] = v
+        put("odd_casa", e.get("ml_casa")); put("odd_fora", e.get("ml_fora")); put("odd_empate", e.get("ml_empate"))
+        if e.get("total"): put("linha_gols", e["total"]["linha"]); put("odd_over", e["total"]["over"]); put("odd_under", e["total"]["under"])
+        if e.get("hcp"): put("handicap_casa", e["hcp"]["linha"]); put("odd_hcp_casa", e["hcp"]["casa"]); put("odd_hcp_fora", e["hcp"]["fora"])
+        r["rundown"] = 1; g["odds"] = odds_board(g); n += 1
+    save(st); print(n, "jogos com odds da TheRundown")
 
 def bankroll(st, bid):
     return BANCA + sum(p["pts"] for p in st["picks"] if p["bettor"] == bid and p.get("pts") is not None)
@@ -1646,6 +1717,7 @@ if __name__ == "__main__":
     elif c == "migrate": migrate()
     elif c == "attach-odds": attach_odds(sys.argv[2])
     elif c == "clv": clv(sys.argv[2])
+    elif c == "attach-rundown": attach_rundown(sys.argv[2])
     elif c == "settle-sql": settle_sql(sys.argv[2])
     elif c == "reprice": reprice(sys.argv[2] if len(sys.argv) > 2 else datetime.datetime.now(datetime.timezone.utc).isoformat())
     elif c == "render": render()

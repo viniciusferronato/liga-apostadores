@@ -1,11 +1,15 @@
 name: Atualizar Liga
 on:
   schedule:
-    # Uma vez por dia. O GitHub costuma atrasar horas o agendamento, então pedimos
-    # às 21h05 (Dublin no inverno) para tudo estar pronto até a meia-noite.
-    # A segunda linha é reserva, caso o GitHub atrase ou pule a primeira.
-    - cron: "5 21 * * *"
-    - cron: "50 22 * * *"
+    # O GitHub atrasa ou pula agendamentos (visto: pedido às 21:05 rodou às 09:46 do dia seguinte, e um dia inteiro foi pulado).
+    # Por isso há vários horários, todos em minutos "quebrados" (fora do topo da hora, onde o atraso é maior).
+    # Rodar mais de uma vez no dia é seguro: a TheRundown só é consultada 1 vez por dia (ver rundown.py).
+    - cron: "17 21 * * *"
+    - cron: "43 22 * * *"
+    - cron: "27 23 * * *"
+    - cron: "11 1 * * *"
+    - cron: "37 3 * * *"
+    - cron: "23 6 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -22,9 +26,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 run.py
+        env:
+          RUNDOWN_KEY: ${{ secrets.RUNDOWN_KEY }}
       - run: |
           git config user.name liga-bot
           git config user.email liga-bot@users.noreply.github.com
           git add -A
           git diff --cached --quiet || git commit -m "atualizacao $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull -q --rebase || true
           git push

@@ -29,6 +29,10 @@ def main():
     novos = [g for g in feed["jogos"] if g["id"] not in st["games"]]
     if novos: dump("jogos_novos.json", novos); sh("add-games", "jogos_novos.json")
     dump("supa_odds.json", feed["odds"]); sh("attach-odds", "supa_odds.json")
+    try:   # TheRundown: 1 busca por dia, só com a chave configurada; qualquer erro é ignorado
+        import rundown; rundown.run()
+    except Exception as e: print("rundown ignorado:", e)
+    sh("attach-rundown", os.path.join(HERE, "rundown.json"))
     dump("closing.json", feed["fech"]); sh("clv", "closing.json")
     if completo: sh("evolve")
     sh("fill"); sh("reprice"); sh("render")

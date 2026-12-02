@@ -173,6 +173,15 @@ tr.detail td>*{max-width:calc(100vw - 58px)}
 .mbtns button,.mimp{font:600 13px inherit;padding:8px 14px;border-radius:6px;border:1px solid var(--pitch);background:var(--pitch);color:#fff;cursor:pointer}
 .mbtns .ghost,.mimp{background:transparent;color:var(--pitch)}
 .mbank{display:flex;align-items:center;gap:10px;margin:6px 0 12px}.mbank input{width:120px}
+
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px;margin:12px 0 16px}
+.dcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.dcard.wide{grid-column:1/-1}
+.dcard h4{font-family:var(--display);font-size:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:600}
+.dcard svg{width:100%;height:auto;display:block}.dcard .cap{font-size:12px;color:var(--muted);margin-top:6px}
+.dt{width:100%;border-collapse:collapse;font-size:13px}.dt th{padding:6px 4px}.dt td{padding:6px 4px;border-bottom:1px solid var(--line)}
+.dt td.num{font-family:var(--mono);font-size:12px;text-align:right}.dbar{height:6px;border-radius:3px;background:var(--line);position:relative;min-width:60px}
+.dbar i{position:absolute;top:0;bottom:0;border-radius:3px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr))!important}
 .mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;border-bottom:1px solid var(--line);padding:10px 0}
 .mrow .g{font-weight:600}.mrow .r{text-align:right;font-family:var(--mono);font-size:12px}
 .mrow select{font-size:12px;padding:3px}.mrow .del{background:none;border:0;color:var(--muted);cursor:pointer;font-size:12px;text-decoration:underline}
@@ -205,7 +214,7 @@ tr.detail td>*{max-width:calc(100vw - 58px)}
 <main>
   <section id="v-insights" hidden>
     <p class="hint">Aqui fica <b>só o que já provou que funciona</b>: as <b>apostas verdes</b>. Entram apostas de qualquer personagem, desde que caiam numa liga e faixa de odd em que ele deu lucro no teste de 5 temporadas (pelo menos 40 apostas, sem ser sorte). Ao vivo, essas apostas rendem bem acima das outras. Para cada uma: o que apostar, quanto colocar e a odd mínima. Toque em <b>Registrar</b> para guardar em Minhas apostas.</p>
-    <div class="filters"><label for="ibank" class="src">Minha banca</label><select id="ibank"><option>50</option><option selected>100</option><option>200</option><option>500</option><option>1000</option></select><label for="idia" class="src">Dia</label><select id="idia"></select><label for="iforte" class="src">Mostrar</label><select id="iforte"><option value="verde" selected>Só as verdes (provadas)</option><option value="top">Top do top dos 10 melhores</option><option value="">Todas as apostas dos 10 melhores</option></select></div>
+    <div class="filters"><label for="ibank" class="src">Minha banca real (R$)</label><input id="ibank" type="number" min="1" step="1" inputmode="decimal" value="100" style="width:110px" aria-describedby="ibankh"><span class="src" id="ibankh">digite o quanto você tem; os valores se ajustam</span><label for="idia" class="src">Dia</label><select id="idia"></select><label for="iforte" class="src">Mostrar</label><select id="iforte"><option value="verde" selected>Só as verdes (provadas)</option><option value="top">Top do top dos 10 melhores</option><option value="">Todas as apostas dos 10 melhores</option></select></div>
     <div class="track" id="itrack"></div>
     <div class="tsum" id="isum"></div>
     <div style="margin:8px 0"><button type="button" class="ireg" id="iexp" style="padding:9px 14px;font-size:13px">Copiar verdes para o Claude (Chrome)</button> <span class="src" id="iexpmsg"></span><textarea id="iexptxt" readonly style="display:none;width:100%;height:140px;margin-top:6px;font:12px var(--mono)"></textarea>
@@ -584,7 +593,7 @@ function stkStats(){const S=MB.stake||{},rows=[];let sem=0,aba=0;
   const a=r(x=>u(x,x.o)),b=r(x=>u(x,x.m)), f=v=>v==null?"–":(v>0?"+":"")+v+"%";
   $("#istat").innerHTML=`<b>Na Stake de verdade</b> (apostas já apuradas): ${tot} conferidas · ${sem} sem mercado · ${aba} abaixo da odd mínima · <b>${rows.length} valeram</b>${rows.length?`. Lucro por aposta com a odd da Stake: <b>${f(a)}</b> (com a odd do modelo seria ${f(b)}).`:"."}`}
 function drawVerdes(){
-  const now=Date.now(), bank=+$("#ibank").value, lim=now+36*36e5, M=new Map(), nome=Object.fromEntries(DATA.board.map(b=>[b.id,b.nome]));
+  const now=Date.now(), bank=Math.max(1,+$("#ibank").value||100), lim=now+36*36e5, M=new Map(), nome=Object.fromEntries(DATA.board.map(b=>[b.id,b.nome]));
   for(const p of DATA.picks){
     if(!p.verde||p.grade!=null||!(p.stake>0)||!p.spec)continue;const t=new Date(p.kickoff).getTime();if(t<=now||t>lim)continue;
     const k=p.game+"|"+dirKey(p.spec), x=M.get(k)||{ps:[]};x.ps.push(p);M.set(k,x)}
@@ -603,11 +612,11 @@ function drawVerdes(){
   window._ins=new Map(items.map(i=>[i.key,i]));stkStats();
   const V=DATA.verde||{}, games=Object.fromEntries(DATA.games.map(g=>[g.id,g]));
   $("#itrack").innerHTML=V.n?`<div class="tsum"><div><b class="${V.roi>0?"pts-pos":"pts-neg"}">${V.roi>0?"+":""}${V.roi}%</b><span>lucro por aposta ao vivo</span></div><div><b>${V.acertos}/${V.n}</b><span>acertos</span></div><div><b>${V.dias_pos}/${V.dias}</b><span>dias no lucro</span></div></div><p class="src">Resultado real de quem seguiu só as verdes. Ainda são poucos dias: um dia ruim acontece, e o que vale é a soma de muitos dias.</p>`:"";
-  $("#isum").innerHTML=`<div><b>${items.length}</b><span>apostas verdes nas próximas 36 h</span></div><div><b>${brl(items.slice(0,10).reduce((s,i)=>s+Math.max(1,Math.round(bank*i.pct)/100),0))}</b><span>nas 10 melhores, banca de ${brl(bank)}</span></div>`;
+  $("#isum").innerHTML=`<div><b>${items.length}</b><span>apostas verdes nas próximas 36 h</span></div><div><b>${brl(items.slice(0,10).reduce((s,i)=>s+Math.max(0.5,Math.round(bank*i.pct)/100),0))}</b><span>nas 10 melhores, banca de ${brl(bank)}</span></div>`;
   if(!items.length){$("#ilist").innerHTML='<p class="tnone">Nenhuma aposta verde nas próximas 36 horas. Isso é normal: só entra aqui o que já provou lucro. Dia sem verde é dia de não apostar.</p>';return}
   let day="";
   const card=(i,gh="")=>{const g=games[i.p.game],d=new Date(i.p.kickoff).toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"2-digit",timeZone:"Europe/Dublin"});
-    const head=d!==day?`<div class="iday">${esc(d)}</div>`:"";day=d;const stake=Math.max(1,Math.round(bank*i.pct)/100);
+    const head=d!==day?`<div class="iday">${esc(d)}</div>`:"";day=d;const stake=Math.max(0.5,Math.round(bank*i.pct)/100);
     return head+gh+`<article class="icard f3"><div><div class="k">${new Date(i.p.kickoff).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Dublin"})}${g?" · "+esc(LG[g.league]||g.league):""}</div>
       <div class="bet">${esc(i.p.market+": "+i.p.sel)}</div>${i.p.spec&&(i.p.spec.t==="corners_1x2"||i.p.spec.t==="corners_ah")?`<div class="src">Sem esse mercado na sua casa? Use "${esc(i.p.sel)} total de escanteios: mais de 4.5", que vai na mesma direção (a odd mínima não vale para ela).</div>`:""}
       <div class="who"><span class="st on">verde</span> vantagem estimada <b>+${i.e.toFixed(1)}%</b> · provada em ${i.n} apostas de 5 temporadas · ${esc(i.quem.join(", "))}</div></div>
@@ -621,7 +630,7 @@ function drawVerdes(){
 }
 function drawInsights(){
   if($("#iforte").value==="verde"){drawVerdes();return}
-  const now=Date.now(), bank=+$("#ibank").value, top=topTen(), M=new Map();
+  const now=Date.now(), bank=Math.max(1,+$("#ibank").value||100), top=topTen(), M=new Map();
   for(const b of top){
     for(const p of DATA.picks){
       if(p.bettor!==b.id||!(p.stake>0)||p.grade!=null||new Date(p.kickoff).getTime()<=now)continue;
@@ -672,7 +681,7 @@ function drawInsights(){
   $("#ilist").innerHTML=items.map(i=>{
     const g=i.p.game?games[i.p.game]:null, d=new Date(i.p.kickoff).toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"2-digit",timeZone:"Europe/Dublin"});
     const head=d!==day?`<div class="iday">${esc(d)}</div>`:""; day=d;
-    const stake=Math.max(1,Math.round(bank*i.pct)/100);
+    const stake=Math.max(0.5,Math.round(bank*i.pct)/100);
     return head+`<article class="icard f${i.forca}"><div>
       <div class="k">${new Date(i.p.kickoff).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Dublin"})}${g?" · "+esc(LG[g.league]||g.league):""}</div>
       <div class="g">${esc(gname(i.p))}</div>
@@ -685,7 +694,8 @@ function drawInsights(){
     ${i.min&&i.odd<i.min?`<div class="warn">A odd está abaixo da mínima: pelo histórico, não vale a pena agora.</div>`:""}
     </article>`}).join("")+`<p class="src" style="margin-top:8px"><b>Confiante</b>: a liga e a faixa de odd dessa aposta deram lucro para o personagem no teste de 5 temporadas. <b>Em teste</b>: ele ainda está provando que funciona ali. Força: ●●● quando 3 ou mais estratégias independentes concordam, ●●○ quando são 2, ●○○ quando é uma só. Personagens que historicamente escolhem quase sempre a mesma coisa contam como uma estratégia. Sinal forte: 3 independentes, nota média positiva, odd acima da mínima e pelo menos 3 horas até o jogo. Tamanho: 1%, 2% ou 3% da banca conforme a força, como os personagens fazem. Odd mínima: abaixo dela o histórico do personagem naquela liga e faixa de odd deixa de dar lucro.</p>`+pastHtml;
 }
-$("#idia").addEventListener("change",drawInsights);$("#ibank").addEventListener("change",drawInsights);$("#iforte").addEventListener("change",drawInsights);
+$("#idia").addEventListener("change",drawInsights);const _ib=()=>{const v=Math.max(1,+$("#ibank").value||0);if(!$("#ibank").value)return;MB.ini=v;mSave();drawInsights();if(typeof drawMinhas==="function")drawMinhas()};
+$("#ibank").addEventListener("input",()=>{if(+$("#ibank").value>0)_ib()});$("#ibank").addEventListener("change",()=>{if(!(+$("#ibank").value>0))$("#ibank").value=MB.ini;else _ib()});$("#iforte").addEventListener("change",drawInsights);
 
 // setas para ordenar qualquer tabela (clique no título da coluna); a ordem escolhida se mantém quando a tabela é redesenhada
 (function(){
@@ -712,7 +722,7 @@ $("#idia").addEventListener("change",drawInsights);$("#ibank").addEventListener(
 // minhas apostas: caderno pessoal, salvo neste navegador
 const MK="liga_minhas_v1";
 function mLoad(){try{const x=JSON.parse(localStorage.getItem(MK)||"null");if(x&&Array.isArray(x.bets)){x.stake=x.stake||{};return x}}catch(e){}return {ini:100,bets:[],stake:{}}}
-let MB=mLoad();
+let MB=mLoad();try{$("#ibank").value=MB.ini}catch(e){}
 function mSave(){try{localStorage.setItem(MK,JSON.stringify(MB))}catch(e){}if(typeof TOKEN!=="undefined"&&TOKEN)rpc("liga_salvar",{p_token:TOKEN,p_dados:MB}).catch(()=>{})}
 function mAuto(b){if(!b.key)return null;const p=DATA.picks.find(q=>q.grade!=null&&((q.game||q.id)+"|"+q.market+"|"+q.sel)===b.key);return p?(p.void?0:p.grade):null}
 function mGrade(b){return b.res==="g"?1:b.res==="p"?-1:b.res==="d"?0:mAuto(b)}
@@ -722,10 +732,13 @@ function drawMinhas(){
   const bs=[...MB.bets].sort((a,c)=>(c.kick||c.ts).localeCompare(a.kick||a.ts));
   const done=bs.filter(b=>mLucro(b)!=null), lu=done.reduce((s,b)=>s+mLucro(b),0), st=done.reduce((s,b)=>s+b.valor,0);
   const w=done.filter(b=>mGrade(b)>0).length,l=done.filter(b=>mGrade(b)<0).length, pend=bs.filter(b=>mLucro(b)==null);
-  $("#msum").innerHTML=[[brl(MB.ini+lu),"banca atual"],[sgn(Math.round(lu*100)/100),"lucro"],[st?(lu>=0?"+":"")+(Math.round(lu/st*1000)/10)+"%":"–","ROI"],[w+"–"+l,"acertos"],[pend.length+" · "+brl(pend.reduce((s,b)=>s+b.valor,0)),"pendentes"]]
-    .map(([v,t])=>`<div><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join("");
   const ord=[...done].sort((a,c)=>(a.kick||a.ts).localeCompare(c.kick||c.ts));let acc=MB.ini;const pts=[MB.ini,...ord.map(b=>acc+=mLucro(b))];
-  if(pts.length>2){const mn=Math.min(...pts),mx=Math.max(...pts),r=mx-mn||1;$("#mchart").innerHTML=`<svg viewBox="0 0 100 30" preserveAspectRatio="none" role="img" aria-label="Evolução da banca"><polyline fill="none" stroke="var(--pitch)" stroke-width="0.8" vector-effect="non-scaling-stroke" points="${pts.map((v,i)=>(i/(pts.length-1)*100).toFixed(2)+","+(28-(v-mn)/r*26).toFixed(2)).join(" ")}"/></svg>`}else $("#mchart").innerHTML="";
+  let pk=pts[0],dd=0;pts.forEach(v=>{pk=Math.max(pk,v);dd=Math.max(dd,(pk-v)/pk)});
+  const oddm=done.length?done.reduce((s,b)=>s+b.odd,0)/done.length:0, imp=done.length?done.reduce((s,b)=>s+1/b.odd,0)/done.length:0, hit=w+l?w/(w+l):0;
+  $("#msum").className="mtiles tsum kpis";
+  $("#msum").innerHTML=[[brl(MB.ini+lu),"banca atual"],[sgn(Math.round(lu*100)/100),"lucro"],[st?(lu>=0?"+":"")+(Math.round(lu/st*1000)/10)+"%":"–","ROI"],[w+l?Math.round(hit*100)+"% ("+w+"–"+l+")":"–","taxa de acerto"],[done.length?oddm.toFixed(2).replace(".",","):"–","odd média"],[done.length?(dd*100).toFixed(1).replace(".",",")+"%":"–","maior queda da banca"],[st?brl(st):"–","total apostado"],[pend.length+" · "+brl(pend.reduce((s,b)=>s+b.valor,0)),"pendentes"]]
+    .map(([v,t])=>`<div><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join("");
+  mDash(done,ord,pts,{oddm,imp,hit,dd});
   $("#mlist").innerHTML=bs.length?bs.map(b=>{const g=mGrade(b),L=mLucro(b),auto=b.key&&!b.res;
     return `<div class="mrow"><div><div class="src">${b.kick?kick(b.kick):new Date(b.ts).toLocaleDateString("pt-BR")}</div><div class="g">${esc(b.jogo)}</div><div>${esc(b.aposta)}</div></div>
     <div class="r"><b>${brl(b.valor)}</b> @${(+b.odd).toFixed(2)}<div class="${L>0?"pts-pos":L<0?"pts-neg":""}">${L==null?"pendente":sgn(Math.round(L*100)/100)}</div>
@@ -733,23 +746,56 @@ function drawMinhas(){
     <button type="button" class="del" data-del="${b.id}">apagar</button>${auto&&g!=null?'<div class="src">resultado do jogo</div>':""}</div></div>`}).join("")
     :'<p class="tnone">Nenhuma aposta ainda. Nos Insights, toque em <b>Registrar</b> numa aposta que você pegou.</p>';
 }
+
+function mDash(done,ord,pts,k){
+  const box=$("#mchart");if(!done.length){box.innerHTML="";return}
+  const R=v=>Math.round(v*100)/100, pct=v=>(v>=0?"+":"")+(Math.round(v*1000)/10).toString().replace(".",",")+"%";
+  // 1) evolução da banca
+  const W=320,H=120,pl=34,pb=16,mn=Math.min(...pts,MB.ini),mx=Math.max(...pts,MB.ini),rg=(mx-mn)||1,X=i=>pl+(pts.length>1?i/(pts.length-1):0)*(W-pl-6),Y=v=>H-pb-(v-mn)/rg*(H-pb-8);
+  const line=pts.map((v,i)=>X(i).toFixed(1)+","+Y(v).toFixed(1)).join(" "),up=pts[pts.length-1]>=MB.ini,col=up?"var(--win)":"var(--loss)";
+  const evo=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolução da banca"><line x1="${pl}" x2="${W-6}" y1="${Y(MB.ini)}" y2="${Y(MB.ini)}" stroke="var(--line)" stroke-dasharray="3 3"/>
+   <polygon points="${pl},${Y(MB.ini)} ${line} ${X(pts.length-1)},${Y(MB.ini)}" fill="${col}" opacity=".12"/><polyline fill="none" stroke="${col}" stroke-width="2" points="${line}"/>
+   <text x="2" y="${Y(mx)+4}" font-size="9" fill="var(--muted)">${Math.round(mx)}</text><text x="2" y="${Y(mn)+2}" font-size="9" fill="var(--muted)">${Math.round(mn)}</text>
+   <text x="${pl}" y="${H-3}" font-size="9" fill="var(--muted)">1ª aposta</text><text x="${W-6}" y="${H-3}" font-size="9" text-anchor="end" fill="var(--muted)">${done.length} apostas</text></svg>`;
+  // 2) lucro por dia
+  const byD={};ord.forEach(b=>{const d=(b.kick||b.ts).slice(0,10);byD[d]=(byD[d]||0)+mLucro(b)});
+  const ds=Object.keys(byD).sort().slice(-14), vs=ds.map(d=>byD[d]), am=Math.max(1,...vs.map(Math.abs)), bw=(W-pl-6)/Math.max(ds.length,1), z=H/2-4;
+  const dia=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Lucro por dia"><line x1="${pl}" x2="${W-6}" y1="${z}" y2="${z}" stroke="var(--line)"/>${ds.map((d,i)=>{const h=Math.abs(vs[i])/am*(z-10),x=pl+i*bw+bw*.15;return `<rect x="${x.toFixed(1)}" y="${(vs[i]>=0?z-h:z).toFixed(1)}" width="${(bw*.7).toFixed(1)}" height="${Math.max(h,1).toFixed(1)}" rx="2" fill="${vs[i]>=0?"var(--win)":"var(--loss)"}"/>`}).join("")}
+   <text x="2" y="${z-z/1.4}" font-size="9" fill="var(--muted)">+${Math.round(am)}</text><text x="2" y="${H-14}" font-size="9" fill="var(--muted)">-${Math.round(am)}</text>
+   <text x="${pl}" y="${H-3}" font-size="9" fill="var(--muted)">${ds.length?ds[0].slice(8)+"/"+ds[0].slice(5,7):""}</text><text x="${W-6}" y="${H-3}" font-size="9" text-anchor="end" fill="var(--muted)">${ds.length?ds[ds.length-1].slice(8)+"/"+ds[ds.length-1].slice(5,7):""}</text></svg>`;
+  // 3) tabelas por grupo
+  const grp=(fn)=>{const m=new Map();done.forEach(b=>{const k=fn(b);const o=m.get(k)||{n:0,w:0,l:0,lu:0,st:0};o.n++;const g=mGrade(b);if(g>0)o.w++;else if(g<0)o.l++;o.lu+=mLucro(b);o.st+=b.valor;m.set(k,o)});return [...m].sort((a,c)=>c[1].st-a[1].st)};
+  const tab=rows=>{const mx2=Math.max(10,...rows.map(([_,o])=>Math.abs(o.st?o.lu/o.st*100:0)));return `<table class="dt"><thead><tr><th>Grupo</th><th class="num">Apostas</th><th class="num">Acerto</th><th class="num">Lucro</th><th class="num">ROI</th></tr></thead><tbody>${rows.map(([n,o])=>{const roi=o.st?o.lu/o.st*100:0,wd=Math.min(50,Math.abs(roi)/mx2*50);
+    return `<tr><td>${esc(n)}<div class="dbar"><i style="${roi>=0?"left:50%":"right:50%"};width:${wd}%;background:${roi>=0?"var(--win)":"var(--loss)"}"></i></div></td><td class="num">${o.n}</td><td class="num">${o.w+o.l?Math.round(o.w/(o.w+o.l)*100)+"%":"–"}</td><td class="num ${o.lu>=0?"pts-pos":"pts-neg"}">${sgn(R(o.lu))}</td><td class="num ${roi>=0?"pts-pos":"pts-neg"}">${pct(roi/100)}</td></tr>`}).join("")}</tbody></table>`};
+  const faixa=b=>b.odd<1.5?"Odd até 1,50":b.odd<2?"Odd 1,50 a 1,99":b.odd<3?"Odd 2,00 a 2,99":"Odd 3,00 ou mais";
+  const mer=b=>b.key?(b.key.split("|")[1]||"Outros"):"Manual";
+  const oF=["Odd até 1,50","Odd 1,50 a 1,99","Odd 2,00 a 2,99","Odd 3,00 ou mais"], gF=grp(faixa).sort((a,c)=>oF.indexOf(a[0])-oF.indexOf(c[0])), gM=grp(mer).slice(0,6);
+  const cal=`<div class="cap">Você pagou em média a odd <b>${k.oddm.toFixed(2).replace(".",",")}</b>, que embute <b>${Math.round(k.imp*100)}%</b> de chance de acerto. Você acertou <b>${Math.round(k.hit*100)}%</b>. ${k.hit>=k.imp?"Está acertando mais do que o preço pago: é isso que gera lucro no longo prazo.":"Está acertando menos do que o preço pago; com poucas apostas isso ainda pode ser sorte, mas vale olhar as faixas de odd ao lado."}</div>`;
+  const best=[...done].sort((a,c)=>mLucro(c)-mLucro(a));
+  box.innerHTML=`<div class="dgrid">
+   <div class="dcard wide"><h4>Evolução da banca</h4>${evo}${cal}</div>
+   <div class="dcard"><h4>Lucro por dia (últimos 14 dias)</h4>${dia}</div>
+   <div class="dcard"><h4>Por faixa de odd</h4>${tab(gF)}</div>
+   <div class="dcard"><h4>Por mercado</h4>${tab(gM)}</div>
+   <div class="dcard"><h4>Maiores resultados</h4><table class="dt"><tbody>${[...best.slice(0,3),...best.slice(-2).reverse()].filter((b,i,a)=>a.indexOf(b)===i).map(b=>`<tr><td>${esc(b.jogo)}<div class="src">${esc(b.aposta)} @${(+b.odd).toFixed(2)}</div></td><td class="num ${mLucro(b)>=0?"pts-pos":"pts-neg"}">${sgn(R(mLucro(b)))}</td></tr>`).join("")}</tbody></table></div></div>`;
+}
 function mClear(){$("#mform").reset();$("#mkey").value="";$("#mkick").value="";$("#mft").textContent="Nova aposta"}
 $("#mform").addEventListener("submit",e=>{e.preventDefault();
   MB.bets.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),ts:new Date().toISOString(),key:$("#mkey").value||null,kick:$("#mkick").value||null,
     jogo:$("#mjogo").value.trim(),aposta:$("#maposta").value.trim(),odd:+$("#modd").value,valor:+$("#mvalor").value,res:null});
   mSave();mClear();drawMinhas()});
 $("#mcancel").addEventListener("click",mClear);
-$("#mini").addEventListener("change",()=>{const v=+$("#mini").value;if(v>0){MB.ini=v;mSave();drawMinhas()}});
+$("#mini").addEventListener("change",()=>{const v=+$("#mini").value;if(v>0){MB.ini=v;mSave();$("#ibank").value=v;drawMinhas();drawInsights()}});
 $("#mlist").addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;const b=MB.bets.find(x=>x.id===id);if(b){b.res=e.target.value||null;mSave();drawMinhas()}});
 $("#mlist").addEventListener("click",e=>{const id=e.target.dataset.del;if(!id)return;MB.bets=MB.bets.filter(x=>x.id!==id);mSave();drawMinhas()});
 $("#mexp").addEventListener("click",()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(MB,null,1)],{type:"application/json"}));a.download="minhas-apostas.json";a.click()});
 $("#mimp").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{const x=JSON.parse(await f.text());if(x&&Array.isArray(x.bets)){MB=x;mSave();drawMinhas()}}catch(err){}e.target.value=""});
 
 function exportVerdes(){
-  const L=[...(window._ins||new Map()).values()].sort((a,b)=>a.p.kickoff.localeCompare(b.p.kickoff)||b.e-a.e), bank=+$("#ibank").value;
+  const L=[...(window._ins||new Map()).values()].sort((a,b)=>a.p.kickoff.localeCompare(b.p.kickoff)||b.e-a.e), bank=Math.max(1,+$("#ibank").value||100);
   if(!L.length)return "";
   const hora=k=>new Date(k).toLocaleString("pt-BR",{weekday:"short",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Dublin"});
-  const rows=L.map((i,n)=>{const g=games[i.p.game], stake=Math.max(1,Math.round(bank*i.pct)/100);
+  const rows=L.map((i,n)=>{const g=games[i.p.game], stake=Math.max(0.5,Math.round(bank*i.pct)/100);
     return `${n+1}. ${g?g.home_name+" x "+g.away_name:i.p.market} · ${g?(LG[g.league]||g.league):""} · ${hora(i.p.kickoff)} (Dublin)\n   Aposta: ${i.p.market}: ${i.p.sel}\n   ${i.p.modelo?"Odd ESTIMADA pelo modelo (sem odd real da casa na nossa base; o mercado pode não existir)":"Odd da casa (DraftKings)"}: ${i.odd.toFixed(2)} · ODD MÍNIMA para valer: ${i.min.toFixed(2)} · vantagem estimada +${i.e.toFixed(1)}% · valor sugerido R$ ${stake.toFixed(2)} (${i.pct}% de banca de R$ ${bank})\n   ref: ${i.key}`}).join("\n");
   return `Tarefa: conferir odds da Stake para as apostas "verdes" da Liga dos Apostadores.\n\nRegras:\n- Para cada aposta abaixo, abra o jogo na Stake (esportes → futebol/ligas), ache exatamente esse mercado e linha e leia a odd atual.\n- Se a Stake não tiver o jogo ou o mercado, diga "sem mercado" e não adicione nada ao boletim.\n- Compare com a ODD MÍNIMA: abaixo dela a aposta perde a vantagem e NÃO deve entrar no boletim.\n- As que VALEM (mercado existe e odd da Stake ≥ odd mínima): clique na odd para ADICIONAR ao boletim (bet slip) e preencha o campo de valor com o "valor sugerido" da nossa ferramenta, exatamente o número indicado (se o boletim estiver em outra moeda, avise em vez de converter por conta própria).\n- NUNCA confirme a aposta: NÃO clique em "Fazer aposta"/"Place bet"/confirmar, NÃO digite senha, NÃO faça login. Deixe o boletim montado e pare: quem decide e confirma é o usuário, depois.\n- Não altere o valor sugerido nem adicione apostas que não estejam na lista.\n\nResponda em tabela: jogo | aposta | odd na Stake | odd mínima | ✅ vale / ❌ abaixo / ⚪ sem mercado | valor sugerido. Depois liste só as que valem e diga quantas ficaram no boletim (sem confirmar).\n\nPor último, escreva um bloco de código JSON com uma linha por aposta, usando EXATAMENTE o texto de "ref" de cada uma e odd null quando não houver mercado. Exemplo: [{"ref":"...","odd":1.85},{"ref":"...","odd":null}]\n\nApostas verdes (geradas ${new Date().toLocaleString("pt-BR",{timeZone:"Europe/Dublin"})}, horário de Dublin):\n${rows}`;
 }
@@ -787,14 +833,14 @@ window.addEventListener("hashchange",show);show();
 
 // relógio de atualização
 (function(){
-  const TRIG="trig_017AYUz3rzTkdtVwkX8gWVbP", HOURS=[21], MIN=5;
+  const TRIG="trig_017AYUz3rzTkdtVwkX8gWVbP", HOURS=[21], MIN=17;
   const gen=DATA.gerado_em?new Date(DATA.gerado_em):null;
   const dub=d=>{const p=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Dublin",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(d).map(x=>[x.type,x.value]));return {h:+p.hour,m:+p.minute}};
   const hm=d=>d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Dublin"});
   function nextRun(now){let t=new Date(now);t.setSeconds(0,0);for(let i=0;i<60*31;i++){t=new Date(t.getTime()+60000);const p=dub(t);if(p.m===MIN&&HOURS.includes(p.h))return t}return null}
   function ago(ms){const m=Math.floor(ms/60000);if(m<1)return "agora";if(m<60)return "há "+m+" min";const h=Math.floor(m/60);return "há "+h+"h"+String(m%60).padStart(2,"0")}
   function tick(){const now=Date.now();
-    if(gen){$("#slast").textContent=hm(gen)+" ("+ago(now-gen)+")";$("#sdot").classList.toggle("old",now-gen>30*3600000)}
+    if(gen){$("#slast").textContent=hm(gen)+" ("+ago(now-gen)+")";$("#sdot").classList.toggle("old",now-gen>20*3600000)}
     const n=nextRun(now);if(n){const s=Math.max(0,Math.round((n-now)/1000));$("#snext").textContent=hm(n)+" · em "+(s>=3600?Math.floor(s/3600)+"h ":"")+String(Math.floor(s%3600/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}}
   tick();setInterval(tick,1000);
   const btn=$("#sbtn"),msg=$("#smsg");let mcp=null;

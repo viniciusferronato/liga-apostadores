@@ -131631,15 +131631,15 @@
       ],
       [
        "+2.5",
-       1.645
+       1.667
       ],
       [
        "-2.5",
-       2.25
+       2.2
       ],
       [
        "Casa -0.5",
-       1.645
+       1.625
       ],
       [
        "Fora +0.5",
@@ -131694,11 +131694,11 @@
       ],
       [
        "+2.5",
-       1.65
+       1.67
       ],
       [
        "-2.5",
-       2.25
+       2.2
       ],
       [
        "+3.5",
@@ -131736,7 +131736,7 @@
       ],
       [
        "Fav. -0.5",
-       1.65
+       1.62
       ],
       [
        "Az. +0.5",
@@ -131850,10 +131850,10 @@
     "odd_empate": 4.1,
     "odd_fora": 4.7,
     "linha_gols": 2.5,
-    "odd_over": 1.645,
-    "odd_under": 2.25,
+    "odd_over": 1.667,
+    "odd_under": 2.2,
     "handicap_casa": -0.5,
-    "odd_hcp_casa": 1.645,
+    "odd_hcp_casa": 1.625,
     "odd_hcp_fora": 2.15,
     "abre_casa": 1.526,
     "abre_fora": 5.25,
@@ -132837,7 +132837,7 @@
       ],
       [
        "2",
-       1.37
+       1.357
       ],
       [
        "+2.5",
@@ -132853,7 +132853,7 @@
       ],
       [
        "Fora -1.5",
-       2.0
+       1.952
       ]
      ]
     ],
@@ -132870,7 +132870,7 @@
       ],
       [
        "2",
-       1.37
+       1.36
       ]
      ]
     ],
@@ -132938,7 +132938,7 @@
      [
       [
        "Fav. -1.5",
-       2.0
+       1.95
       ],
       [
        "Fav. -1",
@@ -133058,13 +133058,13 @@
    "real": {
     "odd_casa": 7.5,
     "odd_empate": 5.25,
-    "odd_fora": 1.37,
+    "odd_fora": 1.357,
     "linha_gols": 2.5,
     "odd_over": 1.571,
     "odd_under": 2.3,
     "handicap_casa": 1.5,
     "odd_hcp_casa": 1.741,
-    "odd_hcp_fora": 2,
+    "odd_hcp_fora": 1.952,
     "abre_casa": 7.5,
     "abre_fora": 1.323,
     "espn_id": "401878326"
@@ -133690,7 +133690,7 @@
      [
       [
        "1",
-       1.952
+       1.909
       ],
       [
        "X",
@@ -133698,7 +133698,7 @@
       ],
       [
        "2",
-       3.55
+       3.7
       ],
       [
        "+2.5",
@@ -133710,11 +133710,11 @@
       ],
       [
        "Casa -0.5",
-       1.87
+       1.833
       ],
       [
        "Fora +0.5",
-       1.833
+       1.87
       ]
      ]
     ],
@@ -133723,7 +133723,7 @@
      [
       [
        "1",
-       1.95
+       1.91
       ],
       [
        "X",
@@ -133731,7 +133731,7 @@
       ],
       [
        "2",
-       3.55
+       3.7
       ]
      ]
     ],
@@ -133807,11 +133807,11 @@
       ],
       [
        "Fav. -0.5",
-       1.87
+       1.83
       ],
       [
        "Az. +0.5",
-       1.83
+       1.87
       ],
       [
        "Az. +1",
@@ -133917,15 +133917,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 1.952,
+    "odd_casa": 1.909,
     "odd_empate": 3.75,
-    "odd_fora": 3.55,
+    "odd_fora": 3.7,
     "linha_gols": 2.5,
     "odd_over": 1.69,
     "odd_under": 2.1,
     "handicap_casa": -0.5,
-    "odd_hcp_casa": 1.87,
-    "odd_hcp_fora": 1.833,
+    "odd_hcp_casa": 1.833,
+    "odd_hcp_fora": 1.87,
     "abre_casa": 2.05,
     "abre_fora": 3.25,
     "espn_id": "401878321"
@@ -134912,7 +134912,7 @@
       ],
       [
        "+2.5",
-       1.833
+       1.8
       ],
       [
        "-2.5",
@@ -134975,7 +134975,7 @@
       ],
       [
        "+2.5",
-       1.83
+       1.8
       ],
       [
        "-2.5",
@@ -135131,7 +135131,7 @@
     "odd_empate": 3.6,
     "odd_fora": 2,
     "linha_gols": 2.5,
-    "odd_over": 1.833,
+    "odd_over": 1.8,
     "odd_under": 2,
     "handicap_casa": 0.5,
     "odd_hcp_casa": 1.8,
@@ -137366,15 +137366,15 @@
      [
       [
        "1",
-       1.769
+       1.8
       ],
       [
        "X",
-       4.1
+       4.0
       ],
       [
        "2",
-       4.0
+       3.9
       ],
       [
        "+3.5",
@@ -137386,11 +137386,11 @@
       ],
       [
        "Casa -0.5",
-       1.714
+       1.741
       ],
       [
        "Fora +0.5",
-       2.0
+       1.952
       ]
      ]
     ],
@@ -137399,15 +137399,15 @@
      [
       [
        "1",
-       1.77
+       1.8
       ],
       [
        "X",
-       4.1
+       4.0
       ],
       [
        "2",
-       4.0
+       3.9
       ]
      ]
     ],
@@ -137483,11 +137483,11 @@
       ],
       [
        "Fav. -0.5",
-       1.71
+       1.74
       ],
       [
        "Az. +0.5",
-       2.0
+       1.95
       ],
       [
        "Az. +1",
@@ -137593,15 +137593,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 1.769,
-    "odd_empate": 4.1,
-    "odd_fora": 4,
+    "odd_casa": 1.8,
+    "odd_empate": 4,
+    "odd_fora": 3.9,
     "linha_gols": 3.5,
     "odd_over": 2.25,
     "odd_under": 1.606,
     "handicap_casa": -0.5,
-    "odd_hcp_casa": 1.714,
-    "odd_hcp_fora": 2,
+    "odd_hcp_casa": 1.741,
+    "odd_hcp_fora": 1.952,
     "abre_casa": 1.87,
     "abre_fora": 3.6,
     "espn_id": "401841346"
@@ -137653,31 +137653,31 @@
      [
       [
        "1",
-       4.7
+       4.8
       ],
       [
        "X",
-       3.5
+       3.6
       ],
       [
        "2",
-       1.769
+       1.741
       ],
       [
        "+2.5",
-       2.05
+       1.952
       ],
       [
        "-2.5",
-       1.69
+       1.8
       ],
       [
        "Casa +0.5",
-       2.0
+       2.05
       ],
       [
        "Fora -0.5",
-       1.714
+       1.69
       ]
      ]
     ],
@@ -137686,15 +137686,15 @@
      [
       [
        "1",
-       4.7
+       4.8
       ],
       [
        "X",
-       3.5
+       3.6
       ],
       [
        "2",
-       1.77
+       1.74
       ]
      ]
     ],
@@ -137728,11 +137728,11 @@
       ],
       [
        "+2.5",
-       2.05
+       1.95
       ],
       [
        "-2.5",
-       1.69
+       1.8
       ],
       [
        "+3.5",
@@ -137770,11 +137770,11 @@
       ],
       [
        "Fav. -0.5",
-       1.71
+       1.69
       ],
       [
        "Az. +0.5",
-       2.0
+       2.05
       ],
       [
        "Az. +1",
@@ -137880,15 +137880,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 4.7,
-    "odd_empate": 3.5,
-    "odd_fora": 1.769,
+    "odd_casa": 4.8,
+    "odd_empate": 3.6,
+    "odd_fora": 1.741,
     "linha_gols": 2.5,
-    "odd_over": 2.05,
-    "odd_under": 1.69,
+    "odd_over": 1.952,
+    "odd_under": 1.8,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 2,
-    "odd_hcp_fora": 1.714,
+    "odd_hcp_casa": 2.05,
+    "odd_hcp_fora": 1.69,
     "abre_casa": 4.5,
     "abre_fora": 1.741,
     "espn_id": "401841345"
@@ -138813,19 +138813,19 @@
       ],
       [
        "+2.5",
-       2.0
+       2.05
       ],
       [
        "-2.5",
-       1.769
+       1.714
       ],
       [
        "Casa -1.5",
-       2.35
+       2.4
       ],
       [
        "Fora +1.5",
-       1.526
+       1.5
       ]
      ]
     ],
@@ -138876,11 +138876,11 @@
       ],
       [
        "+2.5",
-       2.0
+       2.05
       ],
       [
        "-2.5",
-       1.77
+       1.71
       ],
       [
        "+3.5",
@@ -138910,7 +138910,7 @@
      [
       [
        "Fav. -1.5",
-       2.35
+       2.4
       ],
       [
        "Fav. -1",
@@ -138930,7 +138930,7 @@
       ],
       [
        "Az. +1.5",
-       1.53
+       1.5
       ]
      ]
     ],
@@ -139032,11 +139032,11 @@
     "odd_empate": 4.2,
     "odd_fora": 6.5,
     "linha_gols": 2.5,
-    "odd_over": 2,
-    "odd_under": 1.769,
+    "odd_over": 2.05,
+    "odd_under": 1.714,
     "handicap_casa": -1.5,
-    "odd_hcp_casa": 2.35,
-    "odd_hcp_fora": 1.526,
+    "odd_hcp_casa": 2.4,
+    "odd_hcp_fora": 1.5,
     "abre_casa": 1.625,
     "abre_fora": 5,
     "espn_id": "401841338"
@@ -139375,7 +139375,7 @@
      [
       [
        "1",
-       2.8
+       2.65
       ],
       [
        "X",
@@ -139383,7 +139383,7 @@
       ],
       [
        "2",
-       2.35
+       2.45
       ],
       [
        "+2.5",
@@ -139395,11 +139395,11 @@
       ],
       [
        "Casa +0.5",
-       1.588
+       1.526
       ],
       [
        "Fora -0.5",
-       2.25
+       2.35
       ]
      ]
     ],
@@ -139408,7 +139408,7 @@
      [
       [
        "1",
-       2.8
+       2.65
       ],
       [
        "X",
@@ -139416,7 +139416,7 @@
       ],
       [
        "2",
-       2.35
+       2.45
       ]
      ]
     ],
@@ -139492,11 +139492,11 @@
       ],
       [
        "Fav. -0.5",
-       2.25
+       2.35
       ],
       [
        "Az. +0.5",
-       1.59
+       1.53
       ],
       [
        "Az. +1",
@@ -139602,15 +139602,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 2.8,
+    "odd_casa": 2.65,
     "odd_empate": 3.6,
-    "odd_fora": 2.35,
+    "odd_fora": 2.45,
     "linha_gols": 2.5,
     "odd_over": 1.645,
     "odd_under": 2.15,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.588,
-    "odd_hcp_fora": 2.25,
+    "odd_hcp_casa": 1.526,
+    "odd_hcp_fora": 2.35,
     "abre_casa": 2.1,
     "abre_fora": 3,
     "espn_id": "401841343"
@@ -139670,7 +139670,7 @@
       ],
       [
        "2",
-       21.0
+       23.0
       ],
       [
        "+4.5",
@@ -139682,11 +139682,11 @@
       ],
       [
        "Casa -2.5",
-       1.645
+       1.625
       ],
       [
        "Fora +2.5",
-       2.1
+       2.15
       ]
      ]
     ],
@@ -139703,7 +139703,7 @@
       ],
       [
        "2",
-       21.0
+       23.0
       ]
      ]
     ],
@@ -139891,13 +139891,13 @@
    "real": {
     "odd_casa": 1.071,
     "odd_empate": 13,
-    "odd_fora": 21,
+    "odd_fora": 23,
     "linha_gols": 4.5,
     "odd_over": 2.2,
     "odd_under": 1.625,
     "handicap_casa": -2.5,
-    "odd_hcp_casa": 1.645,
-    "odd_hcp_fora": 2.1,
+    "odd_hcp_casa": 1.625,
+    "odd_hcp_fora": 2.15,
     "abre_casa": 1.071,
     "abre_fora": 19,
     "espn_id": "401841341"
@@ -139949,15 +139949,15 @@
      [
       [
        "1",
-       1.606
+       1.588
       ],
       [
        "X",
-       4.2
+       4.3
       ],
       [
        "2",
-       5.0
+       5.25
       ],
       [
        "+2.5",
@@ -139965,7 +139965,7 @@
       ],
       [
        "-2.5",
-       2.3
+       2.25
       ],
       [
        "Casa -0.5",
@@ -139973,7 +139973,7 @@
       ],
       [
        "Fora +0.5",
-       2.35
+       2.3
       ]
      ]
     ],
@@ -139982,15 +139982,15 @@
      [
       [
        "1",
-       1.61
+       1.59
       ],
       [
        "X",
-       4.2
+       4.3
       ],
       [
        "2",
-       5.0
+       5.25
       ]
      ]
     ],
@@ -140028,7 +140028,7 @@
       ],
       [
        "-2.5",
-       2.3
+       2.25
       ],
       [
        "+3.5",
@@ -140070,7 +140070,7 @@
       ],
       [
        "Az. +0.5",
-       2.35
+       2.3
       ],
       [
        "Az. +1",
@@ -140176,15 +140176,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 1.606,
-    "odd_empate": 4.2,
-    "odd_fora": 5,
+    "odd_casa": 1.588,
+    "odd_empate": 4.3,
+    "odd_fora": 5.25,
     "linha_gols": 2.5,
     "odd_over": 1.588,
-    "odd_under": 2.3,
+    "odd_under": 2.25,
     "handicap_casa": -0.5,
     "odd_hcp_casa": 1.541,
-    "odd_hcp_fora": 2.35,
+    "odd_hcp_fora": 2.3,
     "abre_casa": 2.1,
     "abre_fora": 3.15,
     "espn_id": "401841344"
@@ -140236,7 +140236,7 @@
      [
       [
        "1",
-       1.476
+       1.488
       ],
       [
        "X",
@@ -140248,7 +140248,7 @@
       ],
       [
        "+2.5",
-       1.714
+       1.741
       ],
       [
        "-2.5",
@@ -140260,7 +140260,7 @@
       ],
       [
        "Fora +1.5",
-       1.5
+       1.513
       ]
      ]
     ],
@@ -140269,7 +140269,7 @@
      [
       [
        "1",
-       1.48
+       1.49
       ],
       [
        "X",
@@ -140311,7 +140311,7 @@
       ],
       [
        "+2.5",
-       1.71
+       1.74
       ],
       [
        "-2.5",
@@ -140365,7 +140365,7 @@
       ],
       [
        "Az. +1.5",
-       1.5
+       1.51
       ]
      ]
     ],
@@ -140463,15 +140463,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 1.476,
+    "odd_casa": 1.488,
     "odd_empate": 4.1,
     "odd_fora": 5.75,
     "linha_gols": 2.5,
-    "odd_over": 1.714,
+    "odd_over": 1.741,
     "odd_under": 2,
     "handicap_casa": -1.5,
     "odd_hcp_casa": 2.35,
-    "odd_hcp_fora": 1.5,
+    "odd_hcp_fora": 1.513,
     "abre_casa": 1.513,
     "abre_fora": 5.5,
     "espn_id": "401936042"
@@ -1160867,7 +1160867,7 @@
    "market": "Resultado",
    "sel": "Celtic vence",
    "prob": 0.7052,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 14.31,
    "estudo": true,
@@ -1160933,7 +1160933,7 @@
    "market": "Resultado",
    "sel": "St Johnstone vence",
    "prob": 0.477,
-   "odd": 1.95,
+   "odd": 1.91,
    "odd_inicial": 1.95,
    "stake": 14.31,
    "estudo": true,
@@ -1161131,7 +1161131,7 @@
    "market": "Resultado",
    "sel": "Celtic vence",
    "prob": 0.7052,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 19.09,
    "estudo": true,
@@ -1161351,7 +1161351,7 @@
    "market": "Resultado",
    "sel": "Celtic vence",
    "prob": 0.7052,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 16.98,
    "estudo": true,
@@ -1161595,7 +1161595,7 @@
    "market": "Resultado",
    "sel": "St Mirren vence",
    "prob": 0.2697,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.5,
    "stake": 29.92,
    "estudo": true,
@@ -1161773,7 +1161773,7 @@
    "market": "Resultado",
    "sel": "St Mirren vence",
    "prob": 0.2697,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.5,
    "stake": 24.86,
    "estudo": true,
@@ -1162549,7 +1162549,7 @@
    "market": "Resultado",
    "sel": "St Johnstone vence",
    "prob": 0.477,
-   "odd": 1.95,
+   "odd": 1.91,
    "odd_inicial": 1.95,
    "stake": 12.48,
    "estudo": true,
@@ -1162837,7 +1162837,7 @@
    "market": "Resultado",
    "sel": "St Johnstone vence",
    "prob": 0.477,
-   "odd": 1.95,
+   "odd": 1.91,
    "odd_inicial": 1.95,
    "stake": 13.4,
    "estudo": true,
@@ -1163125,7 +1163125,7 @@
    "market": "Resultado",
    "sel": "Celtic vence",
    "prob": 0.7052,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 16.88,
    "estudo": true,
@@ -1163191,7 +1163191,7 @@
    "market": "Resultado",
    "sel": "St Mirren vence",
    "prob": 0.2697,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.5,
    "stake": 16.88,
    "estudo": true,
@@ -1163367,7 +1163367,7 @@
    "market": "Resultado",
    "sel": "Celtic vence",
    "prob": 0.7052,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 20.74,
    "estudo": true,
@@ -1163589,7 +1163589,7 @@
    "market": "Resultado",
    "sel": "St Mirren vence",
    "prob": 0.2697,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.5,
    "stake": 24.04,
    "estudo": true,
@@ -1166126,7 +1166126,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5305,
-   "odd": 1.65,
+   "odd": 1.67,
    "odd_inicial": 1.59,
    "stake": 16.12,
    "estudo": true,
@@ -1166379,7 +1166379,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4815,
-   "odd": 1.83,
+   "odd": 1.8,
    "odd_inicial": 1.8,
    "stake": 16.12,
    "estudo": true,
@@ -1166519,7 +1166519,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4695,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 2.4,
    "stake": 11.79,
    "estudo": true,
@@ -1168982,7 +1168982,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5305,
-   "odd": 1.65,
+   "odd": 1.67,
    "odd_inicial": 1.59,
    "stake": 28.04,
    "estudo": true,
@@ -1171514,7 +1171514,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5305,
-   "odd": 1.65,
+   "odd": 1.67,
    "odd_inicial": 1.59,
    "stake": 20.19,
    "estudo": true,
@@ -1171629,7 +1171629,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4815,
-   "odd": 1.83,
+   "odd": 1.8,
    "odd_inicial": 1.8,
    "stake": 20.19,
    "estudo": true,
@@ -1174696,11 +1174696,11 @@
    "market": "Handicap asiático",
    "sel": "Celtic -1.5",
    "prob": 0.4649,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 1.8,
    "stake": 19.87,
    "estudo": true,
-   "z": null,
+   "z": -1.15,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -1176099,7 +1176099,7 @@
    "market": "Handicap asiático",
    "sel": "St Mirren +0.5",
    "prob": 0.523,
-   "odd": 1.83,
+   "odd": 1.87,
    "odd_inicial": 1.8,
    "stake": 16.43,
    "estudo": true,
@@ -1195313,7 +1195313,7 @@
    "market": "Resultado",
    "sel": "Celtic vence",
    "prob": 0.7052,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 10,
    "estudo": true,
@@ -1195379,7 +1195379,7 @@
    "market": "Resultado",
    "sel": "St Johnstone vence",
    "prob": 0.477,
-   "odd": 1.95,
+   "odd": 1.91,
    "odd_inicial": 1.95,
    "stake": 10,
    "estudo": true,
@@ -1195689,7 +1195689,7 @@
    "market": "Resultado",
    "sel": "Celtic vence",
    "prob": 0.7052,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 0.03,
    "estudo": true,
@@ -1195755,7 +1195755,7 @@
    "market": "Resultado",
    "sel": "St Johnstone vence",
    "prob": 0.477,
-   "odd": 1.95,
+   "odd": 1.91,
    "odd_inicial": 1.95,
    "stake": 0.0,
    "estudo": true,
@@ -1197341,7 +1197341,7 @@
    "market": "Handicap asiático",
    "sel": "Manchester City -0.5",
    "prob": 0.585,
-   "odd": 1.65,
+   "odd": 1.62,
    "odd_inicial": 1.59,
    "stake": 13.82,
    "estudo": true,
@@ -1197433,7 +1197433,7 @@
    "market": "Handicap asiático",
    "sel": "St Johnstone -0.5",
    "prob": 0.477,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 13.82,
    "estudo": true,
@@ -1197573,7 +1197573,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4695,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 2.4,
    "stake": 16.62,
    "estudo": true,
@@ -1197778,7 +1197778,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5305,
-   "odd": 1.65,
+   "odd": 1.67,
    "odd_inicial": 1.59,
    "stake": 20.45,
    "estudo": true,
@@ -1198115,7 +1198115,7 @@
    "market": "Resultado",
    "sel": "Celtic vence",
    "prob": 0.7052,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 17.64,
    "estudo": true,
@@ -1198552,7 +1198552,7 @@
    "market": "Resultado",
    "sel": "St Johnstone vence",
    "prob": 0.477,
-   "odd": 1.95,
+   "odd": 1.91,
    "odd_inicial": 1.95,
    "stake": 14.7,
    "estudo": true,
@@ -1198884,7 +1198884,7 @@
    "market": "Resultado",
    "sel": "St Mirren vence",
    "prob": 0.2697,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.5,
    "stake": 14.15,
    "estudo": true,
@@ -1199042,7 +1199042,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4695,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 2.4,
    "stake": 14.76,
    "estudo": true,
@@ -1202597,7 +1202597,7 @@
    "market": "Vencedor",
    "sel": "Celtic vence",
    "prob": 0.706,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 11.77,
    "estudo": true,
@@ -1202720,7 +1202720,7 @@
    "market": "Vencedor",
    "sel": "St Mirren vence",
    "prob": 0.267,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.5,
    "stake": 11.77,
    "estudo": true,
@@ -1203773,7 +1203773,7 @@
    "market": "Vencedor",
    "sel": "Celtic vence",
    "prob": 0.706,
-   "odd": 1.37,
+   "odd": 1.36,
    "odd_inicial": 1.32,
    "stake": 12.84,
    "estudo": true,
@@ -1203899,7 +1203899,7 @@
    "market": "Vencedor",
    "sel": "St Mirren vence",
    "prob": 0.267,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.5,
    "stake": 12.84,
    "estudo": true,
@@ -1205775,7 +1205775,7 @@
    "market": "Resultado",
    "sel": "St Mirren vence",
    "prob": 0.2697,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.5,
    "stake": 19.8,
    "estudo": true,
@@ -1211120,7 +1211120,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 14.31,
    "estudo": true,
@@ -1211142,7 +1211142,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 14.31,
    "estudo": true,
@@ -1211274,7 +1211274,7 @@
    "market": "Resultado",
    "sel": "Coritiba vence",
    "prob": 0.4134,
-   "odd": 2.35,
+   "odd": 2.45,
    "odd_inicial": 2.3,
    "stake": 14.31,
    "estudo": true,
@@ -1211318,7 +1211318,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 14.31,
    "estudo": true,
@@ -1211340,7 +1211340,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 14.31,
    "estudo": true,
@@ -1211494,7 +1211494,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 18.32,
    "estudo": true,
@@ -1211516,7 +1211516,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 18.32,
    "estudo": true,
@@ -1211626,7 +1211626,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 18.32,
    "estudo": true,
@@ -1211648,7 +1211648,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 18.32,
    "estudo": true,
@@ -1211780,7 +1211780,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 16.98,
    "estudo": true,
@@ -1211802,7 +1211802,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 16.98,
    "estudo": true,
@@ -1211890,7 +1211890,7 @@
    "market": "Resultado",
    "sel": "Botafogo vence",
    "prob": 0.2168,
-   "odd": 4.0,
+   "odd": 3.9,
    "odd_inicial": 4.1,
    "stake": 29.92,
    "estudo": true,
@@ -1211912,7 +1211912,7 @@
    "market": "Resultado",
    "sel": "Remo vence",
    "prob": 0.2,
-   "odd": 4.7,
+   "odd": 4.8,
    "odd_inicial": 4.7,
    "stake": 29.92,
    "estudo": true,
@@ -1212000,7 +1212000,7 @@
    "market": "Resultado",
    "sel": "Palmeiras vence",
    "prob": 0.3182,
-   "odd": 2.8,
+   "odd": 2.65,
    "odd_inicial": 2.9,
    "stake": 29.92,
    "estudo": true,
@@ -1212022,7 +1212022,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 29.92,
    "estudo": true,
@@ -1212264,7 +1212264,7 @@
    "market": "Resultado",
    "sel": "Palmeiras vence",
    "prob": 0.3182,
-   "odd": 2.8,
+   "odd": 2.65,
    "odd_inicial": 2.9,
    "stake": 24.86,
    "estudo": true,
@@ -1212396,7 +1212396,7 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 24.59,
    "estudo": true,
@@ -1212418,7 +1212418,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 24.59,
    "estudo": true,
@@ -1212748,7 +1212748,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 12.48,
    "estudo": true,
@@ -1212770,7 +1212770,7 @@
    "market": "Resultado",
    "sel": "Remo vence",
    "prob": 0.2,
-   "odd": 4.7,
+   "odd": 4.8,
    "odd_inicial": 4.7,
    "stake": 12.48,
    "estudo": true,
@@ -1212902,7 +1212902,7 @@
    "market": "Resultado",
    "sel": "Palmeiras vence",
    "prob": 0.3182,
-   "odd": 2.8,
+   "odd": 2.65,
    "odd_inicial": 2.9,
    "stake": 12.48,
    "estudo": true,
@@ -1212946,7 +1212946,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 12.48,
    "estudo": true,
@@ -1212968,7 +1212968,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 12.48,
    "estudo": true,
@@ -1213122,7 +1213122,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 13.4,
    "estudo": true,
@@ -1213276,7 +1213276,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 13.4,
    "estudo": true,
@@ -1213298,7 +1213298,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 13.4,
    "estudo": true,
@@ -1213430,7 +1213430,7 @@
    "market": "Resultado",
    "sel": "Botafogo vence",
    "prob": 0.2168,
-   "odd": 4.0,
+   "odd": 3.9,
    "odd_inicial": 4.1,
    "stake": 16.88,
    "estudo": true,
@@ -1213452,7 +1213452,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 16.88,
    "estudo": true,
@@ -1213584,7 +1213584,7 @@
    "market": "Resultado",
    "sel": "Coritiba vence",
    "prob": 0.4134,
-   "odd": 2.35,
+   "odd": 2.45,
    "odd_inicial": 2.3,
    "stake": 16.88,
    "estudo": true,
@@ -1213606,7 +1213606,7 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 16.88,
    "estudo": true,
@@ -1213628,7 +1213628,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 16.88,
    "estudo": true,
@@ -1213804,7 +1213804,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 20.74,
    "estudo": true,
@@ -1213826,7 +1213826,7 @@
    "market": "Resultado",
    "sel": "Coritiba vence",
    "prob": 0.4134,
-   "odd": 2.35,
+   "odd": 2.45,
    "odd_inicial": 2.3,
    "stake": 20.74,
    "estudo": true,
@@ -1213914,7 +1213914,7 @@
    "market": "Resultado",
    "sel": "Botafogo vence",
    "prob": 0.2168,
-   "odd": 4.0,
+   "odd": 3.9,
    "odd_inicial": 4.1,
    "stake": 24.04,
    "estudo": true,
@@ -1214046,7 +1214046,7 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 24.04,
    "estudo": true,
@@ -1214068,7 +1214068,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 24.04,
    "estudo": true,
@@ -1216844,11 +1216844,11 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4039,
-   "odd": 2.05,
+   "odd": 1.95,
    "odd_inicial": 2.05,
    "stake": 16.12,
    "estudo": true,
-   "z": -0.33,
+   "z": -0.72,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -1216936,7 +1216936,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4433,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 1.91,
    "stake": 16.12,
    "estudo": true,
@@ -1217051,7 +1217051,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4561,
-   "odd": 1.71,
+   "odd": 1.74,
    "odd_inicial": 1.71,
    "stake": 16.12,
    "estudo": true,
@@ -1217258,7 +1217258,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5961,
-   "odd": 1.69,
+   "odd": 1.8,
    "odd_inicial": 1.69,
    "stake": 11.79,
    "estudo": true,
@@ -1217350,7 +1217350,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5567,
-   "odd": 1.77,
+   "odd": 1.71,
    "odd_inicial": 1.8,
    "stake": 11.79,
    "estudo": true,
@@ -1217442,7 +1217442,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5311,
-   "odd": 2.3,
+   "odd": 2.25,
    "odd_inicial": 2.25,
    "stake": 11.79,
    "estudo": true,
@@ -1219742,7 +1219742,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5961,
-   "odd": 1.69,
+   "odd": 1.8,
    "odd_inicial": 1.69,
    "stake": 28.04,
    "estudo": true,
@@ -1219834,7 +1219834,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5567,
-   "odd": 1.77,
+   "odd": 1.71,
    "odd_inicial": 1.8,
    "stake": 28.04,
    "estudo": true,
@@ -1219926,7 +1219926,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5311,
-   "odd": 2.3,
+   "odd": 2.25,
    "odd_inicial": 2.25,
    "stake": 28.04,
    "estudo": true,
@@ -1226445,7 +1226445,7 @@
    "market": "Handicap asiático",
    "sel": "Flamengo -2.5",
    "prob": 0.4391,
-   "odd": 1.65,
+   "odd": 1.62,
    "odd_inicial": 1.65,
    "stake": 19.76,
    "estudo": true,
@@ -1226928,11 +1226928,11 @@
    "market": "Handicap asiático",
    "sel": "Botafogo +0.5",
    "prob": 0.462,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 2.05,
    "stake": 16.43,
    "estudo": true,
-   "z": -0.24,
+   "z": 1.13,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -1226951,7 +1226951,7 @@
    "market": "Handicap asiático",
    "sel": "Remo +0.5",
    "prob": 0.4618,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 16.43,
    "estudo": true,
@@ -1227089,7 +1227089,7 @@
    "market": "Handicap asiático",
    "sel": "Palmeiras +0.5",
    "prob": 0.5866,
-   "odd": 1.59,
+   "odd": 1.53,
    "odd_inicial": 1.61,
    "stake": 16.43,
    "estudo": true,
@@ -1227135,7 +1227135,7 @@
    "market": "Handicap asiático",
    "sel": "Fluminense +0.5",
    "prob": 0.4247,
-   "odd": 2.35,
+   "odd": 2.3,
    "odd_inicial": 2.25,
    "stake": 16.43,
    "estudo": true,
@@ -1227871,7 +1227871,7 @@
    "market": "Handicap asiático",
    "sel": "São Paulo +1.5",
    "prob": 0.6385,
-   "odd": 1.53,
+   "odd": 1.5,
    "odd_inicial": 1.51,
    "stake": 18.84,
    "estudo": true,
@@ -1227986,7 +1227986,7 @@
    "market": "Handicap asiático",
    "sel": "Independiente Santa Fe +1.5",
    "prob": 0.6482,
-   "odd": 1.5,
+   "odd": 1.51,
    "odd_inicial": 1.5,
    "stake": 18.84,
    "estudo": true,
@@ -1245297,7 +1245297,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2451,
-   "odd": 4.1,
+   "odd": 4.0,
    "odd_inicial": 4.1,
    "stake": 6.05,
    "estudo": true,
@@ -1245499,7 +1245499,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2389,
-   "odd": 4.2,
+   "odd": 4.3,
    "odd_inicial": 4.2,
    "stake": 6.05,
    "estudo": true,
@@ -1246135,7 +1246135,7 @@
    "market": "Resultado",
    "sel": "Remo vence",
    "prob": 0.2,
-   "odd": 4.7,
+   "odd": 4.8,
    "odd_inicial": 4.7,
    "stake": 20.0,
    "estudo": false,
@@ -1246538,7 +1246538,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 0.0,
    "estudo": false,
@@ -1246718,7 +1246718,7 @@
    "market": "Handicap asiático",
    "sel": "Fluminense +0.5",
    "prob": 0.4247,
-   "odd": 2.35,
+   "odd": 2.3,
    "odd_inicial": 2.25,
    "stake": 0.0,
    "estudo": false,
@@ -1246921,7 +1246921,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 10,
    "estudo": true,
@@ -1246943,7 +1246943,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 10,
    "estudo": true,
@@ -1247075,7 +1247075,7 @@
    "market": "Resultado",
    "sel": "Coritiba vence",
    "prob": 0.4134,
-   "odd": 2.35,
+   "odd": 2.45,
    "odd_inicial": 2.3,
    "stake": 10,
    "estudo": true,
@@ -1247119,7 +1247119,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 10,
    "estudo": true,
@@ -1247141,7 +1247141,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 10,
    "estudo": true,
@@ -1247317,7 +1247317,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 101.37,
    "estudo": true,
@@ -1247339,7 +1247339,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 100.48,
    "estudo": true,
@@ -1247471,7 +1247471,7 @@
    "market": "Resultado",
    "sel": "Coritiba vence",
    "prob": 0.4134,
-   "odd": 2.35,
+   "odd": 2.45,
    "odd_inicial": 2.3,
    "stake": 0.0,
    "estudo": true,
@@ -1247515,7 +1247515,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 0.0,
    "estudo": true,
@@ -1247537,7 +1247537,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 0.0,
    "estudo": true,
@@ -1248941,7 +1248941,7 @@
    "market": "Resultado",
    "sel": "Coritiba vence",
    "prob": 0.4134,
-   "odd": 2.35,
+   "odd": 2.45,
    "odd_inicial": 2.3,
    "stake": 18.31,
    "estudo": true,
@@ -1248963,7 +1248963,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 18.31,
    "estudo": true,
@@ -1249051,7 +1249051,7 @@
    "market": "Resultado",
    "sel": "St Mirren vence",
    "prob": 0.2697,
-   "odd": 3.55,
+   "odd": 3.7,
    "odd_inicial": 3.55,
    "stake": 18.15,
    "estudo": true,
@@ -1249073,7 +1249073,7 @@
    "market": "Resultado",
    "sel": "Botafogo vence",
    "prob": 0.2168,
-   "odd": 4.0,
+   "odd": 3.9,
    "odd_inicial": 4.1,
    "stake": 18.15,
    "estudo": true,
@@ -1249183,7 +1249183,7 @@
    "market": "Resultado",
    "sel": "Palmeiras vence",
    "prob": 0.3182,
-   "odd": 2.8,
+   "odd": 2.65,
    "odd_inicial": 2.9,
    "stake": 18.15,
    "estudo": true,
@@ -1249205,7 +1249205,7 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 18.15,
    "estudo": true,
@@ -1249227,7 +1249227,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 18.15,
    "estudo": true,
@@ -1249383,7 +1249383,7 @@
    "market": "Handicap asiático",
    "sel": "São Paulo +1.5",
    "prob": 0.6385,
-   "odd": 1.53,
+   "odd": 1.5,
    "odd_inicial": 1.51,
    "stake": 19.85,
    "estudo": true,
@@ -1249429,7 +1249429,7 @@
    "market": "Handicap asiático",
    "sel": "Chapecoense +2.5",
    "prob": 0.5609,
-   "odd": 2.1,
+   "odd": 2.15,
    "odd_inicial": 2.1,
    "stake": 19.85,
    "estudo": true,
@@ -1249452,7 +1249452,7 @@
    "market": "Handicap asiático",
    "sel": "Independiente Santa Fe +1.5",
    "prob": 0.6482,
-   "odd": 1.5,
+   "odd": 1.51,
    "odd_inicial": 1.5,
    "stake": 19.85,
    "estudo": true,
@@ -1249498,7 +1249498,7 @@
    "market": "Handicap asiático",
    "sel": "Santos -0.5",
    "prob": 0.538,
-   "odd": 1.71,
+   "odd": 1.74,
    "odd_inicial": 1.69,
    "stake": 13.82,
    "estudo": true,
@@ -1249728,11 +1249728,11 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4039,
-   "odd": 2.05,
+   "odd": 1.95,
    "odd_inicial": 2.05,
    "stake": 18.46,
    "estudo": true,
-   "z": -1.2,
+   "z": null,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -1249843,7 +1249843,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5311,
-   "odd": 2.3,
+   "odd": 2.25,
    "odd_inicial": 2.25,
    "stake": 16.62,
    "estudo": true,
@@ -1250020,7 +1250020,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 17.64,
    "estudo": true,
@@ -1250066,7 +1250066,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4561,
-   "odd": 1.71,
+   "odd": 1.74,
    "odd_inicial": 1.71,
    "stake": 22.33,
    "estudo": true,
@@ -1250158,7 +1250158,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5961,
-   "odd": 1.69,
+   "odd": 1.8,
    "odd_inicial": 1.69,
    "stake": 21.43,
    "estudo": true,
@@ -1250273,7 +1250273,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5311,
-   "odd": 2.3,
+   "odd": 2.25,
    "odd_inicial": 2.25,
    "stake": 21.43,
    "estudo": true,
@@ -1250340,7 +1250340,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 14.7,
    "estudo": true,
@@ -1250670,7 +1250670,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2451,
-   "odd": 4.1,
+   "odd": 4.0,
    "odd_inicial": 4.1,
    "stake": 14.15,
    "estudo": true,
@@ -1250692,7 +1250692,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2619,
-   "odd": 3.5,
+   "odd": 3.6,
    "odd_inicial": 3.5,
    "stake": 14.15,
    "estudo": true,
@@ -1250868,7 +1250868,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2389,
-   "odd": 4.2,
+   "odd": 4.3,
    "odd_inicial": 4.2,
    "stake": 14.15,
    "estudo": true,
@@ -1251092,11 +1251092,11 @@
    "market": "Handicap asiático",
    "sel": "Botafogo +0.5",
    "prob": 0.462,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 2.05,
    "stake": 14.76,
    "estudo": true,
-   "z": -1.15,
+   "z": null,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -1251115,7 +1251115,7 @@
    "market": "Handicap asiático",
    "sel": "Remo +0.5",
    "prob": 0.4618,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 14.76,
    "estudo": true,
@@ -1253715,7 +1253715,7 @@
    "market": "Vencedor",
    "sel": "Botafogo vence",
    "prob": 0.23,
-   "odd": 4.0,
+   "odd": 3.9,
    "odd_inicial": 4.1,
    "stake": 11.77,
    "estudo": true,
@@ -1253756,7 +1253756,7 @@
    "market": "Vencedor",
    "sel": "Corinthians vence",
    "prob": 0.531,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 11.77,
    "estudo": true,
@@ -1254002,7 +1254002,7 @@
    "market": "Vencedor",
    "sel": "Coritiba vence",
    "prob": 0.413,
-   "odd": 2.35,
+   "odd": 2.45,
    "odd_inicial": 2.3,
    "stake": 11.77,
    "estudo": true,
@@ -1254043,7 +1254043,7 @@
    "market": "Vencedor",
    "sel": "Chapecoense vence",
    "prob": 0.045,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 11.77,
    "estudo": true,
@@ -1254084,7 +1254084,7 @@
    "market": "Vencedor",
    "sel": "Fluminense vence",
    "prob": 0.19,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 11.77,
    "estudo": true,
@@ -1254351,7 +1254351,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 12.16,
    "estudo": true,
@@ -1254372,7 +1254372,7 @@
    "market": "Vencedor",
    "sel": "Botafogo vence",
    "prob": 0.23,
-   "odd": 4.0,
+   "odd": 3.9,
    "odd_inicial": 4.1,
    "stake": 12.16,
    "estudo": true,
@@ -1254393,7 +1254393,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 12.16,
    "estudo": true,
@@ -1254414,7 +1254414,7 @@
    "market": "Vencedor",
    "sel": "Corinthians vence",
    "prob": 0.531,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 12.16,
    "estudo": true,
@@ -1254603,7 +1254603,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 12.16,
    "estudo": true,
@@ -1254624,7 +1254624,7 @@
    "market": "Vencedor",
    "sel": "Fluminense vence",
    "prob": 0.19,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 12.16,
    "estudo": true,
@@ -1254645,7 +1254645,7 @@
    "market": "Resultado",
    "sel": "Atlético Nacional vence",
    "prob": 0.6128,
-   "odd": 1.48,
+   "odd": 1.49,
    "odd_inicial": 1.48,
    "stake": 12.16,
    "estudo": true,
@@ -1254876,7 +1254876,7 @@
    "market": "Vencedor",
    "sel": "Botafogo vence",
    "prob": 0.23,
-   "odd": 4.0,
+   "odd": 3.9,
    "odd_inicial": 4.1,
    "stake": 12.84,
    "estudo": true,
@@ -1254918,7 +1254918,7 @@
    "market": "Vencedor",
    "sel": "Corinthians vence",
    "prob": 0.531,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 12.84,
    "estudo": true,
@@ -1255170,7 +1255170,7 @@
    "market": "Vencedor",
    "sel": "Coritiba vence",
    "prob": 0.413,
-   "odd": 2.35,
+   "odd": 2.45,
    "odd_inicial": 2.3,
    "stake": 12.84,
    "estudo": true,
@@ -1255212,7 +1255212,7 @@
    "market": "Vencedor",
    "sel": "Chapecoense vence",
    "prob": 0.045,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 12.84,
    "estudo": true,
@@ -1255254,7 +1255254,7 @@
    "market": "Vencedor",
    "sel": "Fluminense vence",
    "prob": 0.19,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 12.84,
    "estudo": true,
@@ -1255815,7 +1255815,7 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 29.81,
    "estudo": true,
@@ -1255837,7 +1255837,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 29.81,
    "estudo": true,
@@ -1255903,7 +1255903,7 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 17.26,
    "estudo": true,
@@ -1255925,7 +1255925,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 17.26,
    "estudo": true,
@@ -1256035,7 +1256035,7 @@
    "market": "Resultado",
    "sel": "Palmeiras vence",
    "prob": 0.3182,
-   "odd": 2.8,
+   "odd": 2.65,
    "odd_inicial": 2.9,
    "stake": 19.8,
    "estudo": true,
@@ -1256362,7 +1256362,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 18.68,
    "estudo": true,
@@ -1257570,7 +1257570,7 @@
    "market": "Resultado",
    "sel": "Santos vence",
    "prob": 0.538,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.74,
    "stake": 17.72,
    "estudo": true,
@@ -1257592,7 +1257592,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 17.72,
    "estudo": true,
@@ -1257680,7 +1257680,7 @@
    "market": "Resultado",
    "sel": "Red Bull Bragantino vence",
    "prob": 0.5753,
-   "odd": 1.61,
+   "odd": 1.59,
    "odd_inicial": 1.62,
    "stake": 17.72,
    "estudo": true,
@@ -1257812,7 +1257812,7 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 17.32,
    "estudo": true,
@@ -1257834,7 +1257834,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 17.32,
    "estudo": true,
@@ -1258296,7 +1258296,7 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 19.4,
    "estudo": true,
@@ -1258364,7 +1258364,7 @@
    "market": "Handicap asiático",
    "sel": "São Paulo +1.5",
    "prob": 0.6385,
-   "odd": 1.53,
+   "odd": 1.5,
    "odd_inicial": 1.51,
    "stake": 20.11,
    "estudo": true,
@@ -1258410,7 +1258410,7 @@
    "market": "Handicap asiático",
    "sel": "Chapecoense +2.5",
    "prob": 0.5609,
-   "odd": 2.1,
+   "odd": 2.15,
    "odd_inicial": 2.1,
    "stake": 20.11,
    "estudo": true,
@@ -1258433,7 +1258433,7 @@
    "market": "Handicap asiático",
    "sel": "Independiente Santa Fe +1.5",
    "prob": 0.6482,
-   "odd": 1.5,
+   "odd": 1.51,
    "odd_inicial": 1.5,
    "stake": 20.11,
    "estudo": true,
@@ -1258477,7 +1258477,7 @@
    "market": "Resultado",
    "sel": "Corinthians vence",
    "prob": 0.5382,
-   "odd": 1.77,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 19.28,
    "estudo": true,
@@ -1258850,7 +1258850,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4433,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 18.46,
    "estudo": true,
@@ -1258963,11 +1258963,11 @@
    "market": "Handicap asiático",
    "sel": "Celtic -1.5",
    "prob": 0.4649,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 2.0,
    "stake": 14.76,
    "estudo": true,
-   "z": 0.66,
+   "z": null,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -1258986,7 +1258986,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4433,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 14.76,
    "estudo": true,
@@ -1259104,7 +1259104,8 @@
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_10|espn-401841342",
@@ -1259126,7 +1259127,8 @@
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_10|espn-401841341",
@@ -1259141,14 +1259143,15 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 27.25,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_10|espn-401841344",
@@ -1259163,14 +1259166,15 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 27.25,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_17|espn-401841338",
@@ -1259192,7 +1259196,8 @@
    "z": 1.63,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_17|espn-401841342",
@@ -1259214,7 +1259219,8 @@
    "z": 1.63,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_17|espn-401841341",
@@ -1259229,14 +1259235,15 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 36.5,
    "estudo": true,
    "z": 1.63,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_17|espn-401841344",
@@ -1259251,14 +1259258,15 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 36.5,
    "estudo": true,
    "z": 1.63,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_15|espn-401841338",
@@ -1259280,7 +1259288,8 @@
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_15|espn-401841342",
@@ -1259302,7 +1259311,8 @@
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_15|espn-401841341",
@@ -1259317,14 +1259327,15 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 26.45,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_15|espn-401841344",
@@ -1259339,14 +1259350,15 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 26.45,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_valor_17|espn-401841338",
@@ -1259368,7 +1259380,8 @@
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_valor_17|espn-401841342",
@@ -1259390,7 +1259403,8 @@
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_valor_17|espn-401841341",
@@ -1259405,14 +1259419,15 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 32.03,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_valor_17|espn-401841344",
@@ -1259427,14 +1259442,15 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 32.03,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_13|espn-401841338",
@@ -1259456,7 +1259472,8 @@
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_13|espn-401841342",
@@ -1259478,7 +1259495,8 @@
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_13|espn-401841341",
@@ -1259493,14 +1259511,15 @@
    "market": "Resultado",
    "sel": "Chapecoense vence",
    "prob": 0.0172,
-   "odd": 21.0,
+   "odd": 23.0,
    "odd_inicial": 21.0,
    "stake": 24.62,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_13|espn-401841344",
@@ -1259515,14 +1259534,15 @@
    "market": "Resultado",
    "sel": "Fluminense vence",
    "prob": 0.1859,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 24.62,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401878324",
@@ -1259543,7 +1259563,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_elsa_v2|espn-401931984",
@@ -1259565,7 +1259586,228 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "estranho|espn-401841341",
+   "bettor": "estranho",
+   "game": "espn-401841341",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Chapecoense vence",
+   "prob": 0.0172,
+   "odd": 23.0,
+   "odd_inicial": 23.0,
+   "stake": 29.4,
+   "estudo": true,
+   "z": -0.41,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "hyuga|espn-401841343",
+   "bettor": "hyuga",
+   "game": "espn-401841343",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Coritiba vence",
+   "prob": 0.4134,
+   "odd": 2.45,
+   "odd_inicial": 2.45,
+   "stake": 21.33,
+   "estudo": true,
+   "z": 0.64,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "hyuga|espn-401841341",
+   "bettor": "hyuga",
+   "game": "espn-401841341",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Chapecoense vence",
+   "prob": 0.0172,
+   "odd": 23.0,
+   "odd_inicial": 23.0,
+   "stake": 21.33,
+   "estudo": true,
+   "z": -0.41,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "cons_10_2_segura_10|espn-401878324",
+   "bettor": "cons_10_2_segura_10",
+   "game": "espn-401878324",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:45:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Aberdeen vence",
+   "prob": 0.1839,
+   "odd": 5.5,
+   "odd_inicial": 5.5,
+   "stake": 22.36,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "apoio": 2
+  },
+  {
+   "id": "cons_10_2_segura_10|espn-401841341",
+   "bettor": "cons_10_2_segura_10",
+   "game": "espn-401841341",
+   "day": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Chapecoense vence",
+   "prob": 0.0172,
+   "odd": 23.0,
+   "odd_inicial": 23.0,
+   "stake": 22.36,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "apoio": 2
+  },
+  {
+   "id": "cons_5_1_segura_10|espn-401878324",
+   "bettor": "cons_5_1_segura_10",
+   "game": "espn-401878324",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:45:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Aberdeen vence",
+   "prob": 0.1839,
+   "odd": 5.5,
+   "odd_inicial": 5.5,
+   "stake": 27.25,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "apoio": 1
+  },
+  {
+   "id": "cons_5_1_segura_17|espn-401878324",
+   "bettor": "cons_5_1_segura_17",
+   "game": "espn-401878324",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:45:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Aberdeen vence",
+   "prob": 0.1839,
+   "odd": 5.5,
+   "odd_inicial": 5.5,
+   "stake": 36.5,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "apoio": 1
+  },
+  {
+   "id": "cons_5_1_segura_15|espn-401878324",
+   "bettor": "cons_5_1_segura_15",
+   "game": "espn-401878324",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:45:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Aberdeen vence",
+   "prob": 0.1839,
+   "odd": 5.5,
+   "odd_inicial": 5.5,
+   "stake": 26.45,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "apoio": 1
+  },
+  {
+   "id": "cons_5_1_valor_17|espn-401878324",
+   "bettor": "cons_5_1_valor_17",
+   "game": "espn-401878324",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:45:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Aberdeen vence",
+   "prob": 0.1839,
+   "odd": 5.5,
+   "odd_inicial": 5.5,
+   "stake": 32.03,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "apoio": 1
+  },
+  {
+   "id": "cons_5_1_segura_13|espn-401878324",
+   "bettor": "cons_5_1_segura_13",
+   "game": "espn-401878324",
+   "day": "2026-12-02",
+   "kickoff": "2026-12-02T19:45:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Aberdeen vence",
+   "prob": 0.1839,
+   "odd": 5.5,
+   "odd_inicial": 5.5,
+   "stake": 24.62,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "apoio": 1
   }
  ],
  "days": [

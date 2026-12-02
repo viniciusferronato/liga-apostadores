@@ -1573,9 +1573,12 @@ def hist_seg(bid, league, odd, _H={}):
                 if stk: _H[(b_, lg, bd)] = ((lu - 0.03 * BASE * 60) / (stk + BASE * 60), n, (lu / stk) / (SDU[bd] / math.sqrt(max(1, n))))
     return _H.get((bid, league, band_of(odd)))
 
+NAO_BETAVEL = {"corners_1x2", "corners_ah"}   # "time com mais escanteios" no jogo todo: nem Stake nem bet365 oferecem (só no 1º tempo), então não vira verde
+ODD_REAL_T = {"ml", "1x2", "ou", "ah"}        # mercados em que temos odd real da casa; nos demais a odd é estimada pelo modelo (margem de 7% assumida)
 VERDE_ODD_MIN = 1.30   # abaixo disso um erro apaga 4+ acertos e o modelo é otimista demais (ver TOPO_INI)
-def verde(bid, league, odd):
+def verde(bid, league, odd, spec=None):
     if odd < VERDE_ODD_MIN: return False
+    if spec and spec.get("t") in NAO_BETAVEL: return False
     h = hist_seg(bid, league, odd)
     return bool(h and h[0] >= 0.03 and h[1] >= 40 and h[2] >= 1.0 and bid not in SEM_PRECO and bid not in CONTROLES)
 
@@ -1584,7 +1587,7 @@ def verde_track(st):
     M = {}
     for p in st["picks"]:
         if p["grade"] is None or p.get("void") or not p.get("game") or not p.get("spec") or p.get("stake", 0) <= 0: continue
-        if not verde(p["bettor"], st["games"][p["game"]]["league"], p["odd"]): continue
+        if not verde(p["bettor"], st["games"][p["game"]]["league"], p["odd"], p["spec"]): continue
         k = (p["game"], direcao(p["spec"]))
         if k not in M or (p.get("prob") or 0) > (M[k].get("prob") or 0): M[k] = p
     v = list(M.values()); u = sum(_unit(p) for p in v)
@@ -1600,7 +1603,8 @@ def anexa_vantagem(st, picks):
             if e is not None: p["edge"] = round(e * 100, 1); p["edge_n"] = n
             h = hist_seg(p["bettor"], st["games"][p["game"]]["league"], p["odd"])
             if h: p["hedge"] = round(h[0] * 100, 1); p["hn"] = h[1]; p["hz"] = round(h[2], 2)
-            if verde(p["bettor"], st["games"][p["game"]]["league"], p["odd"]): p["verde"] = 1
+            if verde(p["bettor"], st["games"][p["game"]]["league"], p["odd"], p.get("spec")): p["verde"] = 1
+            if p.get("spec") and p["spec"].get("t") not in ODD_REAL_T: p["modelo"] = 1
 
 def render():
     st = load()

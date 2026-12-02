@@ -13,11 +13,11 @@ jobs:
         env:
           K: ${{ github.event.inputs.k }}
         run: |
-          D=$(date -u +%F)
-          for S in 4 6 11 14; do
+          D=$(date -u -d tomorrow +%F)
+          for S in 4 6 11; do
             sleep 2
             echo "== esporte $S em $D =="
-            curl -s -D /tmp/h -o /tmp/ev.json "https://therundown.io/api/v2/sports/$S/events/$D?key=$K&affiliate_ids=3,19,23&market_ids=1,2,3"
+            curl -s -D /tmp/h -o /tmp/ev.json "https://therundown.io/api/v2/sports/$S/events/$D?key=$K&affiliate_ids=3,19,23&market_ids=1,2,3&main_line=true"
             head -1 /tmp/h; grep -iE '^x-datapoints(-used|-breakdown)?:' /tmp/h
             python3 - <<'PY'
           import json
@@ -28,7 +28,7 @@ jobs:
                   e=E[0]; print('chaves do evento:',list(e.keys()))
                   mk=e.get('markets',[])
                   print('n mercados:',len(mk))
-                  print(json.dumps(mk[:1])[:900] if mk else json.dumps(e)[:700])
+                  print([ (m['name'],len(m['participants']),[(l['value'],{a:v['price'] for a,v in l['prices'].items()}) for p in m['participants'] for l in p['lines']][:6]) for m in mk])
           except Exception as ex:
               print('erro:',ex,open('/tmp/ev.json').read()[:300])
           PY

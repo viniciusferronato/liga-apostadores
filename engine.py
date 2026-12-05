@@ -1662,10 +1662,13 @@ def verde_track(st):
         k = (p["game"], direcao(p["spec"]))
         if k not in M or (p.get("prob") or 0) > (M[k].get("prob") or 0): M[k] = p
     v = list(M.values()); u = sum(_unit(p) for p in v)
+    def _sub(L):   # separa quem teve odd REAL da casa de quem teve odd ESTIMADA pelo modelo: a segunda ainda não foi conferida contra a Stake
+        return {"n": len(L), "roi": round(sum(_unit(p) for p in L) / len(L) * 100, 1) if L else None, "acertos": sum(1 for p in L if p["grade"] > 0)}
+    real = _sub([p for p in v if p["spec"]["t"] in ODD_REAL_T]); modelo = _sub([p for p in v if p["spec"]["t"] not in ODD_REAL_T])
     dias = collections.defaultdict(float)
     for p in v: dias[p["day"]] += _unit(p)
     return {"n": len(v), "roi": round(u / len(v) * 100, 1) if v else None, "acertos": sum(1 for p in v if p["grade"] > 0),
-            "dias": len(dias), "dias_pos": sum(1 for x in dias.values() if x > 0)}
+            "dias": len(dias), "dias_pos": sum(1 for x in dias.values() if x > 0), "real": real, "modelo": modelo}
 
 def anexa_vantagem(st, picks):
     for p in picks:

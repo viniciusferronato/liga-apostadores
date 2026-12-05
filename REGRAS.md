@@ -10,3 +10,10 @@
 4. **Nunca confirmar aposta** na Stake pelo Claude no Chrome: só montar o boletim com o valor sugerido.
 5. **Verdes**: só mercados que o usuário consegue apostar; odd mínima 1,30; uma verde por jogo e direção.
 6. Banca real digitada pelo usuário (Insights) vale para os valores sugeridos; a banca fictícia dos personagens continua R$ 1.000.
+
+## Como a verde é decidida (atualizado em 5/12/2026)
+- Histórico por segmento (personagem × liga × faixa de odd) com **temporadas recentes pesando mais**: 21/22–23/24 peso 1, 24/25 peso 2, 25/26 e a temporada atual peso 3 (função `politica_json()` no Supabase; a versão antiga está em `sql/politica_json_v1.sql`).
+- Exige vantagem ≥ 3% (já descontada a sorte), 40+ apostas (ponderadas), z ≥ 1, odd ≥ 1,30 e mercado que dá para apostar.
+- **Teste andando para frente** (prever a temporada seguinte só com o passado), ROI das verdes na temporada seguinte: 24/25 +4,0%, 25/26 +4,9%, 26/27 (parcial) +10% a +15%, contra −3% a −4% de todas as apostas. Usar só a temporada passada deu −2,9%, −0,2% e +2,3%: não presta; o histórico longo é necessário e as recentes só ajudam a pesar.
+- **Ponto fraco conhecido:** nas verdes cuja evidência vem de odd real da casa (1X2, total, handicap), o teste fora da amostra deu −1,8%, −7,8% e +3,5% (≈ −2,7% no total, dentro do erro estatístico). O lucro grande vem de mercados com odd estimada pelo nosso modelo (cartões, escanteios, chutes etc.). Por isso o painel mostra as duas separadas e a odd estimada deve ser conferida na Stake.
+- Personagens sem teste histórico (chutes, NHL) não entram como verde: sem odd real não há como provar vantagem contra a casa.

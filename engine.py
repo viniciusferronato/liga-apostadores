@@ -1636,13 +1636,29 @@ def insight_track(st):
     out["todas"] = {"n": tn, "roi": round(tu / tn * 100, 1) if tn else None}; out["dias"] = dias
     return out
 
+LIVE_H = {}
+LIVE_MIN_N, LIVE_Z = 60, 2.0   # caminho "ao vivo": ligas sem 5 temporadas de histórico; só mercados com odd real da casa; bem mais exigente
+def build_live(st):
+    """Evidência da temporada atual para ligas fora do POLICY. Só picks com odd real (ODD_REAL_T), encolhida como a histórica."""
+    LIVE_H.clear(); hl = {lg for rows in POLICY.values() for lg, *_ in rows}; A = {}
+    for p in st["picks"]:
+        g = st["games"].get(p.get("game")); sp = p.get("spec")
+        if p["grade"] is None or p.get("void") or not g or not sp or sp.get("t") not in ODD_REAL_T or g["league"] in hl or p.get("stake", 0) <= 0: continue
+        k = (p["bettor"], g["league"], band_of(p["odd"])); x = A.setdefault(k, [0, 0.0]); x[0] += 1; x[1] += _unit(p)
+    for (b_, lg, bd), (n, u) in A.items():
+        lu, stk = u * BASE, n * BASE
+        LIVE_H[(b_, lg, bd)] = ((lu - 0.03 * BASE * 60) / (stk + BASE * 60), n, (u / n) / (SDU[bd] / math.sqrt(n)))
+
 def hist_seg(bid, league, odd, _H={}):
     """Só o teste de 5 temporadas (sem resultados ao vivo): (vantagem, amostra, z). Base honesta para o sinal verde."""
     if not _H:
         for b_, rows in POLICY.items():
             for lg, bd, n, stk, lu in rows:
                 if stk: _H[(b_, lg, bd)] = ((lu - 0.03 * BASE * 60) / (stk + BASE * 60), n, (lu / stk) / (SDU[bd] / math.sqrt(max(1, n))))
-    return _H.get((bid, league, band_of(odd)))
+    k = (bid, league, band_of(odd))
+    if k in _H: return _H[k]
+    h = LIVE_H.get(k)
+    return h if h and h[1] >= LIVE_MIN_N and h[2] >= LIVE_Z else None
 
 NAO_BETAVEL = {"corners_1x2", "corners_ah"}   # "time com mais escanteios" no jogo todo: nem Stake nem bet365 oferecem (só no 1º tempo), então não vira verde
 ODD_REAL_T = {"ml", "1x2", "ou", "ah"}        # mercados em que temos odd real da casa; nos demais a odd é estimada pelo modelo (margem de 7% assumida)
@@ -1654,6 +1670,7 @@ def verde(bid, league, odd, spec=None):
     return bool(h and h[0] >= 0.03 and h[1] >= 40 and h[2] >= 1.0 and bid not in SEM_PRECO and bid not in CONTROLES)
 
 def verde_track(st):
+    build_live(st)
     """Resultado ao vivo de quem seguiu só as apostas verdes (uma por jogo e direção, a linha mais segura)."""
     M = {}
     for p in st["picks"]:
@@ -1671,6 +1688,7 @@ def verde_track(st):
             "dias": len(dias), "dias_pos": sum(1 for x in dias.values() if x > 0), "real": real, "modelo": modelo}
 
 def anexa_vantagem(st, picks):
+    build_live(st)
     for p in picks:
         if p.get("grade") is None and p.get("game") and p.get("stake", 0) > 0:
             e, n, at = seg_edge(st, p["bettor"], st["games"][p["game"]]["league"], p["odd"])

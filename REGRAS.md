@@ -17,3 +17,7 @@
 - **Teste andando para frente** (prever a temporada seguinte só com o passado), ROI das verdes na temporada seguinte: 24/25 +4,0%, 25/26 +4,9%, 26/27 (parcial) +10% a +15%, contra −3% a −4% de todas as apostas. Usar só a temporada passada deu −2,9%, −0,2% e +2,3%: não presta; o histórico longo é necessário e as recentes só ajudam a pesar.
 - **Ponto fraco conhecido:** nas verdes cuja evidência vem de odd real da casa (1X2, total, handicap), o teste fora da amostra deu −1,8%, −7,8% e +3,5% (≈ −2,7% no total, dentro do erro estatístico). O lucro grande vem de mercados com odd estimada pelo nosso modelo (cartões, escanteios, chutes etc.). Por isso o painel mostra as duas separadas e a odd estimada deve ser conferida na Stake.
 - Personagens sem teste histórico (chutes, NHL) não entram como verde: sem odd real não há como provar vantagem contra a casa.
+
+## Caminho verde "ao vivo" (5/12/2026)
+Ligas sem 5 temporadas de histórico (MLS, Holanda, NBA, NHL, NFL etc.) viram verde só com evidência da temporada atual:
+apenas mercados com odd real (ML, 1x2, total, handicap), n ≥ 60, vantagem encolhida ≥ 3% e z ≥ 2. No teste dividido (escolher nos primeiros dias, medir nos seguintes) nenhum segmento passou ainda: a amostra de 27 dias é curta. Ativa sozinho conforme os dados crescem.

@@ -21,3 +21,6 @@
 ## Caminho verde "ao vivo" (5/12/2026)
 Ligas sem 5 temporadas de histórico (MLS, Holanda, NBA, NHL, NFL etc.) viram verde só com evidência da temporada atual:
 apenas mercados com odd real (ML, 1x2, total, handicap), n ≥ 60, vantagem encolhida ≥ 3% e z ≥ 2. No teste dividido (escolher nos primeiros dias, medir nos seguintes) nenhum segmento passou ainda: a amostra de 27 dias é curta. Ativa sozinho conforme os dados crescem.
+
+## Verde por frequência (chutes no alvo) — 5/12/2026
+Sem odd histórica da casa para chutes no alvo, o teste é a frequência real em 7 temporadas: Bakugo (xG 2,9+, mais de 9,5 no alvo) acerta 54–61% todo ano (base 35–46%), Deku (mais de 8,5) 56–64%. Viram verdes; só valem se a odd REAL da Stake for ≥ 1,03/frequência (Bakugo 1,91, Deku 1,84). Risco: a Stake pode já precificar isso; a conferência no Chrome é o teste de verdade.

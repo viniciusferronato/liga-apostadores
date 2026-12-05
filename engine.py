@@ -1663,8 +1663,16 @@ def hist_seg(bid, league, odd, _H={}):
 NAO_BETAVEL = {"corners_1x2", "corners_ah"}   # "time com mais escanteios" no jogo todo: nem Stake nem bet365 oferecem (só no 1º tempo), então não vira verde
 ODD_REAL_T = {"ml", "1x2", "ou", "ah"}        # mercados em que temos odd real da casa; nos demais a odd é estimada pelo modelo (margem de 7% assumida)
 VERDE_ODD_MIN = 1.30   # abaixo disso um erro apaga 4+ acertos e o modelo é otimista demais (ver TOPO_INI)
+# Chutes no alvo não têm odd histórica da casa: o teste é a FREQUÊNCIA real em 7 temporadas (5 ligas, ~3.000 jogos/temporada).
+# Bakugo (xG 2,9+ → mais de 9,5 no alvo) bateu 54–61% em todas as 7 temporadas (base 35–46%); Deku (mais de 8,5, chance de over 50%+) 56–64%.
+# Verde só vale se a odd REAL da Stake for ≥ 1/freq*1,03; a conferência no Chrome faz essa checagem.
+FREQ_VERDE = {"bakugo": ("sot_ou", 9.5, True, 0.54), "deku": ("sot_ou", 8.5, True, 0.56)}
+def omin_freq(bid):
+    f = FREQ_VERDE.get(bid); return round(1.03 / f[3], 2) if f else None
 def verde(bid, league, odd, spec=None):
     if odd < VERDE_ODD_MIN: return False
+    f = FREQ_VERDE.get(bid)
+    if f and spec and spec.get("t") == f[0] and spec.get("line") == f[1] and bool(spec.get("over")) == f[2]: return True
     if spec and spec.get("t") in NAO_BETAVEL: return False
     h = hist_seg(bid, league, odd)
     return bool(h and h[0] >= 0.03 and h[1] >= 40 and h[2] >= 1.0 and bid not in SEM_PRECO and bid not in CONTROLES)
@@ -1696,6 +1704,7 @@ def anexa_vantagem(st, picks):
             h = hist_seg(p["bettor"], st["games"][p["game"]]["league"], p["odd"])
             if h: p["hedge"] = round(h[0] * 100, 1); p["hn"] = h[1]; p["hz"] = round(h[2], 2)
             if verde(p["bettor"], st["games"][p["game"]]["league"], p["odd"], p.get("spec")): p["verde"] = 1
+            if p.get("verde") and omin_freq(p["bettor"]): p["omin_freq"] = omin_freq(p["bettor"])
             if p.get("spec") and p["spec"].get("t") not in ODD_REAL_T: p["modelo"] = 1
 
 def render():

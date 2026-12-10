@@ -220689,15 +220689,15 @@
      [
       [
        "1",
-       8.0
+       8.5
       ],
       [
        "X",
-       5.0
+       5.25
       ],
       [
        "2",
-       1.385
+       1.345
       ],
       [
        "+2.5",
@@ -220709,11 +220709,11 @@
       ],
       [
        "Casa +1.5",
-       1.741
+       1.833
       ],
       [
        "Fora -1.5",
-       1.952
+       1.87
       ]
      ]
     ],
@@ -220722,15 +220722,15 @@
      [
       [
        "1",
-       8.0
+       8.5
       ],
       [
        "X",
-       5.0
+       5.25
       ],
       [
        "2",
-       1.39
+       1.34
       ]
      ]
     ],
@@ -220798,7 +220798,7 @@
      [
       [
        "Fav. -1.5",
-       1.95
+       1.87
       ],
       [
        "Fav. -1",
@@ -220818,7 +220818,7 @@
       ],
       [
        "Az. +1.5",
-       1.74
+       1.83
       ]
      ]
     ],
@@ -220916,15 +220916,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 8,
-    "odd_empate": 5,
-    "odd_fora": 1.385,
+    "odd_casa": 8.5,
+    "odd_empate": 5.25,
+    "odd_fora": 1.345,
     "linha_gols": 2.5,
     "odd_over": 1.606,
     "odd_under": 2.3,
     "handicap_casa": 1.5,
-    "odd_hcp_casa": 1.741,
-    "odd_hcp_fora": 1.952,
+    "odd_hcp_casa": 1.833,
+    "odd_hcp_fora": 1.87,
     "abre_casa": 5.75,
     "abre_fora": 1.488,
     "espn_id": "401915799"
@@ -220976,15 +220976,15 @@
      [
       [
        "1",
-       4.0
+       4.2
       ],
       [
        "X",
-       3.75
+       3.8
       ],
       [
        "2",
-       1.87
+       1.833
       ],
       [
        "+2.5",
@@ -220996,11 +220996,11 @@
       ],
       [
        "Casa +0.5",
-       1.909
+       1.952
       ],
       [
        "Fora -0.5",
-       1.8
+       1.769
       ]
      ]
     ],
@@ -221009,15 +221009,15 @@
      [
       [
        "1",
-       4.0
+       4.2
       ],
       [
        "X",
-       3.75
+       3.8
       ],
       [
        "2",
-       1.87
+       1.83
       ]
      ]
     ],
@@ -221093,11 +221093,11 @@
       ],
       [
        "Fav. -0.5",
-       1.8
+       1.77
       ],
       [
        "Az. +0.5",
-       1.91
+       1.95
       ],
       [
        "Az. +1",
@@ -221203,15 +221203,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 4,
-    "odd_empate": 3.75,
-    "odd_fora": 1.87,
+    "odd_casa": 4.2,
+    "odd_empate": 3.8,
+    "odd_fora": 1.833,
     "linha_gols": 2.5,
     "odd_over": 1.741,
     "odd_under": 2.05,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.909,
-    "odd_hcp_fora": 1.8,
+    "odd_hcp_casa": 1.952,
+    "odd_hcp_fora": 1.769,
     "abre_casa": 4.1,
     "abre_fora": 1.8,
     "espn_id": "401915735"
@@ -221550,7 +221550,7 @@
      [
       [
        "1",
-       1.408
+       1.4
       ],
       [
        "X",
@@ -221570,11 +221570,11 @@
       ],
       [
        "Casa -1.5",
-       2.0
+       1.952
       ],
       [
        "Fora +1.5",
-       1.714
+       1.741
       ]
      ]
     ],
@@ -221583,7 +221583,7 @@
      [
       [
        "1",
-       1.41
+       1.4
       ],
       [
        "X",
@@ -221659,7 +221659,7 @@
      [
       [
        "Fav. -1.5",
-       2.0
+       1.95
       ],
       [
        "Fav. -1",
@@ -221679,7 +221679,7 @@
       ],
       [
        "Az. +1.5",
-       1.71
+       1.74
       ]
      ]
     ],
@@ -221777,15 +221777,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 1.408,
+    "odd_casa": 1.4,
     "odd_empate": 5.25,
     "odd_fora": 7,
     "linha_gols": 3.5,
     "odd_over": 2.3,
     "odd_under": 1.606,
     "handicap_casa": -1.5,
-    "odd_hcp_casa": 2,
-    "odd_hcp_fora": 1.714,
+    "odd_hcp_casa": 1.952,
+    "odd_hcp_fora": 1.741,
     "abre_casa": 1.476,
     "abre_fora": 5.5,
     "espn_id": "401915796"
@@ -222989,11 +222989,11 @@
       ],
       [
        "X",
-       4.7
+       4.6
       ],
       [
        "2",
-       1.455
+       1.476
       ],
       [
        "+2.5",
@@ -223005,11 +223005,11 @@
       ],
       [
        "Casa +1.5",
-       1.645
+       1.625
       ],
       [
        "Fora -1.5",
-       2.1
+       2.15
       ]
      ]
     ],
@@ -223022,11 +223022,11 @@
       ],
       [
        "X",
-       4.7
+       4.6
       ],
       [
        "2",
-       1.46
+       1.48
       ]
      ]
     ],
@@ -223094,7 +223094,7 @@
      [
       [
        "Fav. -1.5",
-       2.1
+       2.15
       ],
       [
        "Fav. -1",
@@ -223114,7 +223114,7 @@
       ],
       [
        "Az. +1.5",
-       1.65
+       1.62
       ]
      ]
     ],
@@ -223213,14 +223213,14 @@
    ],
    "real": {
     "odd_casa": 6.5,
-    "odd_empate": 4.7,
-    "odd_fora": 1.455,
+    "odd_empate": 4.6,
+    "odd_fora": 1.476,
     "linha_gols": 2.5,
     "odd_over": 1.588,
     "odd_under": 2.35,
     "handicap_casa": 1.5,
-    "odd_hcp_casa": 1.645,
-    "odd_hcp_fora": 2.1,
+    "odd_hcp_casa": 1.625,
+    "odd_hcp_fora": 2.15,
     "abre_casa": 4.4,
     "abre_fora": 1.571,
     "espn_id": "401915734"
@@ -226716,27 +226716,27 @@
      [
       [
        "1",
-       3.1
+       3.15
       ],
       [
        "X",
-       3.65
+       3.6
       ],
       [
        "2",
-       2.25
+       2.2
       ],
       [
        "+2.5",
-       1.571
+       1.606
       ],
       [
        "-2.5",
-       2.35
+       2.3
       ],
       [
        "Casa +0.5",
-       1.645
+       1.667
       ],
       [
        "Fora -0.5",
@@ -226749,15 +226749,15 @@
      [
       [
        "1",
-       3.1
+       3.15
       ],
       [
        "X",
-       3.65
+       3.6
       ],
       [
        "2",
-       2.25
+       2.2
       ]
      ]
     ],
@@ -226791,11 +226791,11 @@
       ],
       [
        "+2.5",
-       1.57
+       1.61
       ],
       [
        "-2.5",
-       2.35
+       2.3
       ],
       [
        "+3.5",
@@ -226837,7 +226837,7 @@
       ],
       [
        "Az. +0.5",
-       1.65
+       1.67
       ],
       [
        "Az. +1",
@@ -226943,14 +226943,14 @@
     ]
    ],
    "real": {
-    "odd_casa": 3.1,
-    "odd_empate": 3.65,
-    "odd_fora": 2.25,
+    "odd_casa": 3.15,
+    "odd_empate": 3.6,
+    "odd_fora": 2.2,
     "linha_gols": 2.5,
-    "odd_over": 1.571,
-    "odd_under": 2.35,
+    "odd_over": 1.606,
+    "odd_under": 2.3,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.645,
+    "odd_hcp_casa": 1.667,
     "odd_hcp_fora": 2.1,
     "abre_casa": 4.1,
     "abre_fora": 1.769,
@@ -227290,15 +227290,15 @@
      [
       [
        "1",
-       2.4
+       2.45
       ],
       [
        "X",
-       3.4
+       3.45
       ],
       [
        "2",
-       3.0
+       2.9
       ],
       [
        "+2.5",
@@ -227310,11 +227310,11 @@
       ],
       [
        "Casa -0.5",
-       2.25
+       2.3
       ],
       [
        "Fora +0.5",
-       1.588
+       1.556
       ]
      ]
     ],
@@ -227323,15 +227323,15 @@
      [
       [
        "1",
-       2.4
+       2.45
       ],
       [
        "X",
-       3.4
+       3.45
       ],
       [
        "2",
-       3.0
+       2.9
       ]
      ]
     ],
@@ -227407,11 +227407,11 @@
       ],
       [
        "Fav. -0.5",
-       2.25
+       2.3
       ],
       [
        "Az. +0.5",
-       1.59
+       1.56
       ],
       [
        "Az. +1",
@@ -227517,15 +227517,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 2.4,
-    "odd_empate": 3.4,
-    "odd_fora": 3,
+    "odd_casa": 2.45,
+    "odd_empate": 3.45,
+    "odd_fora": 2.9,
     "linha_gols": 2.5,
     "odd_over": 1.87,
     "odd_under": 1.909,
     "handicap_casa": -0.5,
-    "odd_hcp_casa": 2.25,
-    "odd_hcp_fora": 1.588,
+    "odd_hcp_casa": 2.3,
+    "odd_hcp_fora": 1.556,
     "abre_casa": 2.4,
     "abre_fora": 2.95,
     "espn_id": "401915628"
@@ -228151,31 +228151,31 @@
      [
       [
        "1",
-       1.465
+       1.5
       ],
       [
        "X",
-       4.8
+       4.6
       ],
       [
        "2",
-       6.5
+       6.0
       ],
       [
        "+2.5",
-       1.556
+       1.571
       ],
       [
        "-2.5",
-       2.4
+       2.35
       ],
       [
        "Casa -1.5",
-       2.15
+       2.25
       ],
       [
        "Fora +1.5",
-       1.625
+       1.571
       ]
      ]
     ],
@@ -228184,15 +228184,15 @@
      [
       [
        "1",
-       1.47
+       1.5
       ],
       [
        "X",
-       4.8
+       4.6
       ],
       [
        "2",
-       6.5
+       6.0
       ]
      ]
     ],
@@ -228226,11 +228226,11 @@
       ],
       [
        "+2.5",
-       1.56
+       1.57
       ],
       [
        "-2.5",
-       2.4
+       2.35
       ],
       [
        "+3.5",
@@ -228260,7 +228260,7 @@
      [
       [
        "Fav. -1.5",
-       2.15
+       2.25
       ],
       [
        "Fav. -1",
@@ -228280,7 +228280,7 @@
       ],
       [
        "Az. +1.5",
-       1.62
+       1.57
       ]
      ]
     ],
@@ -228378,15 +228378,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 1.465,
-    "odd_empate": 4.8,
-    "odd_fora": 6.5,
+    "odd_casa": 1.5,
+    "odd_empate": 4.6,
+    "odd_fora": 6,
     "linha_gols": 2.5,
-    "odd_over": 1.556,
-    "odd_under": 2.4,
+    "odd_over": 1.571,
+    "odd_under": 2.35,
     "handicap_casa": -1.5,
-    "odd_hcp_casa": 2.15,
-    "odd_hcp_fora": 1.625,
+    "odd_hcp_casa": 2.25,
+    "odd_hcp_fora": 1.571,
     "abre_casa": 1.769,
     "abre_fora": 4.1,
     "espn_id": "401915793"
@@ -228438,31 +228438,31 @@
      [
       [
        "1",
-       3.45
+       3.35
       ],
       [
        "X",
-       3.85
+       3.75
       ],
       [
        "2",
-       2.0
+       2.05
       ],
       [
-       "+3.5",
-       2.4
+       "+2.5",
+       1.588
       ],
       [
-       "-3.5",
-       1.556
+       "-2.5",
+       2.35
       ],
       [
        "Casa +0.5",
-       1.8
+       1.741
       ],
       [
        "Fora -0.5",
-       1.909
+       1.952
       ]
      ]
     ],
@@ -228471,15 +228471,15 @@
      [
       [
        "1",
-       3.45
+       3.35
       ],
       [
        "X",
-       3.85
+       3.75
       ],
       [
        "2",
-       2.0
+       2.05
       ]
      ]
     ],
@@ -228513,19 +228513,19 @@
       ],
       [
        "+2.5",
-       2.04
+       1.59
       ],
       [
        "-2.5",
-       1.83
+       2.35
       ],
       [
        "+3.5",
-       2.4
+       3.7
       ],
       [
        "-3.5",
-       1.56
+       1.32
       ]
      ]
     ],
@@ -228555,11 +228555,11 @@
       ],
       [
        "Fav. -0.5",
-       1.91
+       1.95
       ],
       [
        "Az. +0.5",
-       1.8
+       1.74
       ],
       [
        "Az. +1",
@@ -228665,15 +228665,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 3.45,
-    "odd_empate": 3.85,
-    "odd_fora": 2,
-    "linha_gols": 3.5,
-    "odd_over": 2.4,
-    "odd_under": 1.556,
+    "odd_casa": 3.35,
+    "odd_empate": 3.75,
+    "odd_fora": 2.05,
+    "linha_gols": 2.5,
+    "odd_over": 1.588,
+    "odd_under": 2.35,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.8,
-    "odd_hcp_fora": 1.909,
+    "odd_hcp_casa": 1.741,
+    "odd_hcp_fora": 1.952,
     "abre_casa": 2.9,
     "abre_fora": 2.25,
     "espn_id": "401915630"
@@ -229012,11 +229012,11 @@
      [
       [
        "1",
-       1.5
+       1.488
       ],
       [
        "X",
-       4.4
+       4.5
       ],
       [
        "2",
@@ -229032,11 +229032,11 @@
       ],
       [
        "Casa -1.5",
-       2.3
+       2.25
       ],
       [
        "Fora +1.5",
-       1.556
+       1.571
       ]
      ]
     ],
@@ -229045,11 +229045,11 @@
      [
       [
        "1",
-       1.5
+       1.49
       ],
       [
        "X",
-       4.4
+       4.5
       ],
       [
        "2",
@@ -229121,7 +229121,7 @@
      [
       [
        "Fav. -1.5",
-       2.3
+       2.25
       ],
       [
        "Fav. -1",
@@ -229141,7 +229141,7 @@
       ],
       [
        "Az. +1.5",
-       1.56
+       1.57
       ]
      ]
     ],
@@ -229239,15 +229239,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 1.5,
-    "odd_empate": 4.4,
+    "odd_casa": 1.488,
+    "odd_empate": 4.5,
     "odd_fora": 6.5,
     "linha_gols": 2.5,
     "odd_over": 1.741,
     "odd_under": 2.05,
     "handicap_casa": -1.5,
-    "odd_hcp_casa": 2.3,
-    "odd_hcp_fora": 1.556,
+    "odd_hcp_casa": 2.25,
+    "odd_hcp_fora": 1.571,
     "abre_casa": 1.526,
     "abre_fora": 5.5,
     "espn_id": "401915732"
@@ -229299,31 +229299,31 @@
      [
       [
        "1",
-       3.3
+       3.2
       ],
       [
        "X",
-       3.95
+       3.9
       ],
       [
        "2",
-       2.05
+       2.1
       ],
       [
-       "+2.5",
-       1.556
+       "+3.5",
+       2.35
       ],
       [
-       "-2.5",
-       2.4
+       "-3.5",
+       1.588
       ],
       [
        "Casa +0.5",
-       1.769
+       1.714
       ],
       [
        "Fora -0.5",
-       1.952
+       2.0
       ]
      ]
     ],
@@ -229332,15 +229332,15 @@
      [
       [
        "1",
-       3.3
+       3.2
       ],
       [
        "X",
-       3.95
+       3.9
       ],
       [
        "2",
-       2.05
+       2.1
       ]
      ]
     ],
@@ -229374,19 +229374,19 @@
       ],
       [
        "+2.5",
-       1.56
+       2.04
       ],
       [
        "-2.5",
-       2.4
+       1.83
       ],
       [
        "+3.5",
-       3.7
+       2.35
       ],
       [
        "-3.5",
-       1.32
+       1.59
       ]
      ]
     ],
@@ -229416,11 +229416,11 @@
       ],
       [
        "Fav. -0.5",
-       1.95
+       2.0
       ],
       [
        "Az. +0.5",
-       1.77
+       1.71
       ],
       [
        "Az. +1",
@@ -229526,15 +229526,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 3.3,
-    "odd_empate": 3.95,
-    "odd_fora": 2.05,
-    "linha_gols": 2.5,
-    "odd_over": 1.556,
-    "odd_under": 2.4,
+    "odd_casa": 3.2,
+    "odd_empate": 3.9,
+    "odd_fora": 2.1,
+    "linha_gols": 3.5,
+    "odd_over": 2.35,
+    "odd_under": 1.588,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.769,
-    "odd_hcp_fora": 1.952,
+    "odd_hcp_casa": 1.714,
+    "odd_hcp_fora": 2,
     "abre_casa": 3.15,
     "abre_fora": 2.1,
     "espn_id": "401915794"
@@ -232392,7 +232392,7 @@
       ],
       [
        "X",
-       3.6
+       3.65
       ],
       [
        "2",
@@ -232404,11 +232404,11 @@
       ],
       [
        "-2.5",
-       2.0
+       2.05
       ],
       [
        "Casa +0.5",
-       1.69
+       1.714
       ],
       [
        "Fora -0.5",
@@ -232425,7 +232425,7 @@
       ],
       [
        "X",
-       3.6
+       3.65
       ],
       [
        "2",
@@ -232467,7 +232467,7 @@
       ],
       [
        "-2.5",
-       2.0
+       2.05
       ],
       [
        "+3.5",
@@ -232509,7 +232509,7 @@
       ],
       [
        "Az. +0.5",
-       1.69
+       1.71
       ],
       [
        "Az. +1",
@@ -232616,13 +232616,13 @@
    ],
    "real": {
     "odd_casa": 3.2,
-    "odd_empate": 3.6,
+    "odd_empate": 3.65,
     "odd_fora": 2.1,
     "linha_gols": 2.5,
     "odd_over": 1.714,
-    "odd_under": 2,
+    "odd_under": 2.05,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.69,
+    "odd_hcp_casa": 1.714,
     "odd_hcp_fora": 2,
     "abre_casa": 3.15,
     "abre_fora": 2.05,
@@ -1968893,7 +1968893,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 9.39,
    "estudo": true,
@@ -1968915,7 +1968915,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 9.39,
    "estudo": true,
@@ -1968959,7 +1968959,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 9.39,
    "estudo": true,
@@ -1969069,7 +1969069,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 9.39,
    "estudo": true,
@@ -1969333,7 +1969333,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 13.39,
    "estudo": true,
@@ -1969355,7 +1969355,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 13.39,
    "estudo": true,
@@ -1969399,7 +1969399,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 13.39,
    "estudo": true,
@@ -1969443,7 +1969443,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 13.39,
    "estudo": true,
@@ -1969575,7 +1969575,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 12.12,
    "estudo": true,
@@ -1969597,7 +1969597,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 12.12,
    "estudo": true,
@@ -1969685,7 +1969685,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 12.12,
    "estudo": true,
@@ -1969773,7 +1969773,7 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 6.0,
    "stake": 10.28,
    "estudo": true,
@@ -1969795,7 +1969795,7 @@
    "market": "Resultado",
    "sel": "KuPS Kuopio vence",
    "prob": 0.2413,
-   "odd": 4.0,
+   "odd": 4.2,
    "odd_inicial": 4.0,
    "stake": 10.28,
    "estudo": true,
@@ -1970169,7 +1970169,7 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 6.0,
    "stake": 26.07,
    "estudo": true,
@@ -1970499,7 +1970499,7 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 6.0,
    "stake": 13.06,
    "estudo": true,
@@ -1970521,7 +1970521,7 @@
    "market": "Resultado",
    "sel": "KuPS Kuopio vence",
    "prob": 0.2413,
-   "odd": 4.0,
+   "odd": 4.2,
    "odd_inicial": 4.0,
    "stake": 13.06,
    "estudo": true,
@@ -1970565,7 +1970565,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 13.06,
    "estudo": true,
@@ -1970895,7 +1970895,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 11.12,
    "estudo": true,
@@ -1971049,7 +1971049,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 2.84,
    "estudo": true,
@@ -1971071,7 +1971071,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 2.84,
    "estudo": true,
@@ -1971225,7 +1971225,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 2.84,
    "estudo": true,
@@ -1971423,7 +1971423,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 12.75,
    "estudo": true,
@@ -1971445,7 +1971445,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 12.75,
    "estudo": true,
@@ -1971555,7 +1971555,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 12.75,
    "estudo": true,
@@ -1984708,7 +1984708,7 @@
    "market": "Handicap asiático",
    "sel": "KuPS Kuopio +0.5",
    "prob": 0.4863,
-   "odd": 1.91,
+   "odd": 1.95,
    "odd_inicial": 1.91,
    "stake": 15.11,
    "estudo": true,
@@ -1985513,7 +1985513,7 @@
    "market": "Handicap asiático",
    "sel": "Iberia 1999 +1.5",
    "prob": 0.6166,
-   "odd": 1.74,
+   "odd": 1.83,
    "odd_inicial": 1.54,
    "stake": 21.94,
    "estudo": true,
@@ -1985582,7 +1985582,7 @@
    "market": "Handicap asiático",
    "sel": "Jablonec +1.5",
    "prob": 0.5898,
-   "odd": 1.71,
+   "odd": 1.74,
    "odd_inicial": 1.67,
    "stake": 21.94,
    "estudo": true,
@@ -1985697,7 +1985697,7 @@
    "market": "Handicap asiático",
    "sel": "Riga FC +1.5",
    "prob": 0.6478,
-   "odd": 1.65,
+   "odd": 1.62,
    "odd_inicial": 1.51,
    "stake": 21.94,
    "estudo": true,
@@ -2003324,7 +2003324,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2119,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 4.6,
    "stake": 8.16,
    "estudo": true,
@@ -2003346,7 +2003346,7 @@
    "market": "Resultado",
    "sel": "KuPS Kuopio vence",
    "prob": 0.2413,
-   "odd": 4.0,
+   "odd": 4.2,
    "odd_inicial": 4.0,
    "stake": 8.16,
    "estudo": true,
@@ -2003503,7 +2003503,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.22,
-   "odd": 4.7,
+   "odd": 4.6,
    "odd_inicial": 4.3,
    "stake": 8.16,
    "estudo": true,
@@ -2004615,7 +2004615,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 0.0,
    "estudo": false,
@@ -2004955,7 +2004955,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 10,
    "estudo": true,
@@ -2004977,7 +2004977,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 10,
    "estudo": true,
@@ -2005021,7 +2005021,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 10,
    "estudo": true,
@@ -2005131,7 +2005131,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 10,
    "estudo": true,
@@ -2005351,7 +2005351,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 192.63,
    "estudo": true,
@@ -2005373,7 +2005373,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 192.63,
    "estudo": true,
@@ -2005417,7 +2005417,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 192.63,
    "estudo": true,
@@ -2005527,7 +2005527,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 0.0,
    "estudo": true,
@@ -2007389,7 +2007389,7 @@
    "market": "Handicap asiático",
    "sel": "Iberia 1999 +1.5",
    "prob": 0.6166,
-   "odd": 1.74,
+   "odd": 1.83,
    "odd_inicial": 1.54,
    "stake": 23.16,
    "estudo": true,
@@ -2007412,7 +2007412,7 @@
    "market": "Handicap asiático",
    "sel": "Jablonec +1.5",
    "prob": 0.5898,
-   "odd": 1.71,
+   "odd": 1.74,
    "odd_inicial": 1.67,
    "stake": 23.16,
    "estudo": true,
@@ -2007986,7 +2007986,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 13.51,
    "estudo": true,
@@ -2008008,7 +2008008,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 13.51,
    "estudo": true,
@@ -2008647,7 +2008647,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2119,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 4.6,
    "stake": 24.0,
    "estudo": true,
@@ -2008669,7 +2008669,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2449,
-   "odd": 3.75,
+   "odd": 3.8,
    "odd_inicial": 3.8,
    "stake": 24.0,
    "estudo": true,
@@ -2008823,7 +2008823,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.22,
-   "odd": 4.7,
+   "odd": 4.6,
    "odd_inicial": 4.3,
    "stake": 24.0,
    "estudo": true,
@@ -2011459,7 +2011459,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 10.26,
    "estudo": true,
@@ -2011480,7 +2011480,7 @@
    "market": "Vencedor",
    "sel": "Red Star Belgrade vence",
    "prob": 0.634,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 10.26,
    "estudo": true,
@@ -2011501,7 +2011501,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 10.26,
    "estudo": true,
@@ -2011522,7 +2011522,7 @@
    "market": "Vencedor",
    "sel": "CSKA Sofia vence",
    "prob": 0.51,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 10.26,
    "estudo": true,
@@ -2011585,7 +2011585,7 @@
    "market": "Resultado",
    "sel": "Trabzonspor vence",
    "prob": 0.6501,
-   "odd": 1.41,
+   "odd": 1.4,
    "odd_inicial": 1.48,
    "stake": 10.26,
    "estudo": true,
@@ -2011669,7 +2011669,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 10.26,
    "estudo": true,
@@ -2011690,7 +2011690,7 @@
    "market": "Vencedor",
    "sel": "Atalanta vence",
    "prob": 0.595,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 10.26,
    "estudo": true,
@@ -2012454,7 +2012454,7 @@
    "market": "Vencedor",
    "sel": "Red Star Belgrade vence",
    "prob": 0.634,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 14.07,
    "estudo": true,
@@ -2012496,7 +2012496,7 @@
    "market": "Vencedor",
    "sel": "CSKA Sofia vence",
    "prob": 0.51,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 14.07,
    "estudo": true,
@@ -2012790,7 +2012790,7 @@
    "market": "Vencedor",
    "sel": "Atalanta vence",
    "prob": 0.595,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 14.07,
    "estudo": true,
@@ -2013342,7 +2013342,7 @@
    "market": "Handicap asiático",
    "sel": "Trabzonspor -1.5",
    "prob": 0.4102,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 2.1,
    "stake": 10.07,
    "estudo": true,
@@ -2014558,7 +2014558,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 16.86,
    "estudo": true,
@@ -2014580,7 +2014580,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 16.86,
    "estudo": true,
@@ -2014624,7 +2014624,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 16.86,
    "estudo": true,
@@ -2015944,7 +2015944,7 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 6.0,
    "stake": 16.33,
    "estudo": true,
@@ -2016100,7 +2016100,7 @@
    "market": "Handicap asiático",
    "sel": "Iberia 1999 +1.5",
    "prob": 0.6166,
-   "odd": 1.74,
+   "odd": 1.83,
    "odd_inicial": 1.54,
    "stake": 22.74,
    "estudo": true,
@@ -2016123,7 +2016123,7 @@
    "market": "Handicap asiático",
    "sel": "Jablonec +1.5",
    "prob": 0.5898,
-   "odd": 1.71,
+   "odd": 1.74,
    "odd_inicial": 1.67,
    "stake": 22.74,
    "estudo": true,
@@ -2016237,7 +2016237,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 17.4,
    "estudo": true,
@@ -2016259,7 +2016259,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 17.4,
    "estudo": true,
@@ -2016303,7 +2016303,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 17.4,
    "estudo": true,
@@ -2017027,7 +2017027,7 @@
    "market": "Resultado",
    "sel": "Red Star Belgrade vence",
    "prob": 0.6315,
-   "odd": 1.39,
+   "odd": 1.34,
    "odd_inicial": 1.5,
    "stake": 14.31,
    "estudo": true,
@@ -2017049,7 +2017049,7 @@
    "market": "Resultado",
    "sel": "CSKA Sofia vence",
    "prob": 0.5137,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 14.31,
    "estudo": true,
@@ -2017115,7 +2017115,7 @@
    "market": "Resultado",
    "sel": "Atalanta vence",
    "prob": 0.5961,
-   "odd": 1.46,
+   "odd": 1.48,
    "odd_inicial": 1.61,
    "stake": 14.31,
    "estudo": true,
@@ -2018149,7 +2018149,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 9.39,
    "estudo": true,
@@ -2018193,7 +2018193,7 @@
    "market": "Resultado",
    "sel": "Mjällby AIF vence",
    "prob": 0.3784,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.55,
    "stake": 9.39,
    "estudo": true,
@@ -2018259,11 +2018259,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 9.39,
    "estudo": true,
-   "z": -0.84,
+   "z": 1.52,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2018281,7 +2018281,7 @@
    "market": "Resultado",
    "sel": "Ajax Amsterdam vence",
    "prob": 0.4654,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.05,
    "stake": 9.39,
    "estudo": true,
@@ -2018325,11 +2018325,11 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 9.39,
    "estudo": true,
-   "z": 1.52,
+   "z": -0.84,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2018347,7 +2018347,7 @@
    "market": "Resultado",
    "sel": "KAA Gent vence",
    "prob": 0.4902,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 1.95,
    "stake": 9.39,
    "estudo": true,
@@ -2018457,11 +2018457,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 17.58,
    "estudo": true,
-   "z": -0.11,
+   "z": null,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2018545,11 +2018545,11 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 13.39,
    "estudo": true,
-   "z": 1.52,
+   "z": -1.82,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2018699,11 +2018699,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 12.12,
    "estudo": true,
-   "z": -0.84,
+   "z": 1.23,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2018743,11 +2018743,11 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 12.12,
    "estudo": true,
-   "z": 1.23,
+   "z": -0.84,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2018875,7 +2018875,7 @@
    "market": "Resultado",
    "sel": "AGF vence",
    "prob": 0.257,
-   "odd": 3.1,
+   "odd": 3.15,
    "odd_inicial": 3.8,
    "stake": 10.28,
    "estudo": true,
@@ -2018919,11 +2018919,11 @@
    "market": "Resultado",
    "sel": "Pafos vence",
    "prob": 0.3548,
-   "odd": 3.0,
+   "odd": 2.9,
    "odd_inicial": 2.8,
    "stake": 10.28,
    "estudo": true,
-   "z": 0.71,
+   "z": 0.57,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2018985,7 +2018985,7 @@
    "market": "Resultado",
    "sel": "Sint-Truidense vence",
    "prob": 0.2823,
-   "odd": 3.45,
+   "odd": 3.35,
    "odd_inicial": 3.45,
    "stake": 10.28,
    "estudo": true,
@@ -2019029,7 +2019029,7 @@
    "market": "Resultado",
    "sel": "FC Thun vence",
    "prob": 0.2658,
-   "odd": 3.3,
+   "odd": 3.2,
    "odd_inicial": 3.6,
    "stake": 10.28,
    "estudo": true,
@@ -2019139,7 +2019139,7 @@
    "market": "Resultado",
    "sel": "AGF vence",
    "prob": 0.257,
-   "odd": 3.1,
+   "odd": 3.15,
    "odd_inicial": 3.8,
    "stake": 13.72,
    "estudo": true,
@@ -2019161,11 +2019161,11 @@
    "market": "Resultado",
    "sel": "Pafos vence",
    "prob": 0.3548,
-   "odd": 3.0,
+   "odd": 2.9,
    "odd_inicial": 2.8,
    "stake": 13.72,
    "estudo": true,
-   "z": 1.38,
+   "z": 0.57,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2019227,7 +2019227,7 @@
    "market": "Resultado",
    "sel": "Sint-Truidense vence",
    "prob": 0.2823,
-   "odd": 3.45,
+   "odd": 3.35,
    "odd_inicial": 3.45,
    "stake": 13.72,
    "estudo": true,
@@ -2019249,7 +2019249,7 @@
    "market": "Resultado",
    "sel": "FC Thun vence",
    "prob": 0.2658,
-   "odd": 3.3,
+   "odd": 3.2,
    "odd_inicial": 3.6,
    "stake": 13.72,
    "estudo": true,
@@ -2019359,7 +2019359,7 @@
    "market": "Resultado",
    "sel": "Borac Banja Luka vence",
    "prob": 0.1411,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 26.07,
    "estudo": true,
@@ -2019447,7 +2019447,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2668,
-   "odd": 3.4,
+   "odd": 3.45,
    "odd_inicial": 3.4,
    "stake": 19.09,
    "estudo": true,
@@ -2019535,7 +2019535,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2668,
-   "odd": 3.4,
+   "odd": 3.45,
    "odd_inicial": 3.4,
    "stake": 18.2,
    "estudo": true,
@@ -2019667,7 +2019667,7 @@
    "market": "Resultado",
    "sel": "AGF vence",
    "prob": 0.257,
-   "odd": 3.1,
+   "odd": 3.15,
    "odd_inicial": 3.8,
    "stake": 13.06,
    "estudo": true,
@@ -2019711,7 +2019711,7 @@
    "market": "Resultado",
    "sel": "Mjällby AIF vence",
    "prob": 0.3784,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.55,
    "stake": 13.06,
    "estudo": true,
@@ -2019777,11 +2019777,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 13.06,
    "estudo": true,
-   "z": 0.47,
+   "z": 1.15,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2019799,7 +2019799,7 @@
    "market": "Resultado",
    "sel": "Sint-Truidense vence",
    "prob": 0.2823,
-   "odd": 3.45,
+   "odd": 3.35,
    "odd_inicial": 3.45,
    "stake": 13.06,
    "estudo": true,
@@ -2019843,11 +2019843,11 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 13.06,
    "estudo": true,
-   "z": 1.15,
+   "z": 0.47,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2019865,7 +2019865,7 @@
    "market": "Resultado",
    "sel": "FC Thun vence",
    "prob": 0.2658,
-   "odd": 3.3,
+   "odd": 3.2,
    "odd_inicial": 3.6,
    "stake": 13.06,
    "estudo": true,
@@ -2020041,7 +2020041,7 @@
    "market": "Resultado",
    "sel": "Mjällby AIF vence",
    "prob": 0.3784,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.55,
    "stake": 11.12,
    "estudo": true,
@@ -2020107,11 +2020107,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 11.12,
    "estudo": true,
-   "z": 0.47,
+   "z": 1.15,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2020151,11 +2020151,11 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 11.12,
    "estudo": true,
-   "z": 1.15,
+   "z": 0.47,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2020327,7 +2020327,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 2.84,
    "estudo": true,
@@ -2020371,11 +2020371,11 @@
    "market": "Resultado",
    "sel": "Pafos vence",
    "prob": 0.3548,
-   "odd": 3.0,
+   "odd": 2.9,
    "odd_inicial": 2.8,
    "stake": 2.84,
    "estudo": true,
-   "z": 0.39,
+   "z": -1.47,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2020437,7 +2020437,7 @@
    "market": "Resultado",
    "sel": "Borac Banja Luka vence",
    "prob": 0.1411,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 2.84,
    "estudo": true,
@@ -2020459,7 +2020459,7 @@
    "market": "Resultado",
    "sel": "Ajax Amsterdam vence",
    "prob": 0.4654,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.05,
    "stake": 2.84,
    "estudo": true,
@@ -2020525,7 +2020525,7 @@
    "market": "Resultado",
    "sel": "KAA Gent vence",
    "prob": 0.4902,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 1.95,
    "stake": 2.84,
    "estudo": true,
@@ -2020613,7 +2020613,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 12.75,
    "estudo": true,
@@ -2020635,7 +2020635,7 @@
    "market": "Resultado",
    "sel": "Ajax Amsterdam vence",
    "prob": 0.4654,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.05,
    "stake": 12.75,
    "estudo": true,
@@ -2020657,7 +2020657,7 @@
    "market": "Resultado",
    "sel": "KAA Gent vence",
    "prob": 0.4902,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 1.95,
    "stake": 12.75,
    "estudo": true,
@@ -2020789,11 +2020789,11 @@
    "market": "Resultado",
    "sel": "Pafos vence",
    "prob": 0.3548,
-   "odd": 3.0,
+   "odd": 2.9,
    "odd_inicial": 2.8,
    "stake": 8.08,
    "estudo": true,
-   "z": 0.39,
+   "z": -0.85,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2020855,7 +2020855,7 @@
    "market": "Resultado",
    "sel": "Borac Banja Luka vence",
    "prob": 0.1411,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 8.08,
    "estudo": true,
@@ -2023545,7 +2023545,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4815,
-   "odd": 1.57,
+   "odd": 1.61,
    "odd_inicial": 1.65,
    "stake": 15.5,
    "estudo": true,
@@ -2023660,7 +2023660,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5654,
-   "odd": 1.56,
+   "odd": 1.57,
    "odd_inicial": 1.71,
    "stake": 15.5,
    "estudo": true,
@@ -2023682,15 +2023682,15 @@
    },
    "market": "Total de gols",
    "sel": "Mais de 2.5",
-   "prob": 0.4716,
-   "odd": 2.04,
+   "prob": 0.5064,
+   "odd": 1.59,
    "odd_inicial": 2.04,
    "stake": 15.5,
    "estudo": true,
-   "z": 0.02,
+   "z": -0.58,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "luffy|espn-401915488",
@@ -2023751,15 +2023751,15 @@
    },
    "market": "Total de gols",
    "sel": "Mais de 2.5",
-   "prob": 0.5305,
-   "odd": 1.56,
+   "prob": 0.4716,
+   "odd": 2.04,
    "odd_inicial": 1.71,
    "stake": 15.5,
    "estudo": true,
-   "z": -0.58,
+   "z": 0.02,
    "grade": null,
    "pts": null,
-   "fonte": "DraftKings"
+   "fonte": "calibrada"
   },
   {
    "id": "luffy|espn-401915493",
@@ -2023936,7 +2023936,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5185,
-   "odd": 2.35,
+   "odd": 2.3,
    "odd_inicial": 2.25,
    "stake": 7.88,
    "estudo": true,
@@ -2024051,7 +2024051,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4346,
-   "odd": 2.4,
+   "odd": 2.35,
    "odd_inicial": 2.22,
    "stake": 7.88,
    "estudo": true,
@@ -2024073,15 +2024073,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 2.5",
-   "prob": 0.5284,
-   "odd": 1.83,
+   "prob": 0.4936,
+   "odd": 2.35,
    "odd_inicial": 1.83,
    "stake": 7.88,
    "estudo": true,
-   "z": 0.64,
+   "z": -0.46,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "zoro|espn-401915488",
@@ -2024142,15 +2024142,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 2.5",
-   "prob": 0.4695,
-   "odd": 2.4,
+   "prob": 0.5284,
+   "odd": 1.83,
    "odd_inicial": 2.1,
    "stake": 7.88,
    "estudo": true,
-   "z": -0.46,
+   "z": 0.64,
    "grade": null,
    "pts": null,
-   "fonte": "DraftKings"
+   "fonte": "calibrada"
   },
   {
    "id": "zoro|espn-401915493",
@@ -2025752,15 +2025752,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 3.5",
-   "prob": 0.7141,
-   "odd": 1.56,
+   "prob": 0.7435,
+   "odd": 1.32,
    "odd_inicial": 1.59,
    "stake": 11.39,
    "estudo": true,
-   "z": -1.67,
+   "z": 1.08,
    "grade": null,
    "pts": null,
-   "fonte": "DraftKings"
+   "fonte": "calibrada"
   },
   {
    "id": "nezuko|espn-401915488",
@@ -2025821,15 +2025821,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 3.5",
-   "prob": 0.7435,
-   "odd": 1.32,
+   "prob": 0.692,
+   "odd": 1.59,
    "odd_inicial": 1.32,
    "stake": 11.39,
    "estudo": true,
-   "z": 1.08,
+   "z": -1.67,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "nezuko|espn-401915493",
@@ -2026397,7 +2026397,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5185,
-   "odd": 2.35,
+   "odd": 2.3,
    "odd_inicial": 2.25,
    "stake": 30.47,
    "estudo": true,
@@ -2026512,7 +2026512,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5654,
-   "odd": 1.56,
+   "odd": 1.57,
    "odd_inicial": 1.71,
    "stake": 30.47,
    "estudo": true,
@@ -2026534,15 +2026534,15 @@
    },
    "market": "Total de gols",
    "sel": "Mais de 2.5",
-   "prob": 0.4716,
-   "odd": 2.04,
+   "prob": 0.5064,
+   "odd": 1.59,
    "odd_inicial": 2.04,
    "stake": 30.47,
    "estudo": true,
-   "z": 0.02,
+   "z": 0.65,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "nami|espn-401915488",
@@ -2026603,15 +2026603,15 @@
    },
    "market": "Total de gols",
    "sel": "Mais de 2.5",
-   "prob": 0.5305,
-   "odd": 1.56,
+   "prob": 0.4716,
+   "odd": 2.04,
    "odd_inicial": 1.71,
    "stake": 30.47,
    "estudo": true,
-   "z": 0.65,
+   "z": 0.02,
    "grade": null,
    "pts": null,
-   "fonte": "DraftKings"
+   "fonte": "calibrada"
   },
   {
    "id": "nami|espn-401915493",
@@ -2027316,15 +2027316,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 3.5",
-   "prob": 0.7141,
-   "odd": 1.56,
+   "prob": 0.7435,
+   "odd": 1.32,
    "odd_inicial": 1.59,
    "stake": 11.18,
    "estudo": true,
-   "z": -1.67,
+   "z": 1.08,
    "grade": null,
    "pts": null,
-   "fonte": "DraftKings"
+   "fonte": "calibrada"
   },
   {
    "id": "franky|espn-401915488",
@@ -2027385,15 +2027385,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 3.5",
-   "prob": 0.7435,
-   "odd": 1.32,
+   "prob": 0.692,
+   "odd": 1.59,
    "odd_inicial": 1.32,
    "stake": 11.18,
    "estudo": true,
-   "z": 1.08,
+   "z": -1.67,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "franky|espn-401915493",
@@ -2028811,15 +2028811,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 2.5",
-   "prob": 0.5284,
-   "odd": 1.83,
+   "prob": 0.4936,
+   "odd": 2.35,
    "odd_inicial": 1.83,
    "stake": 11.66,
    "estudo": true,
-   "z": 0.52,
+   "z": 0.61,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "sanji|espn-401915490",
@@ -2033166,7 +2033166,7 @@
    "market": "Handicap asiático",
    "sel": "AGF +0.5",
    "prob": 0.5112,
-   "odd": 1.65,
+   "odd": 1.67,
    "odd_inicial": 1.83,
    "stake": 15.11,
    "estudo": true,
@@ -2033212,7 +2033212,7 @@
    "market": "Handicap asiático",
    "sel": "Pafos +0.5",
    "prob": 0.6216,
-   "odd": 1.59,
+   "odd": 1.56,
    "odd_inicial": 1.51,
    "stake": 15.11,
    "estudo": true,
@@ -2033304,7 +2033304,7 @@
    "market": "Handicap asiático",
    "sel": "Sint-Truidense +0.5",
    "prob": 0.5346,
-   "odd": 1.8,
+   "odd": 1.74,
    "odd_inicial": 1.77,
    "stake": 15.11,
    "estudo": true,
@@ -2033373,7 +2033373,7 @@
    "market": "Handicap asiático",
    "sel": "FC Thun +0.5",
    "prob": 0.5098,
-   "odd": 1.77,
+   "odd": 1.71,
    "odd_inicial": 1.83,
    "stake": 15.11,
    "estudo": true,
@@ -2034063,7 +2034063,7 @@
    "market": "Handicap asiático",
    "sel": "Borac Banja Luka +1.5",
    "prob": 0.5799,
-   "odd": 1.62,
+   "odd": 1.57,
    "odd_inicial": 1.69,
    "stake": 21.94,
    "estudo": true,
@@ -2034132,7 +2034132,7 @@
    "market": "Handicap asiático",
    "sel": "AS Monaco +1.5",
    "prob": 0.6166,
-   "odd": 1.56,
+   "odd": 1.57,
    "odd_inicial": 1.61,
    "stake": 21.94,
    "estudo": true,
@@ -2050256,15 +2050256,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 3.5",
-   "prob": 0.7435,
-   "odd": 1.32,
+   "prob": 0.692,
+   "odd": 1.59,
    "odd_inicial": 1.32,
    "stake": 13.15,
    "estudo": true,
-   "z": 2.53,
+   "z": null,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "scooby|espn-401915493",
@@ -2051003,7 +2051003,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2119,
-   "odd": 4.4,
+   "odd": 4.5,
    "odd_inicial": 4.6,
    "stake": 8.16,
    "estudo": true,
@@ -2051393,7 +2051393,7 @@
    "market": "Handicap asiático",
    "sel": "AS Monaco +1.5",
    "prob": 0.6166,
-   "odd": 1.56,
+   "odd": 1.57,
    "odd_inicial": 1.61,
    "stake": 11.52,
    "estudo": true,
@@ -2051712,7 +2051712,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5654,
-   "odd": 1.56,
+   "odd": 1.57,
    "odd_inicial": 1.71,
    "stake": 0.0,
    "estudo": false,
@@ -2051734,15 +2051734,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 2.5",
-   "prob": 0.5284,
-   "odd": 1.83,
+   "prob": 0.4936,
+   "odd": 2.35,
    "odd_inicial": 1.83,
    "stake": 0.0,
    "estudo": false,
    "z": null,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "homer|espn-401915488",
@@ -2052190,7 +2052190,7 @@
    "market": "Handicap asiático",
    "sel": "KAA Gent -0.5",
    "prob": 0.4902,
-   "odd": 1.95,
+   "odd": 2.0,
    "odd_inicial": 1.87,
    "stake": 0.0,
    "estudo": false,
@@ -2052367,7 +2052367,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 10,
    "estudo": true,
@@ -2052411,7 +2052411,7 @@
    "market": "Resultado",
    "sel": "Mjällby AIF vence",
    "prob": 0.3784,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.55,
    "stake": 10,
    "estudo": true,
@@ -2052477,11 +2052477,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 10,
    "estudo": true,
-   "z": -0.84,
+   "z": 1.52,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2052499,7 +2052499,7 @@
    "market": "Resultado",
    "sel": "Ajax Amsterdam vence",
    "prob": 0.4654,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.05,
    "stake": 10,
    "estudo": true,
@@ -2052543,11 +2052543,11 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 10,
    "estudo": true,
-   "z": 1.52,
+   "z": -0.84,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2052565,7 +2052565,7 @@
    "market": "Resultado",
    "sel": "KAA Gent vence",
    "prob": 0.4902,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 1.95,
    "stake": 10,
    "estudo": true,
@@ -2052741,7 +2052741,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 0.0,
    "estudo": true,
@@ -2052785,7 +2052785,7 @@
    "market": "Resultado",
    "sel": "Mjällby AIF vence",
    "prob": 0.3784,
-   "odd": 2.4,
+   "odd": 2.45,
    "odd_inicial": 2.55,
    "stake": 0.0,
    "estudo": true,
@@ -2052851,11 +2052851,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 0.0,
    "estudo": true,
-   "z": -0.84,
+   "z": 1.52,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2052873,7 +2052873,7 @@
    "market": "Resultado",
    "sel": "Ajax Amsterdam vence",
    "prob": 0.4654,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.05,
    "stake": 0.0,
    "estudo": true,
@@ -2052917,11 +2052917,11 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 0.0,
    "estudo": true,
-   "z": 1.52,
+   "z": -0.84,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2052939,7 +2052939,7 @@
    "market": "Resultado",
    "sel": "KAA Gent vence",
    "prob": 0.4902,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 1.95,
    "stake": 0.0,
    "estudo": true,
@@ -2054168,11 +2054168,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 13.05,
    "estudo": true,
-   "z": 0.76,
+   "z": 1.01,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2054190,7 +2054190,7 @@
    "market": "Resultado",
    "sel": "Ajax Amsterdam vence",
    "prob": 0.4654,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.05,
    "stake": 13.05,
    "estudo": true,
@@ -2054394,7 +2054394,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 15.31,
    "estudo": true,
@@ -2054438,7 +2054438,7 @@
    "market": "Resultado",
    "sel": "Borac Banja Luka vence",
    "prob": 0.1411,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 15.31,
    "estudo": true,
@@ -2054460,7 +2054460,7 @@
    "market": "Resultado",
    "sel": "Sint-Truidense vence",
    "prob": 0.2823,
-   "odd": 3.45,
+   "odd": 3.35,
    "odd_inicial": 3.45,
    "stake": 15.31,
    "estudo": true,
@@ -2054504,7 +2054504,7 @@
    "market": "Resultado",
    "sel": "FC Thun vence",
    "prob": 0.2658,
-   "odd": 3.3,
+   "odd": 3.2,
    "odd_inicial": 3.6,
    "stake": 15.31,
    "estudo": true,
@@ -2054690,7 +2054690,7 @@
    "market": "Handicap asiático",
    "sel": "Borac Banja Luka +1.5",
    "prob": 0.5799,
-   "odd": 1.62,
+   "odd": 1.57,
    "odd_inicial": 1.69,
    "stake": 23.16,
    "estudo": true,
@@ -2054736,7 +2054736,7 @@
    "market": "Handicap asiático",
    "sel": "AS Monaco +1.5",
    "prob": 0.6166,
-   "odd": 1.56,
+   "odd": 1.57,
    "odd_inicial": 1.61,
    "stake": 23.16,
    "estudo": true,
@@ -2054805,7 +2054805,7 @@
    "market": "Handicap asiático",
    "sel": "Mjällby AIF -0.5",
    "prob": 0.3784,
-   "odd": 2.25,
+   "odd": 2.3,
    "odd_inicial": 2.4,
    "stake": 10.98,
    "estudo": true,
@@ -2054943,7 +2054943,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5185,
-   "odd": 2.35,
+   "odd": 2.3,
    "odd_inicial": 2.25,
    "stake": 12.95,
    "estudo": true,
@@ -2055011,15 +2055011,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 2.5",
-   "prob": 0.4695,
-   "odd": 2.4,
+   "prob": 0.5284,
+   "odd": 1.83,
    "odd_inicial": 2.1,
    "stake": 12.95,
    "estudo": true,
-   "z": -0.18,
+   "z": null,
    "grade": null,
    "pts": null,
-   "fonte": "DraftKings"
+   "fonte": "calibrada"
   },
   {
    "id": "kevin|espn-401915486",
@@ -2055122,11 +2055122,11 @@
    "market": "Resultado",
    "sel": "Heart of Midlothian vence",
    "prob": 0.6621,
-   "odd": 1.47,
+   "odd": 1.5,
    "odd_inicial": 1.44,
    "stake": 13.51,
    "estudo": true,
-   "z": -0.84,
+   "z": 0.61,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2055166,11 +2055166,11 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 13.51,
    "estudo": true,
-   "z": 0.61,
+   "z": -0.84,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2055258,7 +2055258,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5654,
-   "odd": 1.56,
+   "odd": 1.57,
    "odd_inicial": 1.71,
    "stake": 21.0,
    "estudo": true,
@@ -2055373,7 +2055373,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5185,
-   "odd": 2.35,
+   "odd": 2.3,
    "odd_inicial": 2.25,
    "stake": 16.8,
    "estudo": true,
@@ -2055464,15 +2055464,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 2.5",
-   "prob": 0.5284,
-   "odd": 1.83,
+   "prob": 0.4936,
+   "odd": 2.35,
    "odd_inicial": 1.83,
    "stake": 16.8,
    "estudo": true,
-   "z": 0.95,
+   "z": 0.61,
    "grade": null,
    "pts": null,
-   "fonte": "calibrada"
+   "fonte": "DraftKings"
   },
   {
    "id": "endou|espn-401915794",
@@ -2055487,15 +2055487,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 2.5",
-   "prob": 0.4695,
-   "odd": 2.4,
+   "prob": 0.5284,
+   "odd": 1.83,
    "odd_inicial": 2.1,
    "stake": 16.8,
    "estudo": true,
-   "z": 0.61,
+   "z": 0.95,
    "grade": null,
    "pts": null,
-   "fonte": "DraftKings"
+   "fonte": "calibrada"
   },
   {
    "id": "misaki|espn-401915489",
@@ -2055944,7 +2055944,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2542,
-   "odd": 3.65,
+   "odd": 3.6,
    "odd_inicial": 3.7,
    "stake": 24.0,
    "estudo": true,
@@ -2055988,7 +2055988,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2668,
-   "odd": 3.4,
+   "odd": 3.45,
    "odd_inicial": 3.4,
    "stake": 24.0,
    "estudo": true,
@@ -2056054,7 +2056054,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.1968,
-   "odd": 4.8,
+   "odd": 4.6,
    "odd_inicial": 4.9,
    "stake": 24.0,
    "estudo": true,
@@ -2056076,7 +2056076,7 @@
    "market": "Resultado",
    "sel": "Sint-Truidense vence",
    "prob": 0.2823,
-   "odd": 3.45,
+   "odd": 3.35,
    "odd_inicial": 3.45,
    "stake": 24.0,
    "estudo": true,
@@ -2056120,7 +2056120,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2119,
-   "odd": 4.4,
+   "odd": 4.5,
    "odd_inicial": 4.6,
    "stake": 24.0,
    "estudo": true,
@@ -2056142,7 +2056142,7 @@
    "market": "Resultado",
    "sel": "FC Thun vence",
    "prob": 0.2658,
-   "odd": 3.3,
+   "odd": 3.2,
    "odd_inicial": 3.6,
    "stake": 24.0,
    "estudo": true,
@@ -2056255,7 +2056255,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5185,
-   "odd": 2.35,
+   "odd": 2.3,
    "odd_inicial": 2.25,
    "stake": 10.09,
    "estudo": true,
@@ -2056323,15 +2056323,15 @@
    },
    "market": "Total de gols",
    "sel": "Menos de 2.5",
-   "prob": 0.4695,
-   "odd": 2.4,
+   "prob": 0.5284,
+   "odd": 1.83,
    "odd_inicial": 2.1,
    "stake": 10.09,
    "estudo": true,
-   "z": 0.71,
+   "z": null,
    "grade": null,
    "pts": null,
-   "fonte": "DraftKings"
+   "fonte": "calibrada"
   },
   {
    "id": "tsubasa|espn-401915493",
@@ -2058351,7 +2058351,7 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.49,
    "stake": 10.26,
    "estudo": true,
@@ -2059264,7 +2059264,7 @@
    "market": "Vencedor",
    "sel": "FC Twente vence",
    "prob": 0.49,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 14.07,
    "estudo": true,
@@ -2059348,7 +2059348,7 @@
    "market": "Vencedor",
    "sel": "Pafos vence",
    "prob": 0.342,
-   "odd": 3.0,
+   "odd": 2.9,
    "odd_inicial": 2.8,
    "stake": 14.07,
    "estudo": true,
@@ -2059474,7 +2059474,7 @@
    "market": "Vencedor",
    "sel": "Borac Banja Luka vence",
    "prob": 0.146,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 14.07,
    "estudo": true,
@@ -2059516,7 +2059516,7 @@
    "market": "Vencedor",
    "sel": "Ajax Amsterdam vence",
    "prob": 0.469,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.05,
    "stake": 14.07,
    "estudo": true,
@@ -2059642,7 +2059642,7 @@
    "market": "Vencedor",
    "sel": "KAA Gent vence",
    "prob": 0.488,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 1.95,
    "stake": 14.07,
    "estudo": true,
@@ -2060112,7 +2060112,7 @@
    "market": "Handicap asiático",
    "sel": "Heart of Midlothian -1.5",
    "prob": 0.4201,
-   "odd": 2.15,
+   "odd": 2.25,
    "odd_inicial": 2.05,
    "stake": 10.07,
    "estudo": true,
@@ -2060864,7 +2060864,7 @@
    "market": "Resultado",
    "sel": "Borac Banja Luka vence",
    "prob": 0.1411,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 37.0,
    "estudo": true,
@@ -2061163,7 +2061163,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 16.86,
    "estudo": true,
@@ -2061185,7 +2061185,7 @@
    "market": "Resultado",
    "sel": "KAA Gent vence",
    "prob": 0.4902,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 1.95,
    "stake": 16.86,
    "estudo": true,
@@ -2062550,7 +2062550,7 @@
    "market": "Handicap asiático",
    "sel": "Borac Banja Luka +1.5",
    "prob": 0.5799,
-   "odd": 1.62,
+   "odd": 1.57,
    "odd_inicial": 1.69,
    "stake": 22.74,
    "estudo": true,
@@ -2062596,7 +2062596,7 @@
    "market": "Handicap asiático",
    "sel": "AS Monaco +1.5",
    "prob": 0.6166,
-   "odd": 1.56,
+   "odd": 1.57,
    "odd_inicial": 1.61,
    "stake": 22.74,
    "estudo": true,
@@ -2062618,7 +2062618,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 1.95,
    "stake": 17.4,
    "estudo": true,
@@ -2062640,7 +2062640,7 @@
    "market": "Resultado",
    "sel": "KAA Gent vence",
    "prob": 0.4902,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 1.95,
    "stake": 17.4,
    "estudo": true,
@@ -2062799,7 +2062799,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2668,
-   "odd": 3.4,
+   "odd": 3.45,
    "odd_inicial": 3.4,
    "stake": 21.2,
    "estudo": true,
@@ -2063395,7 +2063395,7 @@
    "market": "Resultado",
    "sel": "AGF vence",
    "prob": 0.257,
-   "odd": 3.1,
+   "odd": 3.15,
    "odd_inicial": 3.8,
    "stake": 19.95,
    "estudo": true,
@@ -2063461,7 +2063461,7 @@
    "market": "Resultado",
    "sel": "Sint-Truidense vence",
    "prob": 0.2823,
-   "odd": 3.45,
+   "odd": 3.35,
    "odd_inicial": 3.45,
    "stake": 19.95,
    "estudo": true,
@@ -2063483,7 +2063483,7 @@
    "market": "Resultado",
    "sel": "FC Thun vence",
    "prob": 0.2658,
-   "odd": 3.3,
+   "odd": 3.2,
    "odd_inicial": 3.6,
    "stake": 19.95,
    "estudo": true,
@@ -2066107,7 +2066107,7 @@
    "market": "Resultado",
    "sel": "AGF vence",
    "prob": 0.257,
-   "odd": 3.1,
+   "odd": 3.15,
    "odd_inicial": 3.6,
    "stake": 13.05,
    "estudo": true,
@@ -2069753,7 +2069753,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 2.1,
    "stake": 13.86,
    "estudo": true,
@@ -2069867,7 +2069867,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 2.1,
    "stake": 22.29,
    "estudo": true,
@@ -2071501,7 +2071501,7 @@
    "market": "Resultado",
    "sel": "Brighton & Hove Albion vence",
    "prob": 0.6315,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.51,
    "stake": 14.31,
    "estudo": true,
@@ -2075980,7 +2075980,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4815,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 7.88,
    "estudo": true,
@@ -2079614,7 +2079614,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4815,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 11.66,
    "estudo": true,
@@ -2082935,7 +2082935,7 @@
    "market": "Handicap asiático",
    "sel": "Perth Glory FC +0.5",
    "prob": 0.5459,
-   "odd": 1.69,
+   "odd": 1.71,
    "odd_inicial": 1.69,
    "stake": 15.11,
    "estudo": true,
@@ -2095654,7 +2095654,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4815,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 6.68,
    "estudo": true,
@@ -2096544,7 +2096544,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.251,
-   "odd": 3.6,
+   "odd": 3.65,
    "odd_inicial": 3.6,
    "stake": 20.0,
    "estudo": false,
@@ -2098749,7 +2098749,7 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 7.5,
    "stake": 15.31,
    "estudo": true,
@@ -2098925,7 +2098925,7 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 7.5,
    "stake": 25.12,
    "estudo": true,
@@ -2099057,7 +2099057,7 @@
    "market": "Resultado",
    "sel": "FC Twente vence",
    "prob": 0.4888,
-   "odd": 2.25,
+   "odd": 2.2,
    "odd_inicial": 2.25,
    "stake": 25.12,
    "estudo": true,
@@ -2099102,7 +2099102,7 @@
    "market": "Handicap asiático",
    "sel": "Riga FC +1.5",
    "prob": 0.6478,
-   "odd": 1.65,
+   "odd": 1.62,
    "odd_inicial": 1.62,
    "stake": 23.16,
    "estudo": true,
@@ -2099309,7 +2099309,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4346,
-   "odd": 2.4,
+   "odd": 2.35,
    "odd_inicial": 2.4,
    "stake": 12.95,
    "estudo": true,
@@ -2099674,7 +2099674,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4815,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 16.8,
    "estudo": true,
@@ -2099944,7 +2099944,7 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 7.5,
    "stake": 13.86,
    "estudo": true,
@@ -2100142,11 +2100142,11 @@
    "market": "Resultado",
    "sel": "Pafos vence",
    "prob": 0.3548,
-   "odd": 3.0,
+   "odd": 2.9,
    "odd_inicial": 3.0,
    "stake": 13.86,
    "estudo": true,
-   "z": 1.29,
+   "z": -0.85,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2100186,7 +2100186,7 @@
    "market": "Resultado",
    "sel": "KAA Gent vence",
    "prob": 0.4902,
-   "odd": 2.05,
+   "odd": 2.1,
    "odd_inicial": 2.05,
    "stake": 13.86,
    "estudo": true,
@@ -2100495,7 +2100495,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4815,
-   "odd": 2.0,
+   "odd": 2.05,
    "odd_inicial": 2.0,
    "stake": 10.09,
    "estudo": true,
@@ -2100586,7 +2100586,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2119,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 22.51,
    "estudo": true,
@@ -2105611,7 +2105611,7 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 7.5,
    "stake": 37.0,
    "estudo": true,
@@ -2105655,7 +2105655,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2119,
-   "odd": 5.0,
+   "odd": 5.25,
    "odd_inicial": 5.0,
    "stake": 19.24,
    "estudo": true,
@@ -2106903,7 +2106903,7 @@
    "market": "Handicap asiático",
    "sel": "Riga FC +1.5",
    "prob": 0.6478,
-   "odd": 1.65,
+   "odd": 1.62,
    "odd_inicial": 1.62,
    "stake": 22.74,
    "estudo": true,
@@ -2107409,7 +2107409,7 @@
    "market": "Resultado",
    "sel": "Pafos vence",
    "prob": 0.3548,
-   "odd": 3.0,
+   "odd": 2.9,
    "odd_inicial": 3.0,
    "stake": 19.95,
    "estudo": true,
@@ -2107995,7 +2107995,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.22,
-   "odd": 4.7,
+   "odd": 4.6,
    "odd_inicial": 4.7,
    "stake": 22.51,
    "estudo": true,
@@ -2108039,14 +2108039,15 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 8.0,
    "stake": 26.33,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_17|espn-401915799",
@@ -2108061,14 +2108062,15 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 8.0,
    "stake": 35.5,
    "estudo": true,
    "z": -0.41,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_15|espn-401915799",
@@ -2108083,14 +2108085,15 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 8.0,
    "stake": 31.96,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_valor_17|espn-401915799",
@@ -2108105,14 +2108108,15 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 8.0,
    "stake": 31.78,
    "estudo": true,
    "z": -0.41,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
   },
   {
    "id": "cons_5_1_segura_13|espn-401915799",
@@ -2108127,14 +2108131,127 @@
    "market": "Resultado",
    "sel": "Iberia 1999 vence",
    "prob": 0.1565,
-   "odd": 8.0,
+   "odd": 8.5,
    "odd_inicial": 8.0,
    "stake": 24.12,
    "estudo": true,
    "z": null,
    "grade": null,
    "pts": null,
-   "apoio": 1
+   "apoio": 1,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "kurama|espn-401915799",
+   "bettor": "kurama",
+   "game": "espn-401915799",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Red Star Belgrade vence",
+   "prob": 0.6315,
+   "odd": 1.34,
+   "odd_inicial": 1.34,
+   "stake": 13.05,
+   "estudo": true,
+   "z": 0.76,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "dumbledore|espn-401915630",
+   "bettor": "dumbledore",
+   "game": "espn-401915630",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.4936,
+   "odd": 2.35,
+   "odd_inicial": 2.35,
+   "stake": 12.95,
+   "estudo": true,
+   "z": -0.18,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "hyuga|espn-401915735",
+   "bettor": "hyuga",
+   "game": "espn-401915735",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T17:45:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "KuPS Kuopio vence",
+   "prob": 0.2413,
+   "odd": 4.2,
+   "odd_inicial": 4.2,
+   "stake": 13.86,
+   "estudo": true,
+   "z": 1.29,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "tsubasa|espn-401915630",
+   "bettor": "tsubasa",
+   "game": "espn-401915630",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.4936,
+   "odd": 2.35,
+   "odd_inicial": 2.35,
+   "stake": 10.09,
+   "estudo": true,
+   "z": 0.71,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "bachira|espn-401915794",
+   "bettor": "bachira",
+   "game": "espn-401915794",
+   "day": "2026-12-10",
+   "kickoff": "2026-12-10T20:00:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "KAA Gent vence",
+   "prob": 0.4902,
+   "odd": 2.1,
+   "odd_inicial": 2.1,
+   "stake": 22.29,
+   "estudo": true,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
   }
  ],
  "days": [

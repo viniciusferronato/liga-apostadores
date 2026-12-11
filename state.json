@@ -234229,7 +234229,7 @@
      [
       [
        "1",
-       2.0
+       1.952
       ],
       [
        "X",
@@ -234237,15 +234237,15 @@
       ],
       [
        "2",
-       3.65
+       3.8
       ],
       [
        "+2.5",
-       1.87
+       1.833
       ],
       [
        "-2.5",
-       1.87
+       1.909
       ],
       [
        "Casa -0.5",
@@ -234253,7 +234253,7 @@
       ],
       [
        "Fora +0.5",
-       1.769
+       1.8
       ]
      ]
     ],
@@ -234262,7 +234262,7 @@
      [
       [
        "1",
-       2.0
+       1.95
       ],
       [
        "X",
@@ -234270,7 +234270,7 @@
       ],
       [
        "2",
-       3.65
+       3.8
       ]
      ]
     ],
@@ -234304,11 +234304,11 @@
       ],
       [
        "+2.5",
-       1.87
+       1.83
       ],
       [
        "-2.5",
-       1.87
+       1.91
       ],
       [
        "+3.5",
@@ -234350,7 +234350,7 @@
       ],
       [
        "Az. +0.5",
-       1.77
+       1.8
       ],
       [
        "Az. +1",
@@ -234456,15 +234456,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 2,
+    "odd_casa": 1.952,
     "odd_empate": 3.5,
-    "odd_fora": 3.65,
+    "odd_fora": 3.8,
     "linha_gols": 2.5,
-    "odd_over": 1.87,
-    "odd_under": 1.87,
+    "odd_over": 1.833,
+    "odd_under": 1.909,
     "handicap_casa": -0.5,
     "odd_hcp_casa": 1.909,
-    "odd_hcp_fora": 1.769,
+    "odd_hcp_fora": 1.8,
     "abre_casa": 1.952,
     "abre_fora": 3.7,
     "espn_id": "401885025"
@@ -234516,7 +234516,7 @@
      [
       [
        "1",
-       3.55
+       3.65
       ],
       [
        "X",
@@ -234549,7 +234549,7 @@
      [
       [
        "1",
-       3.55
+       3.65
       ],
       [
        "X",
@@ -234743,7 +234743,7 @@
     ]
    ],
    "real": {
-    "odd_casa": 3.55,
+    "odd_casa": 3.65,
     "odd_empate": 3.85,
     "odd_fora": 1.909,
     "linha_gols": 2.5,
@@ -234807,11 +234807,11 @@
       ],
       [
        "X",
-       3.75
+       3.8
       ],
       [
        "2",
-       3.8
+       3.65
       ],
       [
        "+2.5",
@@ -234823,11 +234823,11 @@
       ],
       [
        "Casa -0.5",
-       1.833
+       1.87
       ],
       [
        "Fora +0.5",
-       1.87
+       1.833
       ]
      ]
     ],
@@ -234840,11 +234840,11 @@
       ],
       [
        "X",
-       3.75
+       3.8
       ],
       [
        "2",
-       3.8
+       3.65
       ]
      ]
     ],
@@ -234920,11 +234920,11 @@
       ],
       [
        "Fav. -0.5",
-       1.83
+       1.87
       ],
       [
        "Az. +0.5",
-       1.87
+       1.83
       ],
       [
        "Az. +1",
@@ -235031,14 +235031,14 @@
    ],
    "real": {
     "odd_casa": 1.909,
-    "odd_empate": 3.75,
-    "odd_fora": 3.8,
+    "odd_empate": 3.8,
+    "odd_fora": 3.65,
     "linha_gols": 2.5,
     "odd_over": 1.667,
     "odd_under": 2.15,
     "handicap_casa": -0.5,
-    "odd_hcp_casa": 1.833,
-    "odd_hcp_fora": 1.87,
+    "odd_hcp_casa": 1.87,
+    "odd_hcp_fora": 1.833,
     "abre_casa": 1.714,
     "abre_fora": 4.3,
     "espn_id": "401883094"
@@ -235114,7 +235114,7 @@
       ],
       [
        "Fora +0.5",
-       1.625
+       1.645
       ]
      ]
     ],
@@ -235211,7 +235211,7 @@
       ],
       [
        "Az. +0.5",
-       1.62
+       1.65
       ],
       [
        "Az. +1",
@@ -235325,7 +235325,7 @@
     "odd_under": 2.1,
     "handicap_casa": -0.5,
     "odd_hcp_casa": 2.15,
-    "odd_hcp_fora": 1.625,
+    "odd_hcp_fora": 1.645,
     "abre_casa": 2.15,
     "abre_fora": 2.85,
     "espn_id": "401884704",
@@ -235416,11 +235416,11 @@
       ],
       [
        "+3.5",
-       2.35
+       2.4
       ],
       [
        "-3.5",
-       1.571
+       1.556
       ],
       [
        "Casa +0.5",
@@ -235487,11 +235487,11 @@
       ],
       [
        "+3.5",
-       2.35
+       2.4
       ],
       [
        "-3.5",
-       1.57
+       1.56
       ]
      ]
     ],
@@ -235635,8 +235635,8 @@
     "odd_empate": 3.55,
     "odd_fora": 2.25,
     "linha_gols": 3.5,
-    "odd_over": 2.35,
-    "odd_under": 1.571,
+    "odd_over": 2.4,
+    "odd_under": 1.556,
     "handicap_casa": 0.5,
     "odd_hcp_casa": 1.606,
     "odd_hcp_fora": 2.15,
@@ -236344,7 +236344,7 @@
       ],
       [
        "Casa +0.5",
-       1.476
+       1.488
       ],
       [
        "Fora -0.5",
@@ -236558,7 +236558,7 @@
     "odd_over": 2.15,
     "odd_under": 1.69,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.476,
+    "odd_hcp_casa": 1.488,
     "odd_hcp_fora": 2.45,
     "abre_casa": 2.6,
     "abre_fora": 2.65,
@@ -237807,31 +237807,31 @@
      [
       [
        "1",
-       3.55
+       3.45
       ],
       [
        "X",
-       3.7
+       3.5
       ],
       [
        "2",
-       1.87
+       1.952
       ],
       [
        "+2.5",
-       1.645
+       1.667
       ],
       [
        "-2.5",
-       2.15
+       2.1
       ],
       [
        "Casa +0.5",
-       1.87
+       1.769
       ],
       [
        "Fora -0.5",
-       1.833
+       1.909
       ]
      ]
     ],
@@ -237840,15 +237840,15 @@
      [
       [
        "1",
-       3.55
+       3.45
       ],
       [
        "X",
-       3.7
+       3.5
       ],
       [
        "2",
-       1.87
+       1.95
       ]
      ]
     ],
@@ -237882,11 +237882,11 @@
       ],
       [
        "+2.5",
-       1.65
+       1.67
       ],
       [
        "-2.5",
-       2.15
+       2.1
       ],
       [
        "+3.5",
@@ -237924,11 +237924,11 @@
       ],
       [
        "Fav. -0.5",
-       1.83
+       1.91
       ],
       [
        "Az. +0.5",
-       1.87
+       1.77
       ],
       [
        "Az. +1",
@@ -238034,15 +238034,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 3.55,
-    "odd_empate": 3.7,
-    "odd_fora": 1.87,
+    "odd_casa": 3.45,
+    "odd_empate": 3.5,
+    "odd_fora": 1.952,
     "linha_gols": 2.5,
-    "odd_over": 1.645,
-    "odd_under": 2.15,
+    "odd_over": 1.667,
+    "odd_under": 2.1,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.87,
-    "odd_hcp_fora": 1.833,
+    "odd_hcp_casa": 1.769,
+    "odd_hcp_fora": 1.909,
     "abre_casa": 2.95,
     "abre_fora": 2.2,
     "espn_id": "401921357"
@@ -241706,11 +241706,11 @@
       ],
       [
        "Casa +0.5",
-       1.5
+       1.488
       ],
       [
        "Fora -0.5",
-       2.4
+       2.45
       ]
      ]
     ],
@@ -241803,11 +241803,11 @@
       ],
       [
        "Fav. -0.5",
-       2.4
+       2.45
       ],
       [
        "Az. +0.5",
-       1.5
+       1.49
       ],
       [
        "Az. +1",
@@ -241920,8 +241920,8 @@
     "odd_over": 2.1,
     "odd_under": 1.714,
     "handicap_casa": 0.5,
-    "odd_hcp_casa": 1.5,
-    "odd_hcp_fora": 2.4,
+    "odd_hcp_casa": 1.488,
+    "odd_hcp_fora": 2.45,
     "abre_casa": 2.85,
     "abre_fora": 2.55,
     "espn_id": "401880091"
@@ -257515,7 +257515,7 @@
      [
       [
        "1",
-       1.408
+       1.435
       ],
       [
        "X",
@@ -257523,7 +257523,7 @@
       ],
       [
        "2",
-       6.5
+       6.0
       ],
       [
        "+3.5",
@@ -257535,11 +257535,11 @@
       ],
       [
        "Casa -1.5",
-       1.909
+       1.952
       ],
       [
        "Fora +1.5",
-       1.8
+       1.741
       ]
      ]
     ],
@@ -257548,7 +257548,7 @@
      [
       [
        "1",
-       1.41
+       1.44
       ],
       [
        "X",
@@ -257556,7 +257556,7 @@
       ],
       [
        "2",
-       6.5
+       6.0
       ]
      ]
     ],
@@ -257624,7 +257624,7 @@
      [
       [
        "Fav. -1.5",
-       1.91
+       1.95
       ],
       [
        "Fav. -1",
@@ -257644,7 +257644,7 @@
       ],
       [
        "Az. +1.5",
-       1.8
+       1.74
       ]
      ]
     ],
@@ -257742,15 +257742,15 @@
     ]
    ],
    "real": {
-    "odd_casa": 1.408,
+    "odd_casa": 1.435,
     "odd_empate": 5.5,
-    "odd_fora": 6.5,
+    "odd_fora": 6,
     "linha_gols": 3.5,
     "odd_over": 1.69,
     "odd_under": 2.15,
     "handicap_casa": -1.5,
-    "odd_hcp_casa": 1.909,
-    "odd_hcp_fora": 1.8,
+    "odd_hcp_casa": 1.952,
+    "odd_hcp_fora": 1.741,
     "abre_casa": 1.357,
     "abre_fora": 6.5,
     "espn_id": "401882775",
@@ -258960,6 +258960,293 @@
     "abre_casa": 4.1,
     "abre_fora": 2,
     "espn_id": "401938808"
+   },
+   "feat": null
+  },
+  "espn-401938766": {
+   "w": {
+    "away": 27.7,
+    "draw": 26.9,
+    "home": 45.3
+   },
+   "id": "espn-401938766",
+   "away": "CLT",
+   "home": "NE",
+   "league": "mls",
+   "espn_id": "401938766",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "away_ppg": 1.35,
+   "home_ppg": 1.35,
+   "away_name": "Charlotte FC",
+   "away_rank": 10,
+   "home_name": "New England Revolution",
+   "home_rank": 10,
+   "day": "2026-12-12",
+   "model": {
+    "lh": 1.55,
+    "la": 1.15,
+    "w": [
+     0.45299999999999996,
+     0.26899999999999996,
+     0.27699999999999997
+    ],
+    "fav": "home",
+    "dog": "away",
+    "pfav": 0.45299999999999996,
+    "pdog": 0.27699999999999997,
+    "gap": 0.176,
+    "esc": 9.88,
+    "esc_share": 0.556,
+    "cart": 4.24,
+    "esc0": 9.88,
+    "cart0": 4.24
+   },
+   "status": "scheduled",
+   "odds": [
+    [
+     "DraftKings (odd real)",
+     [
+      [
+       "1",
+       2.05
+      ],
+      [
+       "X",
+       3.45
+      ],
+      [
+       "2",
+       3.35
+      ],
+      [
+       "+2.5",
+       1.741
+      ],
+      [
+       "-2.5",
+       2.05
+      ],
+      [
+       "Casa -0.5",
+       2.0
+      ],
+      [
+       "Fora +0.5",
+       1.741
+      ]
+     ]
+    ],
+    [
+     "Resultado",
+     [
+      [
+       "1",
+       2.05
+      ],
+      [
+       "X",
+       3.45
+      ],
+      [
+       "2",
+       3.35
+      ]
+     ]
+    ],
+    [
+     "Dupla chance",
+     [
+      [
+       "1X",
+       1.37
+      ],
+      [
+       "X2",
+       1.82
+      ],
+      [
+       "Empate anula fav.",
+       1.57
+      ]
+     ]
+    ],
+    [
+     "Gols",
+     [
+      [
+       "+1.5",
+       1.28
+      ],
+      [
+       "-1.5",
+       4.18
+      ],
+      [
+       "+2.5",
+       1.74
+      ],
+      [
+       "-2.5",
+       2.05
+      ],
+      [
+       "+3.5",
+       2.93
+      ],
+      [
+       "-3.5",
+       1.45
+      ]
+     ]
+    ],
+    [
+     "Ambas marcam",
+     [
+      [
+       "Sim",
+       1.65
+      ],
+      [
+       "Não",
+       2.33
+      ]
+     ]
+    ],
+    [
+     "Handicap",
+     [
+      [
+       "Fav. -1.5",
+       4.04
+      ],
+      [
+       "Fav. -1",
+       3.13
+      ],
+      [
+       "Fav. -0.5",
+       2.0
+      ],
+      [
+       "Az. +0.5",
+       1.74
+      ],
+      [
+       "Az. +1",
+       1.42
+      ],
+      [
+       "Az. +1.5",
+       1.3
+      ]
+     ]
+    ],
+    [
+     "Gols do mandante",
+     [
+      [
+       "+0.5",
+       1.25
+      ],
+      [
+       "+1.5",
+       1.97
+      ],
+      [
+       "+2.5",
+       4.48
+      ]
+     ]
+    ],
+    [
+     "Gols do visitante",
+     [
+      [
+       "+0.5",
+       1.38
+      ],
+      [
+       "+1.5",
+       2.62
+      ],
+      [
+       "+2.5",
+       8.62
+      ]
+     ]
+    ],
+    [
+     "Escanteios",
+     [
+      [
+       "+8.5",
+       1.56
+      ],
+      [
+       "-8.5",
+       2.54
+      ],
+      [
+       "+9.5",
+       1.91
+      ],
+      [
+       "-9.5",
+       1.95
+      ],
+      [
+       "+10.5",
+       2.43
+      ],
+      [
+       "-10.5",
+       1.6
+      ],
+      [
+       "+11.5",
+       3.28
+      ],
+      [
+       "-11.5",
+       1.38
+      ]
+     ]
+    ],
+    [
+     "Cartões",
+     [
+      [
+       "+3.5",
+       1.66
+      ],
+      [
+       "-3.5",
+       2.31
+      ],
+      [
+       "+4.5",
+       2.37
+      ],
+      [
+       "-4.5",
+       1.63
+      ]
+     ]
+    ]
+   ],
+   "real": {
+    "odd_casa": 2.05,
+    "odd_empate": 3.45,
+    "odd_fora": 3.35,
+    "linha_gols": 2.5,
+    "odd_over": 1.741,
+    "odd_under": 2.05,
+    "handicap_casa": -0.5,
+    "odd_hcp_casa": 2,
+    "odd_hcp_fora": 1.741,
+    "abre_casa": 2,
+    "abre_fora": 3.2,
+    "espn_id": "401938766"
    },
    "feat": null
   }
@@ -2095399,11 +2095686,11 @@
    "market": "Resultado",
    "sel": "Arminia Bielefeld vence",
    "prob": 0.4896,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 1.95,
    "stake": 9.39,
    "estudo": true,
-   "z": 1.14,
+   "z": 0.01,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2095797,7 +2096084,7 @@
    "market": "Resultado",
    "sel": "Kaiserslautern vence",
    "prob": 0.2615,
-   "odd": 3.65,
+   "odd": 3.8,
    "odd_inicial": 3.7,
    "stake": 8.84,
    "estudo": true,
@@ -2095819,7 +2096106,7 @@
    "market": "Resultado",
    "sel": "Austria Lustenau vence",
    "prob": 0.2987,
-   "odd": 3.55,
+   "odd": 3.65,
    "odd_inicial": 3.15,
    "stake": 8.84,
    "estudo": true,
@@ -2095841,7 +2096128,7 @@
    "market": "Resultado",
    "sel": "Albacete vence",
    "prob": 0.2116,
-   "odd": 3.8,
+   "odd": 3.65,
    "odd_inicial": 4.3,
    "stake": 8.84,
    "estudo": true,
@@ -2096085,7 +2096372,7 @@
    "market": "Resultado",
    "sel": "Kaiserslautern vence",
    "prob": 0.2615,
-   "odd": 3.65,
+   "odd": 3.8,
    "odd_inicial": 3.7,
    "stake": 14.64,
    "estudo": true,
@@ -2096107,7 +2096394,7 @@
    "market": "Resultado",
    "sel": "Austria Lustenau vence",
    "prob": 0.2987,
-   "odd": 3.55,
+   "odd": 3.65,
    "odd_inicial": 3.15,
    "stake": 14.64,
    "estudo": true,
@@ -2096681,11 +2096968,11 @@
    "market": "Resultado",
    "sel": "Arminia Bielefeld vence",
    "prob": 0.4896,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 1.95,
    "stake": 12.27,
    "estudo": true,
-   "z": 0.82,
+   "z": 0.48,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2096703,7 +2096990,7 @@
    "market": "Resultado",
    "sel": "Austria Lustenau vence",
    "prob": 0.2987,
-   "odd": 3.55,
+   "odd": 3.65,
    "odd_inicial": 3.15,
    "stake": 12.27,
    "estudo": true,
@@ -2096945,11 +2097232,11 @@
    "market": "Resultado",
    "sel": "Arminia Bielefeld vence",
    "prob": 0.4896,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 1.95,
    "stake": 10.77,
    "estudo": true,
-   "z": 1.72,
+   "z": 0.48,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2097123,7 +2097410,7 @@
    "market": "Resultado",
    "sel": "Kaiserslautern vence",
    "prob": 0.2615,
-   "odd": 3.65,
+   "odd": 3.8,
    "odd_inicial": 3.7,
    "stake": 2.66,
    "estudo": true,
@@ -2097167,7 +2097454,7 @@
    "market": "Resultado",
    "sel": "Albacete vence",
    "prob": 0.2116,
-   "odd": 3.8,
+   "odd": 3.65,
    "odd_inicial": 4.3,
    "stake": 2.66,
    "estudo": true,
@@ -2097521,7 +2097808,7 @@
    "market": "Resultado",
    "sel": "Kaiserslautern vence",
    "prob": 0.2615,
-   "odd": 3.65,
+   "odd": 3.8,
    "odd_inicial": 3.7,
    "stake": 7.33,
    "estudo": true,
@@ -2097543,7 +2097830,7 @@
    "market": "Resultado",
    "sel": "Albacete vence",
    "prob": 0.2116,
-   "odd": 3.8,
+   "odd": 3.65,
    "odd_inicial": 4.3,
    "stake": 7.33,
    "estudo": true,
@@ -2099529,7 +2099816,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5063,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 15.5,
    "estudo": true,
@@ -2099830,7 +2100117,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4937,
-   "odd": 1.87,
+   "odd": 1.91,
    "odd_inicial": 1.83,
    "stake": 6.56,
    "estudo": true,
@@ -2101164,7 +2101451,7 @@
    "market": "Total de gols",
    "sel": "Menos de 3.5",
    "prob": 0.7141,
-   "odd": 1.57,
+   "odd": 1.56,
    "odd_inicial": 1.65,
    "stake": 9.66,
    "estudo": true,
@@ -2101672,7 +2101959,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5063,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 26.68,
    "estudo": true,
@@ -2102362,7 +2102649,7 @@
    "market": "Total de gols",
    "sel": "Menos de 3.5",
    "prob": 0.7141,
-   "odd": 1.57,
+   "odd": 1.56,
    "odd_inicial": 1.65,
    "stake": 9.47,
    "estudo": true,
@@ -2106789,7 +2107076,7 @@
    "market": "Handicap asiático",
    "sel": "Kaiserslautern +0.5",
    "prob": 0.5104,
-   "odd": 1.77,
+   "odd": 1.8,
    "odd_inicial": 1.77,
    "stake": 13.08,
    "estudo": true,
@@ -2106835,7 +2107122,7 @@
    "market": "Handicap asiático",
    "sel": "Albacete +0.5",
    "prob": 0.4619,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 2.05,
    "stake": 13.08,
    "estudo": true,
@@ -2106858,7 +2107145,7 @@
    "market": "Handicap asiático",
    "sel": "Schalke 04 +0.5",
    "prob": 0.5804,
-   "odd": 1.62,
+   "odd": 1.65,
    "odd_inicial": 1.61,
    "stake": 13.08,
    "estudo": true,
@@ -2119856,7 +2120143,7 @@
    "market": "Resultado",
    "sel": "Albacete vence",
    "prob": 0.2116,
-   "odd": 3.8,
+   "odd": 3.65,
    "odd_inicial": 4.3,
    "stake": 8.16,
    "estudo": true,
@@ -2120195,7 +2120482,7 @@
    "market": "Total de gols",
    "sel": "Menos de 3.5",
    "prob": 0.7141,
-   "odd": 1.57,
+   "odd": 1.56,
    "odd_inicial": 1.65,
    "stake": 10.49,
    "estudo": true,
@@ -2120444,7 +2120731,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2503,
-   "odd": 3.75,
+   "odd": 3.8,
    "odd_inicial": 3.9,
    "stake": 14.6,
    "estudo": false,
@@ -2120694,7 +2120981,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.5063,
-   "odd": 1.87,
+   "odd": 1.83,
    "odd_inicial": 1.87,
    "stake": 0.0,
    "estudo": false,
@@ -2120987,11 +2121274,11 @@
    "market": "Resultado",
    "sel": "Arminia Bielefeld vence",
    "prob": 0.4896,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 1.95,
    "stake": 10,
    "estudo": true,
-   "z": 1.14,
+   "z": 0.01,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2121275,11 +2121562,11 @@
    "market": "Resultado",
    "sel": "Arminia Bielefeld vence",
    "prob": 0.4896,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 1.95,
    "stake": 0.0,
    "estudo": true,
-   "z": 1.14,
+   "z": 0.01,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2123021,7 +2123308,7 @@
    "market": "Handicap asiático",
    "sel": "Almería -0.5",
    "prob": 0.5381,
-   "odd": 1.83,
+   "odd": 1.87,
    "odd_inicial": 1.67,
    "stake": 10.58,
    "estudo": true,
@@ -2123553,7 +2123840,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.4937,
-   "odd": 1.87,
+   "odd": 1.91,
    "odd_inicial": 1.83,
    "stake": 15.87,
    "estudo": true,
@@ -2123689,11 +2123976,11 @@
    "market": "Resultado",
    "sel": "Arminia Bielefeld vence",
    "prob": 0.4896,
-   "odd": 2.0,
+   "odd": 1.95,
    "odd_inicial": 1.95,
    "stake": 14.55,
    "estudo": true,
-   "z": 0.76,
+   "z": 0.27,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2124157,7 +2124444,7 @@
    "market": "Resultado",
    "sel": "Austria Lustenau vence",
    "prob": 0.2987,
-   "odd": 3.55,
+   "odd": 3.65,
    "odd_inicial": 3.15,
    "stake": 18.99,
    "estudo": true,
@@ -2124179,7 +2124466,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2503,
-   "odd": 3.75,
+   "odd": 3.8,
    "odd_inicial": 3.9,
    "stake": 18.99,
    "estudo": true,
@@ -2128073,7 +2128360,7 @@
    "market": "Vencedor",
    "sel": "Albacete vence",
    "prob": 0.217,
-   "odd": 3.8,
+   "odd": 3.65,
    "odd_inicial": 4.3,
    "stake": 9.66,
    "estudo": true,
@@ -2128539,7 +2128826,7 @@
    "market": "Vencedor",
    "sel": "Kaiserslautern vence",
    "prob": 0.252,
-   "odd": 3.65,
+   "odd": 3.8,
    "odd_inicial": 3.7,
    "stake": 14.07,
    "estudo": true,
@@ -2128623,7 +2128910,7 @@
    "market": "Vencedor",
    "sel": "Albacete vence",
    "prob": 0.217,
-   "odd": 3.8,
+   "odd": 3.65,
    "odd_inicial": 4.3,
    "stake": 14.07,
    "estudo": true,
@@ -2131362,7 +2131649,7 @@
    "market": "Resultado",
    "sel": "Kaiserslautern vence",
    "prob": 0.2615,
-   "odd": 3.65,
+   "odd": 3.8,
    "odd_inicial": 3.7,
    "stake": 20.32,
    "estudo": true,
@@ -2131384,7 +2131671,7 @@
    "market": "Resultado",
    "sel": "Austria Lustenau vence",
    "prob": 0.2987,
-   "odd": 3.55,
+   "odd": 3.65,
    "odd_inicial": 3.15,
    "stake": 20.32,
    "estudo": true,
@@ -2132187,7 +2132474,7 @@
    "market": "Resultado",
    "sel": "Deportivo Cuenca vence",
    "prob": 0.411,
-   "odd": 1.87,
+   "odd": 1.95,
    "odd_inicial": 2.2,
    "stake": 0.0,
    "estudo": true,
@@ -2132209,7 +2132496,7 @@
    "market": "Resultado",
    "sel": "Mushuc Runa vence",
    "prob": 0.3141,
-   "odd": 3.55,
+   "odd": 3.45,
    "odd_inicial": 2.95,
    "stake": 8.84,
    "estudo": true,
@@ -2132231,7 +2132518,7 @@
    "market": "Resultado",
    "sel": "Mushuc Runa vence",
    "prob": 0.3141,
-   "odd": 3.55,
+   "odd": 3.45,
    "odd_inicial": 2.95,
    "stake": 14.64,
    "estudo": true,
@@ -2132253,7 +2132540,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2749,
-   "odd": 3.7,
+   "odd": 3.5,
    "odd_inicial": 3.25,
    "stake": 17.94,
    "estudo": true,
@@ -2132275,7 +2132562,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2749,
-   "odd": 3.7,
+   "odd": 3.5,
    "odd_inicial": 3.25,
    "stake": 20.68,
    "estudo": true,
@@ -2132297,7 +2132584,7 @@
    "market": "Resultado",
    "sel": "Mushuc Runa vence",
    "prob": 0.3141,
-   "odd": 3.55,
+   "odd": 3.45,
    "odd_inicial": 2.95,
    "stake": 12.27,
    "estudo": true,
@@ -2132319,7 +2132606,7 @@
    "market": "Resultado",
    "sel": "Deportivo Cuenca vence",
    "prob": 0.411,
-   "odd": 1.87,
+   "odd": 1.95,
    "odd_inicial": 2.2,
    "stake": 2.16,
    "estudo": true,
@@ -2132341,7 +2132628,7 @@
    "market": "Resultado",
    "sel": "Deportivo Cuenca vence",
    "prob": 0.411,
-   "odd": 1.87,
+   "odd": 1.95,
    "odd_inicial": 2.2,
    "stake": 13.13,
    "estudo": true,
@@ -2132518,7 +2132805,7 @@
    "market": "Total de gols",
    "sel": "Mais de 2.5",
    "prob": 0.4303,
-   "odd": 1.65,
+   "odd": 1.67,
    "odd_inicial": 1.77,
    "stake": 0.06,
    "estudo": true,
@@ -2132541,7 +2132828,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5697,
-   "odd": 2.15,
+   "odd": 2.1,
    "odd_inicial": 1.91,
    "stake": 6.56,
    "estudo": true,
@@ -2132679,7 +2132966,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5697,
-   "odd": 2.15,
+   "odd": 2.1,
    "odd_inicial": 1.91,
    "stake": 26.68,
    "estudo": true,
@@ -2132817,7 +2133104,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5697,
-   "odd": 2.15,
+   "odd": 2.1,
    "odd_inicial": 1.91,
    "stake": 11.01,
    "estudo": true,
@@ -2133074,7 +2133361,7 @@
    "market": "Handicap asiático",
    "sel": "Mushuc Runa +0.5",
    "prob": 0.589,
-   "odd": 1.87,
+   "odd": 1.77,
    "odd_inicial": 1.59,
    "stake": 13.08,
    "estudo": true,
@@ -2134153,7 +2134440,7 @@
    "market": "Handicap asiático",
    "sel": "Mushuc Runa +0.5",
    "prob": 0.589,
-   "odd": 1.87,
+   "odd": 1.77,
    "odd_inicial": 1.59,
    "stake": 0.0,
    "estudo": false,
@@ -2134175,7 +2134462,7 @@
    "market": "Resultado",
    "sel": "Deportivo Cuenca vence",
    "prob": 0.411,
-   "odd": 1.87,
+   "odd": 1.95,
    "odd_inicial": 2.2,
    "stake": 10,
    "estudo": true,
@@ -2134197,7 +2134484,7 @@
    "market": "Resultado",
    "sel": "Deportivo Cuenca vence",
    "prob": 0.411,
-   "odd": 1.87,
+   "odd": 1.95,
    "odd_inicial": 2.2,
    "stake": 0.0,
    "estudo": true,
@@ -2134454,7 +2134741,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5697,
-   "odd": 2.15,
+   "odd": 2.1,
    "odd_inicial": 1.91,
    "stake": 15.87,
    "estudo": true,
@@ -2134548,7 +2134835,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2749,
-   "odd": 3.7,
+   "odd": 3.5,
    "odd_inicial": 3.25,
    "stake": 18.99,
    "estudo": true,
@@ -2134822,7 +2135109,7 @@
    "market": "Vencedor",
    "sel": "Deportivo Cuenca vence",
    "prob": 0.413,
-   "odd": 1.87,
+   "odd": 1.95,
    "odd_inicial": 2.2,
    "stake": 14.07,
    "estudo": true,
@@ -2134998,7 +2135285,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2749,
-   "odd": 3.7,
+   "odd": 3.5,
    "odd_inicial": 3.25,
    "stake": 20.76,
    "estudo": true,
@@ -2146583,7 +2146870,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 0.0,
    "estudo": false,
@@ -2146869,7 +2147156,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 40.0,
    "estudo": false,
@@ -2147727,7 +2148014,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 29.6,
    "estudo": false,
@@ -2150125,7 +2150412,7 @@
    "market": "Resultado",
    "sel": "Racing Santander vence",
    "prob": 0.1313,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 22.94,
    "estudo": true,
@@ -2153117,7 +2153404,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 0.0,
    "estudo": false,
@@ -2154173,7 +2154460,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 0.0,
    "estudo": false,
@@ -2155537,7 +2155824,7 @@
    "market": "Resultado",
    "sel": "Racing Santander vence",
    "prob": 0.1313,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 0.0,
    "estudo": true,
@@ -2156989,7 +2157276,7 @@
    "market": "Resultado",
    "sel": "Racing Santander vence",
    "prob": 0.1313,
-   "odd": 6.5,
+   "odd": 6.0,
    "odd_inicial": 6.5,
    "stake": 0.0,
    "estudo": true,
@@ -2202492,11 +2202779,11 @@
    "market": "Handicap asiático",
    "sel": "Stoke City +0.5",
    "prob": 0.6312,
-   "odd": 1.5,
+   "odd": 1.49,
    "odd_inicial": 1.5,
    "stake": 13.08,
    "estudo": true,
-   "z": -0.62,
+   "z": -2.57,
    "grade": null,
    "pts": null,
    "fonte": "DraftKings"
@@ -2206632,7 +2206919,7 @@
    "market": "Handicap asiático",
    "sel": "Racing Santander +1.5",
    "prob": 0.5697,
-   "odd": 1.8,
+   "odd": 1.74,
    "odd_inicial": 1.8,
    "stake": 0.0,
    "estudo": true,
@@ -2270562,7 +2270849,7 @@
    "market": "Handicap asiático",
    "sel": "Racing Santander +1.5",
    "prob": 0.5697,
-   "odd": 1.8,
+   "odd": 1.74,
    "odd_inicial": 1.8,
    "stake": 0.0,
    "estudo": true,
@@ -2273450,7 +2273737,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 0.0,
    "estudo": false,
@@ -2274860,7 +2275147,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 0.0,
    "estudo": false,
@@ -2276268,7 +2276555,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 0.0,
    "estudo": false,
@@ -2280688,7 +2280975,7 @@
    "market": "Resultado",
    "sel": "Albacete vence",
    "prob": 0.2116,
-   "odd": 3.8,
+   "odd": 3.65,
    "odd_inicial": 3.8,
    "stake": 16.05,
    "estudo": true,
@@ -2280710,7 +2280997,7 @@
    "market": "Resultado",
    "sel": "Deportivo Cuenca vence",
    "prob": 0.411,
-   "odd": 1.87,
+   "odd": 1.95,
    "odd_inicial": 1.87,
    "stake": 16.05,
    "estudo": true,
@@ -2280842,7 +2281129,7 @@
    "market": "Resultado",
    "sel": "Austria Lustenau vence",
    "prob": 0.2987,
-   "odd": 3.55,
+   "odd": 3.65,
    "odd_inicial": 3.55,
    "stake": 8.32,
    "estudo": true,
@@ -2280886,7 +2281173,7 @@
    "market": "Resultado",
    "sel": "Mushuc Runa vence",
    "prob": 0.3141,
-   "odd": 3.55,
+   "odd": 3.45,
    "odd_inicial": 3.55,
    "stake": 8.32,
    "estudo": true,
@@ -2281326,7 +2281613,7 @@
    "market": "Resultado",
    "sel": "Austria Lustenau vence",
    "prob": 0.2987,
-   "odd": 3.55,
+   "odd": 3.65,
    "odd_inicial": 3.55,
    "stake": 22.71,
    "estudo": true,
@@ -2281370,7 +2281657,7 @@
    "market": "Resultado",
    "sel": "Mushuc Runa vence",
    "prob": 0.3141,
-   "odd": 3.55,
+   "odd": 3.45,
    "odd_inicial": 3.55,
    "stake": 22.71,
    "estudo": true,
@@ -2281646,7 +2281933,7 @@
    "market": "Handicap asiático",
    "sel": "Racing Santander +1.5",
    "prob": 0.5697,
-   "odd": 1.8,
+   "odd": 1.74,
    "odd_inicial": 1.8,
    "stake": 22.93,
    "estudo": true,
@@ -2282773,7 +2283060,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5697,
-   "odd": 2.15,
+   "odd": 2.1,
    "odd_inicial": 2.15,
    "stake": 12.35,
    "estudo": true,
@@ -2284973,7 +2285260,7 @@
    "market": "Resultado",
    "sel": "Real Betis vence",
    "prob": 0.6743,
-   "odd": 1.41,
+   "odd": 1.44,
    "odd_inicial": 1.41,
    "stake": 13.61,
    "estudo": true,
@@ -2286514,7 +2286801,7 @@
    "market": "Resultado",
    "sel": "Austria Lustenau vence",
    "prob": 0.2987,
-   "odd": 3.55,
+   "odd": 3.65,
    "odd_inicial": 3.55,
    "stake": 10.92,
    "estudo": true,
@@ -2286580,7 +2286867,7 @@
    "market": "Resultado",
    "sel": "Mushuc Runa vence",
    "prob": 0.3141,
-   "odd": 3.55,
+   "odd": 3.45,
    "odd_inicial": 3.55,
    "stake": 10.92,
    "estudo": true,
@@ -2288057,7 +2288344,7 @@
    "market": "Total de gols",
    "sel": "Menos de 2.5",
    "prob": 0.5697,
-   "odd": 2.15,
+   "odd": 2.1,
    "odd_inicial": 2.15,
    "stake": 9.06,
    "estudo": true,
@@ -2288608,7 +2288895,7 @@
    "market": "Resultado",
    "sel": "Empate",
    "prob": 0.2749,
-   "odd": 3.7,
+   "odd": 3.5,
    "odd_inicial": 3.7,
    "stake": 19.81,
    "estudo": true,
@@ -2295775,7 +2296062,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401877496|b",
@@ -2295795,7 +2296083,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401880093|a",
@@ -2295815,7 +2296104,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401880093|b",
@@ -2295835,7 +2296125,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401883089|a",
@@ -2295855,7 +2296146,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401883089|b",
@@ -2295875,7 +2296167,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401899493|a",
@@ -2295895,7 +2296188,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401899493|b",
@@ -2295915,7 +2296209,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401884703|a",
@@ -2295935,7 +2296230,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401884703|b",
@@ -2295955,7 +2296251,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401884709|a",
@@ -2295975,7 +2296272,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401884709|b",
@@ -2295995,7 +2296293,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401880089|a",
@@ -2296015,7 +2296314,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401880089|b",
@@ -2296035,7 +2296335,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401878743|a",
@@ -2296055,7 +2296356,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401878743|b",
@@ -2296075,7 +2296377,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401878313|a",
@@ -2296095,7 +2296398,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401878313|b",
@@ -2296115,7 +2296419,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401880092|a",
@@ -2296135,7 +2296440,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401880092|b",
@@ -2296155,7 +2296461,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401882767|a",
@@ -2296175,7 +2296482,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401882767|b",
@@ -2296195,7 +2296503,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401875516|a",
@@ -2296215,7 +2296524,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401875516|b",
@@ -2296235,7 +2296545,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401878742|a",
@@ -2296255,7 +2296566,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401878742|b",
@@ -2296275,7 +2296587,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401875513|a",
@@ -2296295,7 +2296608,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401875513|b",
@@ -2296315,7 +2296629,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401899492|a",
@@ -2296335,7 +2296650,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401899492|b",
@@ -2296355,7 +2296671,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401885027|a",
@@ -2296375,7 +2296692,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401885027|b",
@@ -2296395,7 +2296713,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401874821|a",
@@ -2296415,7 +2296734,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401874821|b",
@@ -2296435,7 +2296755,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401876376|a",
@@ -2296455,7 +2296776,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401876376|b",
@@ -2296475,7 +2296797,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401876374|a",
@@ -2296495,7 +2296818,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401876374|b",
@@ -2296515,7 +2296839,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401885372|a",
@@ -2296535,7 +2296860,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401885372|b",
@@ -2296555,7 +2296881,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401921356|a",
@@ -2296575,7 +2296902,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_gohan_tsukishima|espn-401921356|b",
@@ -2296595,7 +2296923,8 @@
    "stake": 9.66,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_lupin_tsukishima|espn-401874820|a",
@@ -2296636,7 +2296965,8 @@
    "stake": 10.46,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_lupin_tsukishima|espn-401874982|a",
@@ -2296677,7 +2297007,8 @@
    "stake": 10.46,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_lupin_tsukishima|espn-401874821|a",
@@ -2296718,7 +2297049,8 @@
    "stake": 10.46,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_lupin_videl|espn-401874821|a",
@@ -2296802,7 +2297134,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401885029|a",
@@ -2296844,7 +2297177,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401884701|a",
@@ -2296886,7 +2297220,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401884703|a",
@@ -2296928,7 +2297263,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401884709|a",
@@ -2296970,7 +2297306,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401884708|a",
@@ -2297012,7 +2297349,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401875516|a",
@@ -2297054,7 +2297392,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401888227|a",
@@ -2297096,7 +2297435,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401876370|a",
@@ -2297138,7 +2297478,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401878742|a",
@@ -2297180,7 +2297521,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401884705|a",
@@ -2297222,7 +2297564,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401875513|a",
@@ -2297264,7 +2297607,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401881729|a",
@@ -2297306,7 +2297650,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401885027|a",
@@ -2297348,7 +2297693,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_zenitsu|espn-401882775|a",
@@ -2297390,7 +2297736,8 @@
    "stake": 13.82,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_videl|espn-401884701|a",
@@ -2297600,7 +2297947,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401885029|a",
@@ -2297642,7 +2297990,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401884701|a",
@@ -2297684,7 +2298033,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401884703|a",
@@ -2297726,7 +2298076,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401884709|a",
@@ -2297768,7 +2298119,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401884708|a",
@@ -2297810,7 +2298162,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401875516|a",
@@ -2297852,7 +2298205,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401888227|a",
@@ -2297894,7 +2298248,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401876370|a",
@@ -2297936,7 +2298291,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401878742|a",
@@ -2297978,7 +2298334,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401884705|a",
@@ -2298020,7 +2298377,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401875513|a",
@@ -2298062,7 +2298420,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401881729|a",
@@ -2298104,7 +2298463,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_zenitsu|espn-401885027|a",
@@ -2298146,7 +2298506,8 @@
    "stake": 11.4,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_videl|espn-401880091|a",
@@ -2298713,7 +2299074,8 @@
    "stake": 9.17,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_zenitsu_videl|espn-401884701|b",
@@ -2298755,7 +2299117,8 @@
    "stake": 9.17,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_zenitsu_videl|espn-401884709|b",
@@ -2298797,7 +2299160,8 @@
    "stake": 9.17,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_zenitsu_videl|espn-401875516|b",
@@ -2298839,7 +2299203,8 @@
    "stake": 9.17,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_zenitsu_videl|espn-401875513|b",
@@ -2299027,7 +2299392,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401892124|a",
@@ -2299068,7 +2299434,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401885023|a",
@@ -2299109,7 +2299476,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401885029|a",
@@ -2299150,7 +2299518,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401885026|a",
@@ -2299191,7 +2299560,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880094|a",
@@ -2299232,7 +2299602,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880091|a",
@@ -2299273,7 +2299644,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880093|a",
@@ -2299314,7 +2299686,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401883089|a",
@@ -2299355,7 +2299728,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401899496|a",
@@ -2299396,7 +2299770,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401899495|a",
@@ -2299437,7 +2299812,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401899493|a",
@@ -2299478,7 +2299854,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401884701|a",
@@ -2299519,7 +2299896,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401884703|a",
@@ -2299560,7 +2299938,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401884709|a",
@@ -2299601,7 +2299980,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401884708|a",
@@ -2299642,7 +2300022,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401879206|a",
@@ -2299683,7 +2300064,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880100|a",
@@ -2299724,7 +2300106,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880089|a",
@@ -2299765,7 +2300148,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878310|a",
@@ -2299806,7 +2300190,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878744|a",
@@ -2299847,7 +2300232,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880097|a",
@@ -2299888,7 +2300274,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878743|a",
@@ -2299929,7 +2300316,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878313|a",
@@ -2299970,7 +2300358,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878923|a",
@@ -2300011,7 +2300400,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880095|a",
@@ -2300052,7 +2300442,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878312|a",
@@ -2300093,7 +2300484,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880090|a",
@@ -2300134,7 +2300526,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880098|a",
@@ -2300175,7 +2300568,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401880092|a",
@@ -2300216,7 +2300610,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401883093|a",
@@ -2300257,7 +2300652,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401875516|a",
@@ -2300298,7 +2300694,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401881727|a",
@@ -2300339,7 +2300736,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401888227|a",
@@ -2300380,7 +2300778,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401876370|a",
@@ -2300421,7 +2300820,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401899498|a",
@@ -2300462,7 +2300862,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878922|a",
@@ -2300503,7 +2300904,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878742|a",
@@ -2300544,7 +2300946,8 @@
    "stake": 16.31,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401882288|a",
@@ -2300585,7 +2300988,8 @@
    "stake": 9.04,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401884705|a",
@@ -2300626,7 +2301030,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401875513|a",
@@ -2300667,7 +2301072,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401899492|a",
@@ -2300708,7 +2301114,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401881729|a",
@@ -2300749,7 +2301156,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401885027|a",
@@ -2300790,7 +2301198,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878921|a",
@@ -2300831,7 +2301240,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401876373|a",
@@ -2300872,7 +2301282,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401876371|a",
@@ -2300913,7 +2301324,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401878920|a",
@@ -2300954,7 +2301366,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401876376|a",
@@ -2300995,7 +2301408,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401876374|a",
@@ -2301036,7 +2301450,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401875515|a",
@@ -2301077,7 +2301492,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401921356|a",
@@ -2301118,7 +2301534,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401938808|a",
@@ -2301159,7 +2301576,8 @@
    "stake": 0.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_sasha|espn-401885029|a",
@@ -2301578,7 +2301996,8 @@
    "stake": 10.71,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401892124|a",
@@ -2301620,7 +2302039,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401885029|a",
@@ -2301662,7 +2302082,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401884701|a",
@@ -2301704,7 +2302125,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401884703|a",
@@ -2301746,7 +2302168,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401884709|a",
@@ -2301788,7 +2302211,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401884708|a",
@@ -2301830,7 +2302254,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401875516|a",
@@ -2301872,7 +2302297,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401888227|a",
@@ -2301914,7 +2302340,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401876370|a",
@@ -2301956,7 +2302383,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401878742|a",
@@ -2301998,7 +2302426,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401884705|a",
@@ -2302040,7 +2302469,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401875513|a",
@@ -2302082,7 +2302512,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401881729|a",
@@ -2302124,7 +2302555,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401885027|a",
@@ -2302166,7 +2302598,8 @@
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_bakugo_tanaka|espn-401882775|a",
@@ -2302203,12 +2302636,13 @@
    "market": "Handicap asiático",
    "sel": "Real Betis -1.5",
    "prob": 0.4303,
-   "odd": 1.91,
+   "odd": 1.95,
    "odd_inicial": 1.91,
    "stake": 11.2,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401884704|a",
@@ -2302250,7 +2302684,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401892124|a",
@@ -2302292,7 +2302727,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401885029|a",
@@ -2302334,7 +2302770,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401884701|a",
@@ -2302376,7 +2302813,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401884703|a",
@@ -2302418,7 +2302856,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401884709|a",
@@ -2302460,7 +2302899,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401884708|a",
@@ -2302502,7 +2302942,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401879206|a",
@@ -2302544,7 +2302985,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401878744|a",
@@ -2302586,7 +2303028,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401878743|a",
@@ -2302628,7 +2303071,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401875516|a",
@@ -2302670,7 +2303114,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401888227|a",
@@ -2302712,7 +2303157,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401878742|a",
@@ -2302754,7 +2303200,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401884705|a",
@@ -2302796,7 +2303243,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401875513|a",
@@ -2302838,7 +2303286,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401881729|a",
@@ -2302880,7 +2303329,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401885027|a",
@@ -2302922,7 +2303372,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_mob_tanaka|espn-401875515|a",
@@ -2302964,7 +2303415,8 @@
    "stake": 10.0,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "jack|2026-12-12",
@@ -2305354,7 +2305806,8 @@
    "estudo": true,
    "z": -0.58,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401880094",
@@ -2305375,7 +2305828,8 @@
    "estudo": true,
    "z": 0.66,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401880089",
@@ -2305396,7 +2305850,8 @@
    "estudo": true,
    "z": 0.66,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401888227",
@@ -2305417,7 +2305872,8 @@
    "estudo": true,
    "z": -0.82,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401876370",
@@ -2305438,7 +2305894,8 @@
    "estudo": true,
    "z": 0.64,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401882770",
@@ -2305459,7 +2305916,8 @@
    "estudo": true,
    "z": 2.47,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jiraiya_v2|espn-401881729",
@@ -2305480,7 +2305938,8 @@
    "estudo": true,
    "z": -0.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401885029",
@@ -2305501,7 +2305960,8 @@
    "estudo": true,
    "z": -0.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401884708",
@@ -2305522,7 +2305982,8 @@
    "estudo": true,
    "z": -0.58,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401880090",
@@ -2305543,7 +2306004,8 @@
    "estudo": true,
    "z": 2.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401888227",
@@ -2305564,7 +2306026,8 @@
    "estudo": true,
    "z": -0.82,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401876370",
@@ -2305585,7 +2306048,8 @@
    "estudo": true,
    "z": -0.82,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_ishizaki_v2|espn-401881729",
@@ -2305606,7 +2306070,8 @@
    "estudo": true,
    "z": -0.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_armin_v2|espn-401892124",
@@ -2311223,7 +2311688,8 @@
    "estudo": true,
    "z": 1.01,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_naruto_v3|espn-401880093",
@@ -2311244,7 +2311710,8 @@
    "estudo": true,
    "z": 0.26,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_naruto_v3|espn-401884709",
@@ -2311265,7 +2311732,8 @@
    "estudo": true,
    "z": 1.63,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_naruto_v3|espn-401884708",
@@ -2311286,7 +2311754,8 @@
    "estudo": true,
    "z": 1.63,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_naruto_v3|espn-401878742",
@@ -2311307,7 +2311776,8 @@
    "estudo": true,
    "z": -0.58,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_eleven_v2|espn-401885029",
@@ -2311549,7 +2312019,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401880094",
@@ -2311571,7 +2312042,8 @@
    "estudo": true,
    "z": 1.02,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401880093",
@@ -2311593,7 +2312065,8 @@
    "estudo": true,
    "z": 1.02,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401884709",
@@ -2311615,7 +2312088,8 @@
    "estudo": true,
    "z": 0.27,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401884708",
@@ -2311637,7 +2312111,8 @@
    "estudo": true,
    "z": 0.27,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401880089",
@@ -2311659,7 +2312134,8 @@
    "estudo": true,
    "z": 1.02,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401880090",
@@ -2311681,7 +2312157,8 @@
    "estudo": true,
    "z": 1.02,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401888227",
@@ -2311703,7 +2312180,8 @@
    "estudo": true,
    "z": 0.43,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401876370",
@@ -2311725,7 +2312203,8 @@
    "estudo": true,
    "z": 0.67,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hermione_v2|espn-401881729",
@@ -2311747,7 +2312226,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_giyu_v2|espn-401885029",
@@ -2311966,7 +2312446,8 @@
    "estudo": true,
    "z": 0.85,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hansolo_v2|espn-401921357",
@@ -2311981,13 +2312462,14 @@
    "market": "Resultado",
    "sel": "Deportivo Cuenca vence",
    "prob": 0.411,
-   "odd": 1.87,
+   "odd": 1.95,
    "odd_inicial": 1.87,
    "stake": 16.98,
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hansolo_v2|espn-401884703",
@@ -2312008,7 +2312490,8 @@
    "estudo": true,
    "z": 0.75,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hansolo_v2|espn-401876376",
@@ -2312029,7 +2312512,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hansolo_v2|espn-401885372",
@@ -2312050,7 +2312534,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_hansolo_v2|espn-401938808",
@@ -2312071,7 +2312556,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_burro_v3|espn-401880094",
@@ -2312223,7 +2312709,8 @@
    "estudo": true,
    "z": -0.09,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401880091",
@@ -2312244,7 +2312731,8 @@
    "estudo": true,
    "z": -1.37,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401884701",
@@ -2312265,7 +2312753,8 @@
    "estudo": true,
    "z": -0.6,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401879206",
@@ -2312286,7 +2312775,8 @@
    "estudo": true,
    "z": 1.95,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401880100",
@@ -2312307,7 +2312797,8 @@
    "estudo": true,
    "z": -1.37,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401880097",
@@ -2312328,7 +2312819,8 @@
    "estudo": true,
    "z": -1.37,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401878923",
@@ -2312349,7 +2312841,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401880095",
@@ -2312370,7 +2312863,8 @@
    "estudo": true,
    "z": -1.37,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401878312",
@@ -2312391,7 +2312885,8 @@
    "estudo": true,
    "z": -0.85,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401880098",
@@ -2312412,7 +2312907,8 @@
    "estudo": true,
    "z": -1.37,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401883093",
@@ -2312433,7 +2312929,8 @@
    "estudo": true,
    "z": 0.94,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401881727",
@@ -2312454,7 +2312951,8 @@
    "estudo": true,
    "z": -1.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401878922",
@@ -2312475,7 +2312973,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401884705",
@@ -2312496,7 +2312995,8 @@
    "estudo": true,
    "z": -0.6,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401878921",
@@ -2312517,7 +2313017,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401878920",
@@ -2312538,7 +2313039,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_shikamaru_v2|espn-401875515",
@@ -2312559,7 +2313061,8 @@
    "estudo": true,
    "z": 1.28,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_tsunade_v2|espn-401884701",
@@ -2312580,7 +2313083,8 @@
    "estudo": true,
    "z": -0.31,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_tsunade_v2|espn-401884703",
@@ -2312601,7 +2313105,8 @@
    "estudo": true,
    "z": -0.31,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_tsunade_v2|espn-401879206",
@@ -2312622,7 +2313127,8 @@
    "estudo": true,
    "z": 2.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_tsunade_v2|espn-401878744",
@@ -2312643,7 +2313149,8 @@
    "estudo": true,
    "z": 2.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_tsunade_v2|espn-401884705",
@@ -2312664,7 +2313171,8 @@
    "estudo": true,
    "z": -0.31,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_tsunade_v2|espn-401875515",
@@ -2312685,7 +2313193,8 @@
    "estudo": true,
    "z": 0.81,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_trinity_v2|espn-401892124",
@@ -2313448,13 +2313957,14 @@
    "market": "Resultado",
    "sel": "Mushuc Runa vence",
    "prob": 0.3141,
-   "odd": 3.55,
+   "odd": 3.45,
    "odd_inicial": 3.55,
    "stake": 20.32,
    "estudo": true,
    "z": -0.85,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401892124",
@@ -2313475,7 +2313985,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401885023",
@@ -2313496,7 +2314007,8 @@
    "estudo": true,
    "z": -0.6,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401899496",
@@ -2313517,7 +2314029,8 @@
    "estudo": true,
    "z": 0.92,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401899495",
@@ -2313538,7 +2314051,8 @@
    "estudo": true,
    "z": 0.92,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401884703",
@@ -2313559,7 +2314073,8 @@
    "estudo": true,
    "z": 1.26,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401880100",
@@ -2313580,7 +2314095,8 @@
    "estudo": true,
    "z": 0.69,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401878310",
@@ -2313601,7 +2314117,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401880097",
@@ -2313622,7 +2314139,8 @@
    "estudo": true,
    "z": 0.69,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401878923",
@@ -2313643,7 +2314161,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401899498",
@@ -2313664,7 +2314183,8 @@
    "estudo": true,
    "z": 0.92,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401882288",
@@ -2313685,7 +2314205,8 @@
    "estudo": true,
    "z": -0.6,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401885371",
@@ -2313706,7 +2314227,8 @@
    "estudo": true,
    "z": 1.23,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v3|espn-401876376",
@@ -2313727,7 +2314249,8 @@
    "estudo": true,
    "z": -1.04,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_marge_v2|espn-401892124",
@@ -2314889,7 +2315412,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v3|espn-401884709",
@@ -2314910,7 +2315434,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v3|espn-401884708",
@@ -2314931,7 +2315456,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v3|espn-401888227",
@@ -2314952,7 +2315478,8 @@
    "estudo": true,
    "z": -0.41,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v3|espn-401878742",
@@ -2314973,7 +2315500,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_rocklee_v3|espn-401881729",
@@ -2314994,7 +2315522,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_obiwan_v2|espn-401885029",
@@ -2315162,7 +2315691,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jesse_v4|espn-401884709",
@@ -2315183,7 +2315713,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jesse_v4|espn-401884708",
@@ -2315204,7 +2315735,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jesse_v4|espn-401878742",
@@ -2315225,7 +2315757,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_jesse_v4|espn-401881729",
@@ -2315246,7 +2315779,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_levi_v3|espn-401885029",
@@ -2315789,7 +2316323,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_indiana_v3|espn-401884709",
@@ -2315810,7 +2316345,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_indiana_v3|espn-401884708",
@@ -2315831,7 +2316367,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_indiana_v3|espn-401878742",
@@ -2315852,7 +2316389,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_indiana_v3|espn-401881729",
@@ -2315873,7 +2316411,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_oikawa_v3|espn-401892907",
@@ -2316861,6 +2317400,2504 @@
    "stake": 20.0,
    "estudo": true,
    "z": null,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "goku|espn-401938766",
+   "bettor": "goku",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "New England Revolution vence",
+   "prob": 0.4654,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.89,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "naruto|espn-401938766",
+   "bettor": "naruto",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Charlotte FC vence",
+   "prob": 0.2823,
+   "odd": 3.35,
+   "odd_inicial": 3.35,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.55,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "sasuke|espn-401938766",
+   "bettor": "sasuke",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Charlotte FC vence",
+   "prob": 0.2823,
+   "odd": 3.35,
+   "odd_inicial": 3.35,
+   "stake": 14.64,
+   "estudo": true,
+   "z": -0.06,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "rocky|espn-401938766",
+   "bettor": "rocky",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "New England Revolution vence",
+   "prob": 0.4654,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 2.41,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "apollo|espn-401938766",
+   "bettor": "apollo",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "New England Revolution vence",
+   "prob": 0.4654,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 1.8,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "indiana|espn-401938766",
+   "bettor": "indiana",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Charlotte FC vence",
+   "prob": 0.2823,
+   "odd": 3.35,
+   "odd_inicial": 3.35,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.57,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "jesse|espn-401938766",
+   "bettor": "jesse",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Charlotte FC vence",
+   "prob": 0.2823,
+   "odd": 3.35,
+   "odd_inicial": 3.35,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.5,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "lisa|espn-401938766",
+   "bettor": "lisa",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "home"
+   },
+   "market": "Dupla chance",
+   "sel": "New England Revolution ou empate",
+   "prob": 0.7177,
+   "odd": 1.37,
+   "odd_inicial": 1.37,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.39,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "bart|espn-401938766",
+   "bettor": "bart",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "away"
+   },
+   "market": "Dupla chance",
+   "sel": "Charlotte FC ou empate",
+   "prob": 0.5346,
+   "odd": 1.82,
+   "odd_inicial": 1.82,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.41,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "marge|espn-401938766",
+   "bettor": "marge",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "away"
+   },
+   "market": "Dupla chance",
+   "sel": "Charlotte FC ou empate",
+   "prob": 0.5346,
+   "odd": 1.82,
+   "odd_inicial": 1.82,
+   "stake": 18.23,
+   "estudo": true,
+   "z": -1.03,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "maggie|espn-401938766",
+   "bettor": "maggie",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "home"
+   },
+   "market": "Dupla chance",
+   "sel": "New England Revolution ou empate",
+   "prob": 0.7177,
+   "odd": 1.37,
+   "odd_inicial": 1.37,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.33,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "yoda|espn-401938766",
+   "bettor": "yoda",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "dnb",
+    "sel": "home"
+   },
+   "market": "Empate anula",
+   "sel": "New England Revolution",
+   "prob": 0.6224,
+   "odd": 1.57,
+   "odd_inicial": 1.57,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.17,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "simba|espn-401938766",
+   "bettor": "simba",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "dnb",
+    "sel": "home"
+   },
+   "market": "Empate anula",
+   "sel": "New England Revolution",
+   "prob": 0.6224,
+   "odd": 1.57,
+   "odd_inicial": 1.57,
+   "stake": 32.16,
+   "estudo": true,
+   "z": 1.05,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "obiwan|espn-401938766",
+   "bettor": "obiwan",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "dnb",
+    "sel": "away"
+   },
+   "market": "Empate anula",
+   "sel": "Charlotte FC",
+   "prob": 0.3776,
+   "odd": 2.55,
+   "odd_inicial": 2.55,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.17,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "luffy|espn-401938766",
+   "bettor": "luffy",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.5",
+   "prob": 0.5064,
+   "odd": 1.74,
+   "odd_inicial": 1.74,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.01,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "zoro|espn-401938766",
+   "bettor": "zoro",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.4936,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.43,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "tanjiro|espn-401938766",
+   "bettor": "tanjiro",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 1.5",
+   "prob": 0.7655,
+   "odd": 1.28,
+   "odd_inicial": 1.28,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.3,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "giyu|espn-401938766",
+   "bettor": "giyu",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 1.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 1.5",
+   "prob": 0.2261,
+   "odd": 4.18,
+   "odd_inicial": 4.18,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.49,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "inosuke|espn-401938766",
+   "bettor": "inosuke",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 4.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 4.5",
+   "prob": 0.1585,
+   "odd": 5.94,
+   "odd_inicial": 5.94,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.44,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "nezuko|espn-401938766",
+   "bettor": "nezuko",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 3.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 3.5",
+   "prob": 0.6753,
+   "odd": 1.45,
+   "odd_inicial": 1.45,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.53,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "muzan|espn-401938766",
+   "bettor": "muzan",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 4.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 4.5",
+   "prob": 0.8095,
+   "odd": 1.22,
+   "odd_inicial": 1.22,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.43,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "nami|espn-401938766",
+   "bettor": "nami",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.5",
+   "prob": 0.5064,
+   "odd": 1.74,
+   "odd_inicial": 1.74,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.36,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "robin|espn-401938766",
+   "bettor": "robin",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 1.5",
+   "prob": 0.7655,
+   "odd": 1.28,
+   "odd_inicial": 1.28,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.3,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "franky|espn-401938766",
+   "bettor": "franky",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 3.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 3.5",
+   "prob": 0.6753,
+   "odd": 1.45,
+   "odd_inicial": 1.45,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.53,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "bulma|espn-401938766",
+   "bettor": "bulma",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.25,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.25",
+   "prob": 0.577,
+   "odd": 1.69,
+   "odd_inicial": 1.69,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.24,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "brook|espn-401938766",
+   "bettor": "brook",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.75,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.75",
+   "prob": 0.4452,
+   "odd": 2.17,
+   "odd_inicial": 2.17,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.3,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "chopper|espn-401938766",
+   "bettor": "chopper",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.75,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.75",
+   "prob": 0.5548,
+   "odd": 1.75,
+   "odd_inicial": 1.75,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.07,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "elsa|espn-401938766",
+   "bettor": "elsa",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": false
+   },
+   "market": "Total de gols",
+   "sel": "Menos de 2.5",
+   "prob": 0.4936,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 11.01,
+   "estudo": true,
+   "z": -0.23,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "thor|espn-401938766",
+   "bettor": "thor",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.5",
+   "prob": 0.5064,
+   "odd": 1.74,
+   "odd_inicial": 1.74,
+   "stake": 19.59,
+   "estudo": true,
+   "z": 0.01,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "frodo|espn-401938766",
+   "bettor": "frodo",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "New England Revolution vence",
+   "prob": 0.4654,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 21.48,
+   "estudo": true,
+   "z": 0.89,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "sanji|espn-401938766",
+   "bettor": "sanji",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": true
+   },
+   "market": "Ambas marcam",
+   "sel": "Sim",
+   "prob": 0.5887,
+   "odd": 1.65,
+   "odd_inicial": 1.65,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.93,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "usopp|espn-401938766",
+   "bettor": "usopp",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": false
+   },
+   "market": "Ambas marcam",
+   "sel": "Não",
+   "prob": 0.4113,
+   "odd": 2.33,
+   "odd_inicial": 2.33,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.55,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "lawliet|espn-401938766",
+   "bettor": "lawliet",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": true
+   },
+   "market": "Ambas marcam",
+   "sel": "Sim",
+   "prob": 0.5887,
+   "odd": 1.65,
+   "odd_inicial": 1.65,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.93,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "misa|espn-401938766",
+   "bettor": "misa",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": true
+   },
+   "market": "Ambas marcam",
+   "sel": "Sim",
+   "prob": 0.5887,
+   "odd": 1.65,
+   "odd_inicial": 1.65,
+   "stake": 22.64,
+   "estudo": true,
+   "z": -0.63,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "light|espn-401938766",
+   "bettor": "light",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cs",
+    "score": [
+     1,
+     1
+    ]
+   },
+   "market": "Placar exato",
+   "sel": "1 x 1",
+   "prob": 0.1198,
+   "odd": 7.91,
+   "odd_inicial": 7.91,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.83,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "near|espn-401938766",
+   "bettor": "near",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cs",
+    "score": [
+     1,
+     0
+    ]
+   },
+   "market": "Placar exato",
+   "sel": "1 x 0",
+   "prob": 0.1042,
+   "odd": 9.08,
+   "odd_inicial": 9.08,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.13,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "mello|espn-401938766",
+   "bettor": "mello",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cs",
+    "score": [
+     1,
+     1
+    ]
+   },
+   "market": "Placar exato",
+   "sel": "1 x 1",
+   "prob": 0.1198,
+   "odd": 7.91,
+   "odd_inicial": 7.91,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.83,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "rem|espn-401938766",
+   "bettor": "rem",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cs",
+    "score": [
+     2,
+     1
+    ]
+   },
+   "market": "Placar exato",
+   "sel": "2 x 1",
+   "prob": 0.0928,
+   "odd": 10.18,
+   "odd_inicial": 10.18,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.93,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "bang|espn-401938766",
+   "bettor": "bang",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "home",
+    "line": -0.25
+   },
+   "market": "Handicap asiático",
+   "sel": "New England Revolution -0.25",
+   "prob": 0.5326,
+   "odd": 1.82,
+   "odd_inicial": 1.82,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.32,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "sonic|espn-401938766",
+   "bettor": "sonic",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "away",
+    "line": 0.25
+   },
+   "market": "Handicap asiático",
+   "sel": "Charlotte FC +0.25",
+   "prob": 0.4674,
+   "odd": 2.07,
+   "odd_inicial": 2.07,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.49,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "garou|espn-401938766",
+   "bettor": "garou",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "away",
+    "line": 0.5
+   },
+   "market": "Handicap asiático",
+   "sel": "Charlotte FC +0.5",
+   "prob": 0.5346,
+   "odd": 1.74,
+   "odd_inicial": 1.74,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.56,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "kakashi|espn-401938766",
+   "bettor": "kakashi",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "away",
+    "line": 1.0
+   },
+   "market": "Handicap asiático",
+   "sel": "Charlotte FC +1.0",
+   "prob": 0.6934,
+   "odd": 1.42,
+   "odd_inicial": 1.42,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.55,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "king|espn-401938766",
+   "bettor": "king",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "away",
+    "line": 1.5
+   },
+   "market": "Handicap asiático",
+   "sel": "Charlotte FC +1.5",
+   "prob": 0.7588,
+   "odd": 1.3,
+   "odd_inicial": 1.3,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.12,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "mario|espn-401938766",
+   "bettor": "mario",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "New England Revolution: Mais de 1.5",
+   "prob": 0.4901,
+   "odd": 1.97,
+   "odd_inicial": 1.97,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.85,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "luigi|espn-401938766",
+   "bettor": "luigi",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "New England Revolution: Mais de 0.5",
+   "prob": 0.7889,
+   "odd": 1.25,
+   "odd_inicial": 1.25,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.36,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "pikachu|espn-401938766",
+   "bettor": "pikachu",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Charlotte FC: Mais de 0.5",
+   "prob": 0.7078,
+   "odd": 1.38,
+   "odd_inicial": 1.38,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.62,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "bowser|espn-401938766",
+   "bettor": "bowser",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 0.5,
+    "over": false
+   },
+   "market": "Gols do time",
+   "sel": "Charlotte FC: Menos de 0.5",
+   "prob": 0.2922,
+   "odd": 3.25,
+   "odd_inicial": 3.25,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.34,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "yoshi|espn-401938766",
+   "bettor": "yoshi",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 1.5,
+    "over": false
+   },
+   "market": "Gols do time",
+   "sel": "Charlotte FC: Menos de 1.5",
+   "prob": 0.6351,
+   "odd": 1.53,
+   "odd_inicial": 1.53,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.13,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "toad|espn-401938766",
+   "bettor": "toad",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "New England Revolution: Mais de 1.5",
+   "prob": 0.4901,
+   "odd": 1.97,
+   "odd_inicial": 1.97,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 1.1,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "wario|espn-401938766",
+   "bettor": "wario",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Charlotte FC: Mais de 0.5",
+   "prob": 0.7078,
+   "odd": 1.38,
+   "odd_inicial": 1.38,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.18,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "daisy|espn-401938766",
+   "bettor": "daisy",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "Charlotte FC: Mais de 1.5",
+   "prob": 0.3649,
+   "odd": 2.62,
+   "odd_inicial": 2.62,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.62,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "alfred|espn-401938766",
+   "bettor": "alfred",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "away",
+    "line": 0.5,
+    "over": false
+   },
+   "market": "Gols do time",
+   "sel": "Charlotte FC: Menos de 0.5",
+   "prob": 0.2922,
+   "odd": 3.25,
+   "odd_inicial": 3.25,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.54,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "neo|espn-401938766",
+   "bettor": "neo",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ht_ou",
+    "line": 0.5,
+    "over": true
+   },
+   "market": "Gols no 1º tempo",
+   "sel": "Mais de 0.5",
+   "prob": 0.7033,
+   "odd": 1.4,
+   "odd_inicial": 1.4,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.67,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "trinity|espn-401938766",
+   "bettor": "trinity",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ht_ou",
+    "line": 0.5,
+    "over": false
+   },
+   "market": "Gols no 1º tempo",
+   "sel": "Menos de 0.5",
+   "prob": 0.2967,
+   "odd": 3.23,
+   "odd_inicial": 3.23,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 1.07,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "morpheus|espn-401938766",
+   "bettor": "morpheus",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ht_ou",
+    "line": 1.5,
+    "over": false
+   },
+   "market": "Gols no 1º tempo",
+   "sel": "Menos de 1.5",
+   "prob": 0.6572,
+   "odd": 1.49,
+   "odd_inicial": 1.49,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.77,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "haku|espn-401938766",
+   "bettor": "haku",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ht_ou",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols no 1º tempo",
+   "sel": "Mais de 1.5",
+   "prob": 0.3428,
+   "odd": 2.8,
+   "odd_inicial": 2.8,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.91,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "totoro|espn-401938766",
+   "bettor": "totoro",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ht_1x2",
+    "sel": "draw"
+   },
+   "market": "Resultado 1º tempo",
+   "sel": "Empate",
+   "prob": 0.4139,
+   "odd": 2.33,
+   "odd_inicial": 2.33,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.84,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "smith|espn-401938766",
+   "bettor": "smith",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ht_1x2",
+    "sel": "home"
+   },
+   "market": "Resultado 1º tempo",
+   "sel": "New England Revolution vence",
+   "prob": 0.3499,
+   "odd": 2.75,
+   "odd_inicial": 2.75,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.08,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "kiki|espn-401938766",
+   "bettor": "kiki",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "htft",
+    "ht": "draw",
+    "ft": "home"
+   },
+   "market": "Intervalo/Final",
+   "sel": "Empate / New England Revolution",
+   "prob": 0.1579,
+   "odd": 6.01,
+   "odd_inicial": 6.01,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 2.2,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "ash|espn-401938766",
+   "bettor": "ash",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "sh_more"
+   },
+   "market": "Tempo com mais gols",
+   "sel": "2º tempo",
+   "prob": 0.4343,
+   "odd": 2.22,
+   "odd_inicial": 2.22,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.94,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "chihiro|espn-401938766",
+   "bettor": "chihiro",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "fh_more"
+   },
+   "market": "Tempo com mais gols",
+   "sel": "1º tempo",
+   "prob": 0.3102,
+   "odd": 3.09,
+   "odd_inicial": 3.09,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.06,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "gon|espn-401938766",
+   "bettor": "gon",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 9.5",
+   "prob": 0.5053,
+   "odd": 1.91,
+   "odd_inicial": 1.91,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.32,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "kurapika|espn-401938766",
+   "bettor": "kurapika",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 8.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 8.5",
+   "prob": 0.6238,
+   "odd": 1.56,
+   "odd_inicial": 1.56,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.04,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "leorio|espn-401938766",
+   "bettor": "leorio",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 10.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 10.5",
+   "prob": 0.394,
+   "odd": 2.43,
+   "odd_inicial": 2.43,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.21,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "hisoka|espn-401938766",
+   "bettor": "hisoka",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 11.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 11.5",
+   "prob": 0.2901,
+   "odd": 3.28,
+   "odd_inicial": 3.28,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.31,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "killua|espn-401938766",
+   "bettor": "killua",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 10.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 10.5",
+   "prob": 0.606,
+   "odd": 1.6,
+   "odd_inicial": 1.6,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.77,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "netero|espn-401938766",
+   "bettor": "netero",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 9.5",
+   "prob": 0.4947,
+   "odd": 1.95,
+   "odd_inicial": 1.95,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.55,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "meruem|espn-401938766",
+   "bettor": "meruem",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 11.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 11.5",
+   "prob": 0.7099,
+   "odd": 1.38,
+   "odd_inicial": 1.38,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.02,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "alluka|espn-401938766",
+   "bettor": "alluka",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 9.5",
+   "prob": 0.4947,
+   "odd": 1.95,
+   "odd_inicial": 1.95,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.11,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "mikasa|espn-401938766",
+   "bettor": "mikasa",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_1x2",
+    "sel": "home"
+   },
+   "market": "Mais escanteios",
+   "sel": "New England Revolution",
+   "prob": 0.54,
+   "odd": 1.79,
+   "odd_inicial": 1.79,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.89,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "armin|espn-401938766",
+   "bettor": "armin",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_1x2",
+    "sel": "away"
+   },
+   "market": "Mais escanteios",
+   "sel": "Charlotte FC",
+   "prob": 0.3559,
+   "odd": 2.68,
+   "odd_inicial": 2.68,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.68,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "erwin|espn-401938766",
+   "bettor": "erwin",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_1x2",
+    "sel": "home"
+   },
+   "market": "Mais escanteios",
+   "sel": "New England Revolution",
+   "prob": 0.54,
+   "odd": 1.79,
+   "odd_inicial": 1.79,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.88,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "reiner|espn-401938766",
+   "bettor": "reiner",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_corners",
+    "sel": "home",
+    "line": 5.5,
+    "over": true
+   },
+   "market": "Escanteios do time",
+   "sel": "New England Revolution: Mais de 5.5",
+   "prob": 0.4352,
+   "odd": 2.21,
+   "odd_inicial": 2.21,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.47,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "annie|espn-401938766",
+   "bettor": "annie",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_corners",
+    "sel": "away",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Escanteios do time",
+   "sel": "Charlotte FC: Mais de 3.5",
+   "prob": 0.5955,
+   "odd": 1.63,
+   "odd_inicial": 1.63,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 1.95,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "levi|espn-401938766",
+   "bettor": "levi",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 4.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 4.5",
+   "prob": 0.4049,
+   "odd": 2.37,
+   "odd_inicial": 2.37,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.08,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "zeke|espn-401938766",
+   "bettor": "zeke",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 3.5",
+   "prob": 0.5845,
+   "odd": 1.66,
+   "odd_inicial": 1.66,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.62,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "connie|espn-401938766",
+   "bettor": "connie",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 5.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 5.5",
+   "prob": 0.259,
+   "odd": 3.66,
+   "odd_inicial": 3.66,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.9,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "historia|espn-401938766",
+   "bettor": "historia",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": false
+   },
+   "market": "Cartões",
+   "sel": "Menos de 3.5",
+   "prob": 0.4155,
+   "odd": 2.31,
+   "odd_inicial": 2.31,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.37,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "jean|espn-401938766",
+   "bettor": "jean",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 4.5,
+    "over": false
+   },
+   "market": "Cartões",
+   "sel": "Menos de 4.5",
+   "prob": 0.5951,
+   "odd": 1.63,
+   "odd_inicial": 1.63,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.46,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "eren|espn-401938766",
+   "bettor": "eren",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 3.5",
+   "prob": 0.5845,
+   "odd": 1.66,
+   "odd_inicial": 1.66,
+   "stake": 23.79,
+   "estudo": true,
+   "z": -0.67,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "tom|espn-401938766",
+   "bettor": "tom",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "oe",
+    "odd": true
+   },
+   "market": "Gols par/ímpar",
+   "sel": "Ímpar",
+   "prob": 0.499,
+   "odd": 1.93,
+   "odd_inicial": 1.93,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 1.05,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "jerry|espn-401938766",
+   "bettor": "jerry",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "oe",
+    "odd": false
+   },
+   "market": "Gols par/ímpar",
+   "sel": "Par",
+   "prob": 0.501,
+   "odd": 1.93,
+   "odd_inicial": 1.93,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.03,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "scooby|espn-401938766",
+   "bettor": "scooby",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "away",
+    "line": 1.5
+   },
+   "market": "Handicap asiático",
+   "sel": "Charlotte FC +1.5",
+   "prob": 0.7588,
+   "odd": 1.3,
+   "odd_inicial": 1.3,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.95,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "salsicha|espn-401938766",
+   "bettor": "salsicha",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "team_ou",
+    "sel": "home",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Gols do time",
+   "sel": "New England Revolution: Mais de 1.5",
+   "prob": 0.4901,
+   "odd": 1.97,
+   "odd_inicial": 1.97,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.28,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "fred|espn-401938766",
+   "bettor": "fred",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "home",
+    "line": -1.5
+   },
+   "market": "Handicap asiático",
+   "sel": "New England Revolution -1.5",
+   "prob": 0.2364,
+   "odd": 4.04,
+   "odd_inicial": 4.04,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.59,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "velma|espn-401938766",
+   "bettor": "velma",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 4.5,
+    "over": false
+   },
+   "market": "Cartões",
+   "sel": "Menos de 4.5",
+   "prob": 0.5951,
+   "odd": 1.63,
+   "odd_inicial": 1.63,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.05,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "homer|espn-401938766",
+   "bettor": "homer",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 9.5",
+   "prob": 0.5053,
+   "odd": 1.91,
+   "odd_inicial": 1.91,
+   "stake": 0.0,
+   "estudo": false,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "patrick|espn-401938766",
+   "bettor": "patrick",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Charlotte FC vence",
+   "prob": 0.2823,
+   "odd": 3.35,
+   "odd_inicial": 3.35,
+   "stake": 0.0,
+   "estudo": false,
+   "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "patinhas|espn-401938766",
+   "bettor": "patinhas",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "New England Revolution vence",
+   "prob": 0.4654,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.89,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "donald|espn-401938766",
+   "bettor": "donald",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "New England Revolution vence",
+   "prob": 0.4654,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.89,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "pateta|espn-401938766",
+   "bettor": "pateta",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 1.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 1.5",
+   "prob": 0.7655,
+   "odd": 1.28,
+   "odd_inicial": 1.28,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.3,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "mickey|espn-401938766",
+   "bettor": "mickey",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "dc",
+    "sel": "home"
+   },
+   "market": "Dupla chance",
+   "sel": "New England Revolution ou empate",
+   "prob": 0.7177,
+   "odd": 1.37,
+   "odd_inicial": 1.37,
+   "stake": 10,
+   "estudo": true,
+   "z": -0.39,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "bobesponja|espn-401938766",
+   "bettor": "bobesponja",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "btts",
+    "yes": true
+   },
+   "market": "Ambas marcam",
+   "sel": "Sim",
+   "prob": 0.5887,
+   "odd": 1.65,
+   "odd_inicial": 1.65,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.93,
+   "grade": null,
+   "pts": null,
+   "fonte": "calibrada"
+  },
+  {
+   "id": "rony|espn-401938766",
+   "bettor": "rony",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "home",
+    "line": -0.5
+   },
+   "market": "Handicap asiático",
+   "sel": "New England Revolution -0.5",
+   "prob": 0.4654,
+   "odd": 2.0,
+   "odd_inicial": 2.0,
+   "stake": 10.58,
+   "estudo": true,
+   "z": 1.28,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "gouenji|espn-401938766",
+   "bettor": "gouenji",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ou",
+    "line": 2.5,
+    "over": true
+   },
+   "market": "Total de gols",
+   "sel": "Mais de 2.5",
+   "prob": 0.5064,
+   "odd": 1.74,
+   "odd_inicial": 1.74,
+   "stake": 20.85,
+   "estudo": true,
+   "z": 0.04,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "misaki|espn-401938766",
+   "bettor": "misaki",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "home"
+   },
+   "market": "Resultado",
+   "sel": "New England Revolution vence",
+   "prob": 0.4654,
+   "odd": 2.05,
+   "odd_inicial": 2.05,
+   "stake": 14.55,
+   "estudo": true,
+   "z": 1.35,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "ishizaki|espn-401938766",
+   "bettor": "ishizaki",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Charlotte FC vence",
+   "prob": 0.2823,
+   "odd": 3.35,
+   "odd_inicial": 3.35,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -2.08,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "tsubasa|espn-401938766",
+   "bettor": "tsubasa",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ah",
+    "sel": "home",
+    "line": -0.5
+   },
+   "market": "Handicap asiático",
+   "sel": "New England Revolution -0.5",
+   "prob": 0.4654,
+   "odd": 2.0,
+   "odd_inicial": 2.0,
+   "stake": 9.06,
+   "estudo": true,
+   "z": -0.83,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "kaneda|espn-401938766",
+   "bettor": "kaneda",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "goal_before",
+    "min": 30,
+    "yes": true
+   },
+   "market": "Minuto do 1º gol",
+   "sel": "Gol até os 30 min",
+   "prob": 0.5631,
+   "odd": 1.73,
+   "odd_inicial": 1.73,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.66,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "deku|espn-401938766",
+   "bettor": "deku",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "sot_ou",
+    "line": 8.5,
+    "over": true
+   },
+   "market": "Chutes no alvo",
+   "sel": "Mais de 8.5",
+   "prob": 0.5023,
+   "odd": 1.92,
+   "odd_inicial": 1.92,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.85,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "fus_deku_tsukishima|espn-401938766|a",
+   "bettor": "fus_deku_tsukishima",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "sot_ou",
+    "line": 8.5,
+    "over": true
+   },
+   "market": "Chutes no alvo",
+   "sel": "Mais de 8.5",
+   "prob": 0.5023,
+   "odd": 1.92,
+   "odd_inicial": 1.92,
+   "stake": 0.0,
+   "estudo": true,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "fus_deku_tsukishima|espn-401938766|b",
+   "bettor": "fus_deku_tsukishima",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "away"
+   },
+   "market": "Vencedor",
+   "sel": "Charlotte FC vence",
+   "prob": 0.277,
+   "odd": 3.35,
+   "odd_inicial": 3.35,
+   "stake": 0.0,
+   "estudo": true,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_armin_v2|espn-401938766",
+   "bettor": "rev_armin_v2",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_1x2",
+    "sel": "away"
+   },
+   "market": "Mais escanteios",
+   "sel": "Charlotte FC",
+   "prob": 0.3559,
+   "odd": 2.68,
+   "odd_inicial": 2.68,
+   "stake": 18.71,
+   "estudo": true,
+   "z": 1.33,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_kurapika_v2|espn-401938766",
+   "bettor": "rev_kurapika_v2",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 8.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 8.5",
+   "prob": 0.6238,
+   "odd": 1.56,
+   "odd_inicial": 1.56,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -2.16,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_leorio_v2|espn-401938766",
+   "bettor": "rev_leorio_v2",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 10.5,
+    "over": true
+   },
+   "market": "Escanteios",
+   "sel": "Mais de 10.5",
+   "prob": 0.394,
+   "odd": 2.43,
+   "odd_inicial": 2.43,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -1.6,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_alluka_v2|espn-401938766",
+   "bettor": "rev_alluka_v2",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "corners_ou",
+    "line": 9.5,
+    "over": false
+   },
+   "market": "Escanteios",
+   "sel": "Menos de 9.5",
+   "prob": 0.4947,
+   "odd": 1.95,
+   "odd_inicial": 1.95,
+   "stake": 0.0,
+   "estudo": true,
+   "z": 0.77,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_zeke_v3|espn-401938766",
+   "bettor": "rev_zeke_v3",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 3.5",
+   "prob": 0.5845,
+   "odd": 1.66,
+   "odd_inicial": 1.66,
+   "stake": 0.0,
+   "estudo": true,
+   "z": -0.11,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_connie_v3|espn-401938766",
+   "bettor": "rev_connie_v3",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 5.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 5.5",
+   "prob": 0.259,
+   "odd": 3.66,
+   "odd_inicial": 3.66,
+   "stake": 27.79,
+   "estudo": true,
+   "z": 2.13,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_sasuke_v3|espn-401938766",
+   "bettor": "rev_sasuke_v3",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "1x2",
+    "sel": "away"
+   },
+   "market": "Resultado",
+   "sel": "Charlotte FC vence",
+   "prob": 0.2823,
+   "odd": 3.35,
+   "odd_inicial": 3.35,
+   "stake": 20.32,
+   "estudo": true,
+   "z": 1.59,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_eren_v2|espn-401938766",
+   "bettor": "rev_eren_v2",
+   "game": "espn-401938766",
+   "day": "2026-12-12",
+   "kickoff": "2026-12-12T23:30:00+00:00",
+   "spec": {
+    "t": "cards_ou",
+    "line": 3.5,
+    "over": true
+   },
+   "market": "Cartões",
+   "sel": "Mais de 3.5",
+   "prob": 0.5845,
+   "odd": 1.66,
+   "odd_inicial": 1.66,
+   "stake": 23.86,
+   "estudo": true,
+   "z": -1.15,
    "grade": null,
    "pts": null
   }

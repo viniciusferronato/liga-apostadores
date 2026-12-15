@@ -1,5 +1,5 @@
 {
- "ultimo_dia": "2026-12-13",
+ "ultimo_dia": "2026-12-15",
  "log": [
   {
    "dia": "2026-12-03",
@@ -237,6 +237,19 @@
    "dia_usado": "1013",
    "mes_usado": "13183",
    "mes_restante": "186817",
+   "erro": null
+  },
+  {
+   "dia": "2026-12-15",
+   "pontos": 178,
+   "chamadas": 2,
+   "detalhe": {
+    "4|2026-12-16": 28,
+    "6|2026-12-16": 150
+   },
+   "dia_usado": "178",
+   "mes_usado": "178",
+   "mes_restante": "199822",
    "erro": null
   }
  ]

@@ -291585,6 +291585,206 @@
     "odd_hcp_fora": 1.741,
     "rundown": 1
    }
+  },
+  "espn-401892942": {
+   "w": {
+    "away": 42.8,
+    "draw": 0,
+    "home": 57.2
+   },
+   "id": "espn-401892942",
+   "away": "New",
+   "home": "Phi",
+   "league": "nhl",
+   "espn_id": "401892942",
+   "kickoff": "2026-12-17T00:30:00+00:00",
+   "away_ppg": 1,
+   "home_ppg": 1,
+   "away_name": "New York Rangers",
+   "away_rank": 16,
+   "home_name": "Philadelphia Flyers",
+   "home_rank": 16,
+   "day": "2026-12-17",
+   "model": {
+    "lh": 0,
+    "la": 0,
+    "w": [
+     0.5720000000000001,
+     0,
+     0.428
+    ],
+    "fav": "home",
+    "dog": "away",
+    "pfav": 0.5720000000000001,
+    "pdog": 0.428,
+    "gap": 0.14400000000000007
+   },
+   "status": "scheduled",
+   "odds": [
+    [
+     "Vencedor",
+     [
+      [
+       "Philadelphia Flyers",
+       1.7
+      ],
+      [
+       "New York Rangers",
+       2.26
+      ]
+     ]
+    ]
+   ]
+  },
+  "espn-401892943": {
+   "w": {
+    "away": 32.5,
+    "draw": 0,
+    "home": 67.5
+   },
+   "id": "espn-401892943",
+   "away": "New",
+   "home": "Col",
+   "league": "nhl",
+   "espn_id": "401892943",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "away_ppg": 1,
+   "home_ppg": 1,
+   "away_name": "New York Islanders",
+   "away_rank": 16,
+   "home_name": "Colorado Avalanche",
+   "home_rank": 16,
+   "day": "2026-12-17",
+   "model": {
+    "lh": 0,
+    "la": 0,
+    "w": [
+     0.675,
+     0,
+     0.325
+    ],
+    "fav": "home",
+    "dog": "away",
+    "pfav": 0.675,
+    "pdog": 0.325,
+    "gap": 0.35000000000000003
+   },
+   "status": "scheduled",
+   "odds": [
+    [
+     "Vencedor",
+     [
+      [
+       "Colorado Avalanche",
+       1.45
+      ],
+      [
+       "New York Islanders",
+       2.95
+      ]
+     ]
+    ]
+   ]
+  },
+  "espn-401892944": {
+   "w": {
+    "away": 30.4,
+    "draw": 0,
+    "home": 69.6
+   },
+   "id": "espn-401892944",
+   "away": "Van",
+   "home": "Ana",
+   "league": "nhl",
+   "espn_id": "401892944",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "away_ppg": 1,
+   "home_ppg": 1,
+   "away_name": "Vancouver Canucks",
+   "away_rank": 16,
+   "home_name": "Anaheim Ducks",
+   "home_rank": 16,
+   "day": "2026-12-17",
+   "model": {
+    "lh": 0,
+    "la": 0,
+    "w": [
+     0.696,
+     0,
+     0.304
+    ],
+    "fav": "home",
+    "dog": "away",
+    "pfav": 0.696,
+    "pdog": 0.304,
+    "gap": 0.39199999999999996
+   },
+   "status": "scheduled",
+   "odds": [
+    [
+     "Vencedor",
+     [
+      [
+       "Anaheim Ducks",
+       1.41
+      ],
+      [
+       "Vancouver Canucks",
+       3.15
+      ]
+     ]
+    ]
+   ]
+  },
+  "espn-401892945": {
+   "w": {
+    "away": 31.9,
+    "draw": 0,
+    "home": 68.1
+   },
+   "id": "espn-401892945",
+   "away": "San",
+   "home": "Veg",
+   "league": "nhl",
+   "espn_id": "401892945",
+   "kickoff": "2026-12-17T03:00:00+00:00",
+   "away_ppg": 1,
+   "home_ppg": 1,
+   "away_name": "San Jose Sharks",
+   "away_rank": 16,
+   "home_name": "Vegas Golden Knights",
+   "home_rank": 16,
+   "day": "2026-12-17",
+   "model": {
+    "lh": 0,
+    "la": 0,
+    "w": [
+     0.6809999999999999,
+     0,
+     0.319
+    ],
+    "fav": "home",
+    "dog": "away",
+    "pfav": 0.6809999999999999,
+    "pdog": 0.319,
+    "gap": 0.36199999999999993
+   },
+   "status": "scheduled",
+   "odds": [
+    [
+     "Vencedor",
+     [
+      [
+       "Vegas Golden Knights",
+       1.44
+      ],
+      [
+       "San Jose Sharks",
+       3.01
+      ]
+     ]
+    ]
+   ]
   }
  },
  "picks": [
@@ -2579059,7 +2579259,8 @@
    "stake": 15.77,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401877526|a",
@@ -2579100,7 +2579301,8 @@
    "stake": 15.77,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "fus_deku_tsukishima|espn-401940757|a",
@@ -2579141,7 +2579343,8 @@
    "stake": 15.77,
    "estudo": true,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "barbossa|2026-12-16",
@@ -2580820,7 +2581023,8 @@
    "estudo": true,
    "z": 0.97,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_connie_v3|espn-401940757",
@@ -2580969,7 +2581173,8 @@
    "estudo": true,
    "z": null,
    "grade": null,
-   "pts": null
+   "pts": null,
+   "fonte": "DraftKings"
   },
   {
    "id": "rev_sasuke_v4|espn-401940757",
@@ -2580989,6 +2581194,356 @@
    "stake": 20.0,
    "estudo": true,
    "z": null,
+   "grade": null,
+   "pts": null,
+   "fonte": "DraftKings"
+  },
+  {
+   "id": "shoyo|espn-401892942",
+   "bettor": "shoyo",
+   "game": "espn-401892942",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T00:30:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Philadelphia Flyers vence",
+   "prob": 0.572,
+   "odd": 1.7,
+   "odd_inicial": 1.7,
+   "stake": 19.27,
+   "estudo": true,
+   "z": -0.19,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "shoyo|espn-401892943",
+   "bettor": "shoyo",
+   "game": "espn-401892943",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Colorado Avalanche vence",
+   "prob": 0.675,
+   "odd": 1.45,
+   "odd_inicial": 1.45,
+   "stake": 19.27,
+   "estudo": true,
+   "z": 0.36,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "shoyo|espn-401892944",
+   "bettor": "shoyo",
+   "game": "espn-401892944",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Anaheim Ducks vence",
+   "prob": 0.696,
+   "odd": 1.41,
+   "odd_inicial": 1.41,
+   "stake": 19.27,
+   "estudo": true,
+   "z": 0.36,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "shoyo|espn-401892945",
+   "bettor": "shoyo",
+   "game": "espn-401892945",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T03:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Vegas Golden Knights vence",
+   "prob": 0.681,
+   "odd": 1.44,
+   "odd_inicial": 1.44,
+   "stake": 19.27,
+   "estudo": true,
+   "z": 0.36,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "kageyama|espn-401892942",
+   "bettor": "kageyama",
+   "game": "espn-401892942",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T00:30:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "away"
+   },
+   "market": "Vencedor",
+   "sel": "New York Rangers vence",
+   "prob": 0.428,
+   "odd": 2.26,
+   "odd_inicial": 2.26,
+   "stake": 15.34,
+   "estudo": true,
+   "z": -0.78,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "oikawa|espn-401892942",
+   "bettor": "oikawa",
+   "game": "espn-401892942",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T00:30:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Philadelphia Flyers vence",
+   "prob": 0.572,
+   "odd": 1.7,
+   "odd_inicial": 1.7,
+   "stake": 9.35,
+   "estudo": true,
+   "z": -1.48,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "oikawa|espn-401892943",
+   "bettor": "oikawa",
+   "game": "espn-401892943",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Colorado Avalanche vence",
+   "prob": 0.675,
+   "odd": 1.45,
+   "odd_inicial": 1.45,
+   "stake": 9.35,
+   "estudo": true,
+   "z": 0.32,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "oikawa|espn-401892944",
+   "bettor": "oikawa",
+   "game": "espn-401892944",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Anaheim Ducks vence",
+   "prob": 0.696,
+   "odd": 1.41,
+   "odd_inicial": 1.41,
+   "stake": 9.35,
+   "estudo": true,
+   "z": 0.32,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "oikawa|espn-401892945",
+   "bettor": "oikawa",
+   "game": "espn-401892945",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T03:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Vegas Golden Knights vence",
+   "prob": 0.681,
+   "odd": 1.44,
+   "odd_inicial": 1.44,
+   "stake": 9.35,
+   "estudo": true,
+   "z": 0.32,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "tsukishima|espn-401892942",
+   "bettor": "tsukishima",
+   "game": "espn-401892942",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T00:30:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "away"
+   },
+   "market": "Vencedor",
+   "sel": "New York Rangers vence",
+   "prob": 0.428,
+   "odd": 2.26,
+   "odd_inicial": 2.26,
+   "stake": 28.75,
+   "estudo": true,
+   "z": -0.13,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "tsukishima|espn-401892943",
+   "bettor": "tsukishima",
+   "game": "espn-401892943",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "away"
+   },
+   "market": "Vencedor",
+   "sel": "New York Islanders vence",
+   "prob": 0.325,
+   "odd": 2.95,
+   "odd_inicial": 2.95,
+   "stake": 28.75,
+   "estudo": true,
+   "z": -0.13,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "tsukishima|espn-401892944",
+   "bettor": "tsukishima",
+   "game": "espn-401892944",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "away"
+   },
+   "market": "Vencedor",
+   "sel": "Vancouver Canucks vence",
+   "prob": 0.304,
+   "odd": 3.15,
+   "odd_inicial": 3.15,
+   "stake": 28.75,
+   "estudo": true,
+   "z": 0.41,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "tsukishima|espn-401892945",
+   "bettor": "tsukishima",
+   "game": "espn-401892945",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T03:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "away"
+   },
+   "market": "Vencedor",
+   "sel": "San Jose Sharks vence",
+   "prob": 0.319,
+   "odd": 3.01,
+   "odd_inicial": 3.01,
+   "stake": 28.75,
+   "estudo": true,
+   "z": 0.41,
+   "grade": null,
+   "pts": null,
+   "fonte": null
+  },
+  {
+   "id": "rev_oikawa_v3|espn-401892943",
+   "bettor": "rev_oikawa_v3",
+   "game": "espn-401892943",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Colorado Avalanche vence",
+   "prob": 0.675,
+   "odd": 1.45,
+   "odd_inicial": 1.45,
+   "stake": 19.99,
+   "estudo": true,
+   "z": -0.01,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_oikawa_v3|espn-401892944",
+   "bettor": "rev_oikawa_v3",
+   "game": "espn-401892944",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T02:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Anaheim Ducks vence",
+   "prob": 0.696,
+   "odd": 1.41,
+   "odd_inicial": 1.41,
+   "stake": 19.99,
+   "estudo": true,
+   "z": -0.01,
+   "grade": null,
+   "pts": null
+  },
+  {
+   "id": "rev_oikawa_v3|espn-401892945",
+   "bettor": "rev_oikawa_v3",
+   "game": "espn-401892945",
+   "day": "2026-12-17",
+   "kickoff": "2026-12-17T03:00:00+00:00",
+   "spec": {
+    "t": "ml",
+    "sel": "home"
+   },
+   "market": "Vencedor",
+   "sel": "Vegas Golden Knights vence",
+   "prob": 0.681,
+   "odd": 1.44,
+   "odd_inicial": 1.44,
+   "stake": 19.99,
+   "estudo": true,
+   "z": -0.01,
    "grade": null,
    "pts": null
   }
